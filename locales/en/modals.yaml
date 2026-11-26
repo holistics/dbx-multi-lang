@@ -186,6 +186,21 @@ modals:
     linkedDocumentDescription: "Review your changes to create a new version of this document:" # Description of the linked publish modal, followed by the document
     reviewChangesButton: Review changes # Button of the linked publish modal, opens the review
     emptyDiagramCannotPublish: This diagram is empty. Add some content before publishing. # Toast when publishing an empty diagram
+    getOnPortal: # Owner picks a dbdocs workspace (or none) to set up dbdocs, then confirms what it does. P10
+      paidTag: Paid # Tag on a dbdocs workspace with an active paid plan, in the picker
+      bringUpTitle: Move your diagrams to a new workspace? # Confirmation title when the pick brings up the personal space
+      pairTitle: Pair with dbdocs? # Confirmation title when the pick pairs the workspace with a dbdocs workspace
+      bringUpWorkspace: A new free workspace is made, and all your diagrams outside a workspace move into it.
+      bringUpOrg: "{name} joins it and keeps its URL."
+      newOrg: A new free dbdocs workspace is made for it.
+      pairBilling: Billing does not change. Each plan stays on its own app.
+      pairMembers: "The dbdocs workspace's members are replaced by this workspace's. {count} member(s) only in dbdocs lose access, and their projects move to you."
+      pairPersonalMembers: Every member of the dbdocs workspace but you is removed, and no member can be added later. Their projects move to you.
+      pairName: The dbdocs workspace takes this workspace's name and keeps its URL.
+      pairPersonalName: The dbdocs workspace takes your name and keeps its URL.
+      pairManaged: Members are then managed in your workspace settings. This cannot be undone.
+      confirm: Continue # Confirm button
+      back: Back # Back to the picker
 
   # ========================================
   # Import modal - Import diagram
