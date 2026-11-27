@@ -193,6 +193,7 @@ modals:
       bringUpWorkspace: A new free workspace is made, and all your diagrams outside a workspace move into it.
       bringUpOrg: "{name} joins it and keeps its URL."
       newOrg: A new free dbdocs workspace is made for it.
+      newTeamOrg: A new free team dbdocs workspace is made for it, so it can keep its members.
       pairBilling: Billing does not change. Each plan stays on its own app.
       pairMembers: "The dbdocs workspace's members are replaced by this workspace's. {count} member(s) only in dbdocs lose access, and their projects move to you."
       pairPersonalMembers: Every member of the dbdocs workspace but you is removed, and no member can be added later. Their projects move to you.
@@ -201,6 +202,9 @@ modals:
       pairManaged: Members are then managed in your workspace settings. This cannot be undone.
       confirm: Continue # Confirm button
       back: Back # Back to the picker
+      notPairable: # Why a dbdocs workspace is greyed out in the picker: a space pairs only with one of its kind
+        teamOrgForPersonalSpace: A team dbdocs workspace can only pair with a dbdiagram team workspace.
+        personalOrgForTeamWorkspace: A personal dbdocs workspace can only pair with your personal space.
 
   # ========================================
   # Import modal - Import diagram
