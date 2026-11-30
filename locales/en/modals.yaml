@@ -186,26 +186,28 @@ modals:
     linkedDocumentDescription: "Review your changes to create a new version of this document:" # Description of the linked publish modal, followed by the document
     reviewChangesButton: Review changes # Button of the linked publish modal, opens the review
     emptyDiagramCannotPublish: This diagram is empty. Add some content before publishing. # Toast when publishing an empty diagram
-    getOnPortal: # Owner picks a dbdocs workspace (or none) to set up dbdocs, then confirms what it does. P10
+    getOnPortal: # Owner picks a dbdocs workspace (or none) to set a legacy space up on the portal, then confirms what it does
       paidTag: Paid # Tag on a dbdocs workspace with an active paid plan, in the picker
-      bringUpTitle: Move your diagrams to a new workspace? # Confirmation title when the pick brings up the personal space
-      pairTitle: Pair with dbdocs? # Confirmation title when the pick pairs the workspace with a dbdocs workspace
-      bringUpWorkspace: A new free workspace is made, and all your diagrams outside a workspace move into it.
-      bringUpOrg: "{name} joins it and keeps its URL."
+      materializeTitle: Move your diagrams to a new workspace? # Confirmation title: the personal space becomes a portal-billed workspace
+      linkTitle: Set up this workspace on the new plans? # Confirmation title: an unpaid legacy team workspace is linked as portal-billed
+      appBilledTitle: Link with dbdocs? # Confirmation title: the space is linked and keeps billing on each app
+      materializeWorkspace: A new free workspace is made, and all your diagrams outside a workspace move into it.
+      linkWorkspace: This workspace keeps its diagrams and members, and moves to the free plan. You can pick a paid plan next.
+      orgJoins: "{name} joins it and keeps its URL." # Shown when a free dbdocs workspace is picked for a portal-billed workspace
       newOrg: A new free dbdocs workspace is made for it.
       newTeamOrg: A new free team dbdocs workspace is made for it, so it can keep its members.
-      pairBilling: Billing does not change. Each plan stays on its own app.
-      pairMembers: "The dbdocs workspace's members are replaced by this workspace's. {count} member(s) only in dbdocs lose access, and their projects move to you."
-      pairPersonalMembers: Every member of the dbdocs workspace but you is removed, and no member can be added later. Their projects move to you.
-      pairName: The dbdocs workspace takes this workspace's name and keeps its URL.
-      pairPersonalName: The dbdocs workspace takes your name and keeps its URL.
-      pairManaged: Members are then managed in your workspace settings. This cannot be undone.
+      appBilledBilling: Billing does not change. Each plan stays on its own app.
+      linkMembers: "The dbdocs workspace's members are replaced by this workspace's. {count} member(s) only in dbdocs lose access, and their projects move to you."
+      linkPersonalMembers: Every member of the dbdocs workspace but you is removed, and no member can be added later. Their projects move to you.
+      linkName: The dbdocs workspace takes this workspace's name and keeps its URL.
+      linkPersonalName: The dbdocs workspace takes your name and keeps its URL.
+      linkManaged: Members are then managed in your workspace settings. This cannot be undone.
       confirm: Continue # Confirm button
       back: Back # Back to the picker
-      notPairable: # Why a dbdocs workspace is greyed out in the picker: a space pairs only with one of its kind
-        teamOrgForPersonalSpace: A team dbdocs workspace can only pair with a dbdiagram team workspace.
-        personalOrgForTeamWorkspace: A personal dbdocs workspace can only pair with your personal space.
-        paidOrgForTeamWorkspace: A dbdiagram team workspace can only pair with a free team dbdocs workspace.
+      notLinkable: # Why a dbdocs workspace is greyed out in the picker: a space links only with one of its kind
+        teamOrgForPersonalSpace: A team dbdocs workspace can only link with a dbdiagram team workspace.
+        personalOrgForTeamWorkspace: A personal dbdocs workspace can only link with your personal space.
+        paidOrgForTeamWorkspace: A dbdiagram team workspace can only link with a free team dbdocs workspace.
 
   # ========================================
   # Import modal - Import diagram

@@ -194,6 +194,8 @@ workspace:
     showSidebar: Show sidebar # Tooltip when sidebar is hidden
     hideSidebar: Hide sidebar # Tooltip when sidebar is visible
     switchWorkspace: Switch workspace
+    setUpDbdocs: Set up dbdocs # Owner-only action on a legacy workspace or personal space: set it up on the portal with dbdocs
+    alreadySetUp: This workspace is already set up with dbdocs. # Toast when the space is already on the portal
   noPermission: You don't have permission to create diagrams
   diagramLimitReached: Diagram limit reached
 
