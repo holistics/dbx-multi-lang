@@ -208,6 +208,7 @@ modals:
         teamOrgForPersonalSpace: A team dbdocs workspace can only link with a dbdiagram team workspace.
         personalOrgForTeamWorkspace: A personal dbdocs workspace can only link with your personal space.
         paidOrgForTeamWorkspace: A dbdiagram team workspace can only link with a free team dbdocs workspace.
+        paidOrgForPaidSpace: Your personal space already has a paid plan, so it can only link with a free dbdocs workspace.
 
   # ========================================
   # Import modal - Import diagram
