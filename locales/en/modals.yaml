@@ -192,7 +192,7 @@ modals:
       linkTitle: Set up this workspace on the new plans? # Confirmation title: an unpaid legacy team workspace is linked as portal-billed
       appBilledTitle: Link with dbdocs? # Confirmation title: the space is linked and keeps billing on each app
       materializeWorkspace: A new free workspace is made, and all your diagrams outside a workspace move into it.
-      linkWorkspace: This workspace keeps its diagrams and members, and moves to the free plan. You can pick a paid plan next.
+      linkWorkspace: This workspace keeps its diagrams, members and invitations, and moves to the free plan. Members can use it again once you pick a Team plan.
       orgJoins: "{name} joins it and keeps its URL." # Shown when a free dbdocs workspace is picked for a portal-billed workspace
       newOrg: A new free dbdocs workspace is made for it.
       newTeamOrg: A new free team dbdocs workspace is made for it, so it can keep its members.
