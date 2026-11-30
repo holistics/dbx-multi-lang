@@ -205,6 +205,7 @@ modals:
       notPairable: # Why a dbdocs workspace is greyed out in the picker: a space pairs only with one of its kind
         teamOrgForPersonalSpace: A team dbdocs workspace can only pair with a dbdiagram team workspace.
         personalOrgForTeamWorkspace: A personal dbdocs workspace can only pair with your personal space.
+        paidOrgForTeamWorkspace: A dbdiagram team workspace can only pair with a free team dbdocs workspace.
 
   # ========================================
   # Import modal - Import diagram
