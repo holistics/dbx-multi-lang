@@ -186,6 +186,7 @@ modals:
     linkedDocumentDescription: "Review your changes to create a new version of this document:" # Description of the linked publish modal, followed by the document
     reviewChangesButton: Review changes # Button of the linked publish modal, opens the review
     emptyDiagramCannotPublish: This diagram is empty. Add some content before publishing. # Toast when publishing an empty diagram
+    orgWorkspaceNotLinkable: A dbdiagram Organization workspace cannot be set up with dbdocs yet. # Toast when publishing from, or setting up, a legacy Organization workspace
     getOnPortal: # Owner picks a dbdocs workspace (or none) to set a legacy space up on the portal, then confirms what it does
       paidTag: Paid # Tag on a dbdocs workspace with an active paid plan, in the picker
       materializeTitle: Move your diagrams to a new workspace? # Confirmation title: the personal space becomes a portal-billed workspace
