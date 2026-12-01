@@ -182,7 +182,8 @@ modals:
       linkPersonalMembers: あなた以外の dbdocs ワークスペースのすべてのメンバーが削除され、以降メンバーを追加できなくなります。プロジェクトはあなたに移転されます。
       linkName: dbdocs ワークスペースはこのワークスペースの名前を使用し、URL を維持します。
       linkPersonalName: dbdocs ワークスペースはあなたの名前を使用し、URL を維持します。
-      linkManaged: メンバーはその後、ワークスペースの設定で管理されます。この操作は元に戻せません。
+      linkManaged: メンバーはその後、ワークスペースの設定で管理されます。
+      cannotBeUndone: この操作は元に戻せません。
       confirm: 続行
       back: 戻る
   import:

@@ -179,7 +179,8 @@ modals:
       linkPersonalMembers: Mọi thành viên của workspace dbdocs ngoài bạn sẽ bị xóa, và không thể thêm thành viên sau này. Dự án của họ sẽ chuyển cho bạn.
       linkName: Workspace dbdocs sẽ lấy tên của workspace này và giữ nguyên URL.
       linkPersonalName: Workspace dbdocs sẽ lấy tên của bạn và giữ nguyên URL.
-      linkManaged: Thành viên sau đó được quản lý trong cài đặt workspace. Thao tác này không thể hoàn tác.
+      linkManaged: Thành viên sau đó được quản lý trong cài đặt workspace.
+      cannotBeUndone: Thao tác này không thể hoàn tác.
       confirm: Tiếp tục
       back: Quay lại
 

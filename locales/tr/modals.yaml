@@ -201,7 +201,8 @@ modals:
       linkPersonalMembers: dbdocs çalışma alanının sizin dışınızdaki tüm üyeleri kaldırılır ve daha sonra üye eklenemez. Projeleri size aktarılır.
       linkName: dbdocs çalışma alanı bu çalışma alanının adını alır ve URL'sini korur.
       linkPersonalName: dbdocs çalışma alanı adınızı alır ve URL'sini korur.
-      linkManaged: Üyeler daha sonra çalışma alanı ayarlarınızdan yönetilir. Bu işlem geri alınamaz.
+      linkManaged: Üyeler daha sonra çalışma alanı ayarlarınızdan yönetilir.
+      cannotBeUndone: Bu işlem geri alınamaz.
       confirm: Devam et
       back: Geri
 

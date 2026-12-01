@@ -201,7 +201,8 @@ modals:
       linkPersonalMembers: Sizdan tashqari dbdocs ish maydonining barcha a'zolari o'chiriladi va keyinchalik a'zo qo'shib bo'lmaydi. Ularning loyihalari sizga o'tkaziladi.
       linkName: dbdocs ish maydoni ushbu ish maydonining nomini oladi va o'z URL sini saqlab qoladi.
       linkPersonalName: dbdocs ish maydoni sizning ismingizni oladi va o'z URL sini saqlab qoladi.
-      linkManaged: A'zolar keyinchalik ish maydoni sozlamalarida boshqariladi. Bu bekor qilib bo'lmaydi.
+      linkManaged: A'zolar keyinchalik ish maydoni sozlamalarida boshqariladi.
+      cannotBeUndone: Bu bekor qilib bo'lmaydi.
       confirm: Davom etish
       back: Orqaga
 

@@ -182,7 +182,8 @@ modals:
       linkPersonalMembers: dbdocs 工作区中除您之外的所有成员都将被移除，且此后无法添加新成员。他们的项目将转移给您。
       linkName: dbdocs 工作区将使用此工作区的名称并保留其 URL。
       linkPersonalName: dbdocs 工作区将使用您的名称并保留其 URL。
-      linkManaged: 成员将在工作区设置中管理。此操作无法撤销。
+      linkManaged: 成员将在工作区设置中管理。
+      cannotBeUndone: 此操作无法撤销。
       confirm: 继续
       back: 返回
   import:

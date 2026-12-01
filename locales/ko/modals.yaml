@@ -204,7 +204,8 @@ modals:
       linkPersonalMembers: 귀하를 제외한 dbdocs 워크스페이스의 모든 멤버가 제거되며, 이후에는 멤버를 추가할 수 없습니다. 그들의 프로젝트는 귀하에게 이전됩니다.
       linkName: dbdocs 워크스페이스는 이 워크스페이스의 이름을 사용하고 URL을 유지합니다.
       linkPersonalName: dbdocs 워크스페이스는 귀하의 이름을 사용하고 URL을 유지합니다.
-      linkManaged: 멤버는 이후 워크스페이스 설정에서 관리됩니다. 이 작업은 취소할 수 없습니다.
+      linkManaged: 멤버는 이후 워크스페이스 설정에서 관리됩니다.
+      cannotBeUndone: 이 작업은 취소할 수 없습니다.
       confirm: 계속
       back: 뒤로
 

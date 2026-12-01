@@ -201,7 +201,8 @@ modals:
       linkPersonalMembers: Tous les membres de l'espace de travail dbdocs sauf vous sont supprimés, et aucun membre ne peut être ajouté ultérieurement. Leurs projets vous sont transférés.
       linkName: L'espace de travail dbdocs prend le nom de cet espace de travail et conserve son URL.
       linkPersonalName: L'espace de travail dbdocs prend votre nom et conserve son URL.
-      linkManaged: Les membres sont ensuite gérés dans les paramètres de votre espace de travail. Cette action est irréversible.
+      linkManaged: Les membres sont ensuite gérés dans les paramètres de votre espace de travail.
+      cannotBeUndone: Cette action est irréversible.
       confirm: Continuer
       back: Retour
 

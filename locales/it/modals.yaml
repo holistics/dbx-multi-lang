@@ -201,7 +201,8 @@ modals:
       linkPersonalMembers: Tutti i membri del workspace dbdocs eccetto te vengono rimossi e non è possibile aggiungerne altri in seguito. I loro progetti vengono trasferiti a te.
       linkName: Il workspace dbdocs assume il nome di questo workspace e mantiene il suo URL.
       linkPersonalName: Il workspace dbdocs assume il tuo nome e mantiene il suo URL.
-      linkManaged: I membri vengono poi gestiti nelle impostazioni del tuo workspace. Questa operazione non può essere annullata.
+      linkManaged: I membri vengono poi gestiti nelle impostazioni del tuo workspace.
+      cannotBeUndone: Questa operazione non può essere annullata.
       confirm: Continua
       back: Indietro
 
