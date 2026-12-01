@@ -173,7 +173,7 @@ modals:
       linkWorkspace: Workspace này giữ nguyên sơ đồ, thành viên và lời mời, và chuyển sang gói miễn phí. Thành viên có thể sử dụng lại khi bạn chọn gói Team.
       orgJoins: "{name} sẽ được gộp vào và giữ nguyên URL."
       newOrg: Một workspace dbdocs miễn phí mới được tạo cho nó.
-      newTeamOrg: Một workspace team dbdocs miễn phí mới được tạo để giữ nguyên thành viên.
+      newTeamOrg: Một team workspace dbdocs miễn phí mới được tạo để giữ nguyên thành viên.
       appBilledBilling: Thanh toán không thay đổi. Mỗi gói vẫn thanh toán trên ứng dụng riêng.
       linkMembers: "Thành viên của workspace dbdocs sẽ được thay thế bởi thành viên của workspace này. {count} thành viên chỉ có trên dbdocs sẽ mất quyền truy cập, và dự án của họ sẽ chuyển cho bạn."
       linkPersonalMembers: Mọi thành viên của workspace dbdocs ngoài bạn sẽ bị xóa, và không thể thêm thành viên sau này. Dự án của họ sẽ chuyển cho bạn.
