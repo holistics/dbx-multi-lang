@@ -188,20 +188,18 @@ modals:
     askOwnerToSetUpDbdocs: Solo il proprietario di questo diagramma può configurare dbdocs. Chiedi al proprietario di pubblicarlo prima.
     getOnPortal:
       paidTag: A pagamento
-      materializeTitle: Spostare i tuoi diagrammi in un nuovo workspace?
-      linkTitle: Configurare questo workspace nei nuovi piani?
       appBilledTitle: Collegare con dbdocs?
-      materializeWorkspace: Viene creato un nuovo workspace gratuito e tutti i tuoi diagrammi fuori da un workspace vengono spostati al suo interno.
-      linkWorkspace: Questo workspace mantiene i suoi diagrammi, membri e inviti, e passa al piano gratuito. I membri potranno usarlo di nuovo una volta scelto un piano Team.
-      orgJoins: "{name} vi si unisce e mantiene il suo URL."
-      newOrg: Viene creato un nuovo workspace dbdocs gratuito per esso.
-      newTeamOrg: Viene creato un nuovo workspace di team dbdocs gratuito per mantenere i suoi membri.
-      appBilledBilling: La fatturazione non cambia. Ogni piano rimane sulla propria app.
-      linkMembers: "I membri del workspace dbdocs vengono sostituiti da quelli di questo workspace. {count} membro/i presenti solo in dbdocs perdono l'accesso e i loro progetti vengono trasferiti a te."
-      linkPersonalMembers: Tutti i membri del workspace dbdocs eccetto te vengono rimossi e non è possibile aggiungerne altri in seguito. I loro progetti vengono trasferiti a te.
-      linkName: Il workspace dbdocs assume il nome di questo workspace e mantiene il suo URL.
-      linkPersonalName: Il workspace dbdocs assume il tuo nome e mantiene il suo URL.
-      linkManaged: I membri vengono poi gestiti nelle impostazioni del tuo workspace.
+      materializeWorkspace: I tuoi diagrammi verranno spostati in un nuovo workspace collegato a dbdocs.
+      linkWorkspace: Questo workspace sarà collegato a dbdocs.
+      orgJoins: "Il tuo workspace dbdocs \"{name}\" sarà collegato e manterrà il suo URL."
+      newOrg: Verrà creato un nuovo workspace dbdocs.
+      newTeamOrg: Verrà creato un nuovo workspace di team dbdocs.
+      appBilledBilling: La tua fatturazione attuale non cambierà.
+      linkMembers: "I {count} membro/i del workspace dbdocs saranno sostituiti dai membri di questo workspace."
+      linkPersonalMembers: Tutti gli altri membri del workspace dbdocs saranno rimossi.
+      linkName: Il workspace dbdocs utilizzerà il nome di questo workspace.
+      linkPersonalName: Il workspace dbdocs utilizzerà il tuo nome.
+      linkManaged: I membri saranno gestiti nelle impostazioni del tuo workspace.
       cannotBeUndone: Questa operazione non può essere annullata.
       confirm: Continua
       back: Indietro

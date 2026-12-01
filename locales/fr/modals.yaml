@@ -188,20 +188,18 @@ modals:
     askOwnerToSetUpDbdocs: Seul le propriétaire de ce diagramme peut configurer dbdocs. Demandez au propriétaire de le publier en premier.
     getOnPortal:
       paidTag: Payant
-      materializeTitle: Déplacer vos diagrammes vers un nouvel espace de travail ?
-      linkTitle: Configurer cet espace de travail sur les nouveaux plans ?
       appBilledTitle: Lier avec dbdocs ?
-      materializeWorkspace: Un nouvel espace de travail gratuit est créé, et tous vos diagrammes hors d'un espace de travail y sont déplacés.
-      linkWorkspace: Cet espace de travail conserve ses diagrammes, membres et invitations, et passe au plan gratuit. Les membres pourront l'utiliser à nouveau une fois que vous aurez choisi un plan Team.
-      orgJoins: "{name} le rejoint et conserve son URL."
-      newOrg: Un nouvel espace de travail dbdocs gratuit est créé pour lui.
-      newTeamOrg: Un nouvel espace de travail d'équipe dbdocs gratuit est créé pour qu'il puisse conserver ses membres.
-      appBilledBilling: La facturation ne change pas. Chaque plan reste sur sa propre application.
-      linkMembers: "Les membres de l'espace de travail dbdocs sont remplacés par ceux de cet espace de travail. {count} membre(s) uniquement dans dbdocs perdent l'accès, et leurs projets vous sont transférés."
-      linkPersonalMembers: Tous les membres de l'espace de travail dbdocs sauf vous sont supprimés, et aucun membre ne peut être ajouté ultérieurement. Leurs projets vous sont transférés.
-      linkName: L'espace de travail dbdocs prend le nom de cet espace de travail et conserve son URL.
-      linkPersonalName: L'espace de travail dbdocs prend votre nom et conserve son URL.
-      linkManaged: Les membres sont ensuite gérés dans les paramètres de votre espace de travail.
+      materializeWorkspace: Vos diagrammes seront déplacés dans un nouvel espace de travail lié à dbdocs.
+      linkWorkspace: Cet espace de travail sera lié à dbdocs.
+      orgJoins: "Votre espace de travail dbdocs \"{name}\" sera lié et conservera son URL."
+      newOrg: Un nouvel espace de travail dbdocs sera créé.
+      newTeamOrg: Un nouvel espace de travail d'équipe dbdocs sera créé.
+      appBilledBilling: Votre facturation actuelle ne changera pas.
+      linkMembers: "Les {count} membre(s) de l'espace de travail dbdocs seront remplacés par les membres de cet espace de travail."
+      linkPersonalMembers: Tous les autres membres de l'espace de travail dbdocs seront supprimés.
+      linkName: L'espace de travail dbdocs utilisera le nom de cet espace de travail.
+      linkPersonalName: L'espace de travail dbdocs utilisera votre nom.
+      linkManaged: Les membres seront gérés dans les paramètres de votre espace de travail.
       cannotBeUndone: Cette action est irréversible.
       confirm: Continuer
       back: Retour

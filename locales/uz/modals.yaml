@@ -188,20 +188,18 @@ modals:
     askOwnerToSetUpDbdocs: Faqat ushbu diagramma egasi dbdocs'ni sozlashi mumkin. Egasidan avval nashr qilishni so'rang.
     getOnPortal:
       paidTag: Pullik
-      materializeTitle: Diagrammalaringizni yangi ish maydoniga ko'chirasizmi?
-      linkTitle: Bu ish maydonini yangi rejalarga o'rnatasizmi?
       appBilledTitle: dbdocs bilan bog'laysizmi?
-      materializeWorkspace: Yangi bepul ish maydoni yaratiladi va ish maydonidan tashqaridagi barcha diagrammalaringiz unga ko'chiriladi.
-      linkWorkspace: Bu ish maydoni o'z diagrammalari, a'zolari va takliflarini saqlab qoladi hamda bepul rejaga o'tadi. A'zolar Team rejasini tanlaganingizdan so'ng uni yana ishlatishi mumkin.
-      orgJoins: "{name} unga qo'shiladi va o'z URL sini saqlab qoladi."
-      newOrg: U uchun yangi bepul dbdocs ish maydoni yaratiladi.
-      newTeamOrg: U uchun yangi bepul jamoa dbdocs ish maydoni yaratiladi, shunda a'zolarini saqlab qolishi mumkin.
-      appBilledBilling: To'lov o'zgarmaydi. Har bir reja o'z ilovasida qoladi.
-      linkMembers: "dbdocs ish maydonining a'zolari ushbu ish maydonining a'zolari bilan almashtiriladi. Faqat dbdocs'da bo'lgan {count} a'zo kirish huquqini yo'qotadi va ularning loyihalari sizga o'tkaziladi."
-      linkPersonalMembers: Sizdan tashqari dbdocs ish maydonining barcha a'zolari o'chiriladi va keyinchalik a'zo qo'shib bo'lmaydi. Ularning loyihalari sizga o'tkaziladi.
-      linkName: dbdocs ish maydoni ushbu ish maydonining nomini oladi va o'z URL sini saqlab qoladi.
-      linkPersonalName: dbdocs ish maydoni sizning ismingizni oladi va o'z URL sini saqlab qoladi.
-      linkManaged: A'zolar keyinchalik ish maydoni sozlamalarida boshqariladi.
+      materializeWorkspace: Diagrammalaringiz dbdocs bilan bog'langan yangi ish maydoniga ko'chiriladi.
+      linkWorkspace: Bu ish maydoni dbdocs bilan bog'lanadi.
+      orgJoins: "dbdocs ish maydoningiz \"{name}\" bog'lanadi va o'z URL sini saqlab qoladi."
+      newOrg: Yangi dbdocs ish maydoni yaratiladi.
+      newTeamOrg: Yangi jamoa dbdocs ish maydoni yaratiladi.
+      appBilledBilling: Joriy to'lovingiz o'zgarmaydi.
+      linkMembers: "dbdocs ish maydonining {count} a'zosi ushbu ish maydonining a'zolari bilan almashtiriladi."
+      linkPersonalMembers: dbdocs ish maydonining boshqa barcha a'zolari o'chiriladi.
+      linkName: dbdocs ish maydoni ushbu ish maydonining nomidan foydalanadi.
+      linkPersonalName: dbdocs ish maydoni sizning ismingizdan foydalanadi.
+      linkManaged: A'zolar ish maydoni sozlamalarida boshqariladi.
       cannotBeUndone: Bu bekor qilib bo'lmaydi.
       confirm: Davom etish
       back: Orqaga

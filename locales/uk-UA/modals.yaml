@@ -188,20 +188,18 @@ modals:
     askOwnerToSetUpDbdocs: Лише власник цієї діаграми може налаштувати dbdocs. Попросіть власника спочатку опублікувати її.
     getOnPortal:
       paidTag: Платний
-      materializeTitle: Перемістити ваші діаграми до нового workspace?
-      linkTitle: Налаштувати цей workspace на нових тарифах?
       appBilledTitle: Пов'язати з dbdocs?
-      materializeWorkspace: Створюється новий безкоштовний workspace, і всі ваші діаграми поза workspace переміщуються до нього.
-      linkWorkspace: Цей workspace зберігає свої діаграми, учасників та запрошення і переходить на безкоштовний тариф. Учасники зможуть користуватися ним знову після вибору тарифу Team.
-      orgJoins: "{name} приєднується до нього та зберігає свій URL."
-      newOrg: Для нього створюється новий безкоштовний workspace dbdocs.
-      newTeamOrg: Для нього створюється новий безкоштовний командний workspace dbdocs, щоб зберегти учасників.
-      appBilledBilling: Оплата не змінюється. Кожен тариф залишається у своєму додатку.
-      linkMembers: "Учасники workspace dbdocs замінюються учасниками цього workspace. {count} учасник(ів), що є лише в dbdocs, втрачають доступ, а їхні проєкти переходять до вас."
-      linkPersonalMembers: Усі учасники workspace dbdocs, крім вас, видаляються, і додавати нових учасників надалі неможливо. Їхні проєкти переходять до вас.
-      linkName: Workspace dbdocs отримує назву цього workspace і зберігає свій URL.
-      linkPersonalName: Workspace dbdocs отримує ваше ім'я і зберігає свій URL.
-      linkManaged: Учасниками потім керують у налаштуваннях workspace.
+      materializeWorkspace: Ваші діаграми буде переміщено до нового workspace, пов'язаного з dbdocs.
+      linkWorkspace: Цей workspace буде пов'язано з dbdocs.
+      orgJoins: "Ваш workspace dbdocs \"{name}\" буде пов'язано та збереже свій URL."
+      newOrg: Буде створено новий workspace dbdocs.
+      newTeamOrg: Буде створено новий командний workspace dbdocs.
+      appBilledBilling: Ваша поточна оплата не зміниться.
+      linkMembers: "{count} учасник(ів) workspace dbdocs буде замінено учасниками цього workspace."
+      linkPersonalMembers: Усіх інших учасників workspace dbdocs буде видалено.
+      linkName: Workspace dbdocs використовуватиме назву цього workspace.
+      linkPersonalName: Workspace dbdocs використовуватиме ваше ім'я.
+      linkManaged: Учасниками керуватимуть у налаштуваннях workspace.
       cannotBeUndone: Це не можна скасувати.
       confirm: Продовжити
       back: Назад

@@ -169,20 +169,18 @@ modals:
     askOwnerToSetUpDbdocs: このダイアグラムのオーナーのみが dbdocs を設定できます。オーナーに先に公開するよう依頼してください。
     getOnPortal:
       paidTag: 有料
-      materializeTitle: ダイアグラムを新しいワークスペースに移動しますか？
-      linkTitle: このワークスペースを新しいプランに設定しますか？
       appBilledTitle: dbdocs とリンクしますか？
-      materializeWorkspace: 新しい無料ワークスペースが作成され、ワークスペース外のすべてのダイアグラムがそこに移動されます。
-      linkWorkspace: このワークスペースはダイアグラム、メンバー、招待を保持したまま無料プランに移行します。Team プランを選択すると、メンバーは再び利用できるようになります。
-      orgJoins: "{name} がそこに参加し、URL を維持します。"
-      newOrg: そのための新しい無料 dbdocs ワークスペースが作成されます。
-      newTeamOrg: メンバーを維持できるよう、新しい無料チーム dbdocs ワークスペースが作成されます。
-      appBilledBilling: 請求は変わりません。各プランはそれぞれのアプリに残ります。
-      linkMembers: "dbdocs ワークスペースのメンバーがこのワークスペースのメンバーに置き換えられます。dbdocs のみに存在する {count} 名のメンバーはアクセスを失い、プロジェクトはあなたに移転されます。"
-      linkPersonalMembers: あなた以外の dbdocs ワークスペースのすべてのメンバーが削除され、以降メンバーを追加できなくなります。プロジェクトはあなたに移転されます。
-      linkName: dbdocs ワークスペースはこのワークスペースの名前を使用し、URL を維持します。
-      linkPersonalName: dbdocs ワークスペースはあなたの名前を使用し、URL を維持します。
-      linkManaged: メンバーはその後、ワークスペースの設定で管理されます。
+      materializeWorkspace: ダイアグラムは dbdocs にリンクされた新しいワークスペースに移動されます。
+      linkWorkspace: このワークスペースは dbdocs とリンクされます。
+      orgJoins: "あなたの dbdocs ワークスペース「{name}」がリンクされ、URL は維持されます。"
+      newOrg: 新しい dbdocs ワークスペースが作成されます。
+      newTeamOrg: 新しいチーム dbdocs ワークスペースが作成されます。
+      appBilledBilling: 現在の請求は変わりません。
+      linkMembers: "dbdocs ワークスペースの {count} 名のメンバーがこのワークスペースのメンバーに置き換えられます。"
+      linkPersonalMembers: dbdocs ワークスペースの他のすべてのメンバーが削除されます。
+      linkName: dbdocs ワークスペースはこのワークスペースの名前を使用します。
+      linkPersonalName: dbdocs ワークスペースはあなたの名前を使用します。
+      linkManaged: メンバーはワークスペース設定で管理されます。
       cannotBeUndone: この操作は元に戻せません。
       confirm: 続行
       back: 戻る

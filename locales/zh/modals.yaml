@@ -169,19 +169,17 @@ modals:
     askOwnerToSetUpDbdocs: 只有该图表的所有者才能为其设置 dbdocs。请联系所有者先进行发布。
     getOnPortal:
       paidTag: 付费
-      materializeTitle: 将您的图表移动到新工作区？
-      linkTitle: 在新方案中设置此工作区？
       appBilledTitle: 与 dbdocs 关联？
-      materializeWorkspace: 将创建一个新的免费工作区，所有不在工作区内的图表都会移入其中。
-      linkWorkspace: 此工作区保留其图表、成员和邀请，并切换到免费方案。选择 Team 方案后，成员可以再次使用。
-      orgJoins: "{name} 加入其中并保留其 URL。"
-      newOrg: 将为其创建一个新的免费 dbdocs 工作区。
-      newTeamOrg: 将为其创建一个新的免费团队 dbdocs 工作区，以保留其成员。
-      appBilledBilling: 账单不变。每个方案保留在各自的应用中。
-      linkMembers: "dbdocs 工作区的成员将被此工作区的成员替换。仅在 dbdocs 中的 {count} 名成员将失去访问权限，其项目将转移给您。"
-      linkPersonalMembers: dbdocs 工作区中除您之外的所有成员都将被移除，且此后无法添加新成员。他们的项目将转移给您。
-      linkName: dbdocs 工作区将使用此工作区的名称并保留其 URL。
-      linkPersonalName: dbdocs 工作区将使用您的名称并保留其 URL。
+      materializeWorkspace: 您的图表将移入与 dbdocs 关联的新工作区。
+      linkWorkspace: 此工作区将与 dbdocs 关联。
+      orgJoins: "您的 dbdocs 工作区"{name}"将被关联并保留其 URL。"
+      newOrg: 将创建一个新的 dbdocs 工作区。
+      newTeamOrg: 将创建一个新的团队 dbdocs 工作区。
+      appBilledBilling: 您当前的账单不会更改。
+      linkMembers: "dbdocs 工作区的 {count} 名成员将被此工作区的成员替换。"
+      linkPersonalMembers: dbdocs 工作区的所有其他成员将被移除。
+      linkName: dbdocs 工作区将使用此工作区的名称。
+      linkPersonalName: dbdocs 工作区将使用您的名称。
       linkManaged: 成员将在工作区设置中管理。
       cannotBeUndone: 此操作无法撤销。
       confirm: 继续

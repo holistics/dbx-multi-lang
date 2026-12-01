@@ -188,20 +188,18 @@ modals:
     askOwnerToSetUpDbdocs: Bu diyagramın dbdocs ayarlarını yalnızca sahibi yapabilir. Sahibinden önce yayımlamasını isteyin.
     getOnPortal:
       paidTag: Ücretli
-      materializeTitle: Diyagramlarınız yeni bir çalışma alanına taşınsın mı?
-      linkTitle: Bu çalışma alanı yeni planlara geçirilsin mi?
       appBilledTitle: dbdocs ile bağlansın mı?
-      materializeWorkspace: Yeni bir ücretsiz çalışma alanı oluşturulur ve çalışma alanı dışındaki tüm diyagramlarınız oraya taşınır.
-      linkWorkspace: Bu çalışma alanı diyagramlarını, üyelerini ve davetlerini korur ve ücretsiz plana geçer. Üyeler, bir Team planı seçtikten sonra tekrar kullanabilir.
-      orgJoins: "{name} buna katılır ve URL'sini korur."
-      newOrg: Bunun için yeni bir ücretsiz dbdocs çalışma alanı oluşturulur.
-      newTeamOrg: Üyelerini koruyabilmesi için yeni bir ücretsiz ekip dbdocs çalışma alanı oluşturulur.
-      appBilledBilling: Faturalandırma değişmez. Her plan kendi uygulamasında kalır.
-      linkMembers: "dbdocs çalışma alanının üyeleri bu çalışma alanının üyeleriyle değiştirilir. Yalnızca dbdocs'ta olan {count} üye erişimini kaybeder ve projeleri size aktarılır."
-      linkPersonalMembers: dbdocs çalışma alanının sizin dışınızdaki tüm üyeleri kaldırılır ve daha sonra üye eklenemez. Projeleri size aktarılır.
-      linkName: dbdocs çalışma alanı bu çalışma alanının adını alır ve URL'sini korur.
-      linkPersonalName: dbdocs çalışma alanı adınızı alır ve URL'sini korur.
-      linkManaged: Üyeler daha sonra çalışma alanı ayarlarınızdan yönetilir.
+      materializeWorkspace: Diyagramlarınız dbdocs ile bağlantılı yeni bir çalışma alanına taşınacak.
+      linkWorkspace: Bu çalışma alanı dbdocs ile bağlanacak.
+      orgJoins: "dbdocs çalışma alanınız \"{name}\" bağlanacak ve URL'sini koruyacak."
+      newOrg: Yeni bir dbdocs çalışma alanı oluşturulacak.
+      newTeamOrg: Yeni bir ekip dbdocs çalışma alanı oluşturulacak.
+      appBilledBilling: Mevcut faturalandırmanız değişmeyecek.
+      linkMembers: "dbdocs çalışma alanının {count} üyesi bu çalışma alanının üyeleriyle değiştirilecek."
+      linkPersonalMembers: dbdocs çalışma alanının diğer tüm üyeleri kaldırılacak.
+      linkName: dbdocs çalışma alanı bu çalışma alanının adını kullanacak.
+      linkPersonalName: dbdocs çalışma alanı adınızı kullanacak.
+      linkManaged: Üyeler çalışma alanı ayarlarınızdan yönetilecek.
       cannotBeUndone: Bu işlem geri alınamaz.
       confirm: Devam et
       back: Geri

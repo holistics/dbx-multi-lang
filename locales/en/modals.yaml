@@ -189,20 +189,18 @@ modals:
     orgWorkspaceNotLinkable: A dbdiagram Organization workspace cannot be set up with dbdocs yet. # Toast when publishing from, or setting up, a legacy Organization workspace
     getOnPortal: # Owner picks a dbdocs workspace (or none) to set a legacy space up on the portal, then confirms what it does
       paidTag: Paid # Tag on a dbdocs workspace with an active paid plan, in the picker
-      materializeTitle: Move your diagrams to a new workspace? # Confirmation title: the personal space becomes a portal-billed workspace
-      linkTitle: Set up this workspace on the new plans? # Confirmation title: an unpaid legacy team workspace is linked as portal-billed
-      appBilledTitle: Link with dbdocs? # Confirmation title: the space is linked and keeps billing on each app
-      materializeWorkspace: A new free workspace is made, and all your diagrams outside a workspace move into it.
-      linkWorkspace: This workspace keeps its diagrams, members and invitations, and moves to the free plan. Members can use it again once you pick a Team plan.
-      orgJoins: "{name} joins it and keeps its URL." # Shown when a free dbdocs workspace is picked for a portal-billed workspace
-      newOrg: A new free dbdocs workspace is made for it.
-      newTeamOrg: A new free team dbdocs workspace is made for it, so it can keep its members.
-      appBilledBilling: Billing does not change. Each plan stays on its own app.
-      linkMembers: "The dbdocs workspace's members are replaced by this workspace's. {count} member(s) only in dbdocs lose access, and their projects move to you."
-      linkPersonalMembers: Every member of the dbdocs workspace but you is removed, and no member can be added later. Their projects move to you.
-      linkName: The dbdocs workspace takes this workspace's name and keeps its URL.
-      linkPersonalName: The dbdocs workspace takes your name and keeps its URL.
-      linkManaged: Members are then managed in your workspace settings.
+      appBilledTitle: Link with dbdocs?
+      materializeWorkspace: Your diagrams will move into a new workspace linked with dbdocs.
+      linkWorkspace: This workspace will be linked with dbdocs.
+      orgJoins: Your dbdocs workspace "{name}" will be linked and keep its URL.
+      newOrg: A new dbdocs workspace will be created.
+      newTeamOrg: A new team dbdocs workspace will be created.
+      appBilledBilling: Your current billing will not change.
+      linkMembers: "The dbdocs workspace's {count} member(s) will be replaced by this workspace's members."
+      linkPersonalMembers: All other members of the dbdocs workspace will be removed.
+      linkName: The dbdocs workspace will use this workspace's name.
+      linkPersonalName: The dbdocs workspace will use your name.
+      linkManaged: Members will be managed in your workspace settings.
       cannotBeUndone: This cannot be undone.
       confirm: Continue # Confirm button
       back: Back # Back to the picker

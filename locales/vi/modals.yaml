@@ -166,20 +166,18 @@ modals:
     askOwnerToSetUpDbdocs: Chỉ chủ sở hữu của sơ đồ này mới có thể thiết lập dbdocs. Hãy yêu cầu chủ sở hữu xuất bản trước.
     getOnPortal:
       paidTag: Trả phí
-      materializeTitle: Chuyển sơ đồ sang workspace mới?
-      linkTitle: Thiết lập workspace này trên gói mới?
       appBilledTitle: Liên kết với dbdocs?
-      materializeWorkspace: Một workspace miễn phí mới được tạo, và tất cả sơ đồ ngoài workspace sẽ được chuyển vào đó.
-      linkWorkspace: Workspace này giữ nguyên sơ đồ, thành viên và lời mời, và chuyển sang gói miễn phí. Thành viên có thể sử dụng lại khi bạn chọn gói Team.
-      orgJoins: "{name} sẽ được gộp vào và giữ nguyên URL."
-      newOrg: Một workspace dbdocs miễn phí mới được tạo cho nó.
-      newTeamOrg: Một team workspace dbdocs miễn phí mới được tạo để giữ nguyên thành viên.
-      appBilledBilling: Thanh toán không thay đổi. Mỗi gói vẫn thanh toán trên ứng dụng riêng.
-      linkMembers: "Thành viên của workspace dbdocs sẽ được thay thế bởi thành viên của workspace này. {count} thành viên chỉ có trên dbdocs sẽ mất quyền truy cập, và dự án của họ sẽ chuyển cho bạn."
-      linkPersonalMembers: Mọi thành viên của workspace dbdocs ngoài bạn sẽ bị xóa, và không thể thêm thành viên sau này. Dự án của họ sẽ chuyển cho bạn.
-      linkName: Workspace dbdocs sẽ lấy tên của workspace này và giữ nguyên URL.
-      linkPersonalName: Workspace dbdocs sẽ lấy tên của bạn và giữ nguyên URL.
-      linkManaged: Thành viên sau đó được quản lý trong cài đặt workspace.
+      materializeWorkspace: Sơ đồ của bạn sẽ được chuyển vào một workspace mới liên kết với dbdocs.
+      linkWorkspace: Workspace này sẽ được liên kết với dbdocs.
+      orgJoins: Workspace dbdocs "{name}" sẽ được liên kết và giữ nguyên URL.
+      newOrg: Một workspace dbdocs mới sẽ được tạo.
+      newTeamOrg: Một team workspace dbdocs mới sẽ được tạo.
+      appBilledBilling: Thanh toán hiện tại của bạn sẽ không thay đổi.
+      linkMembers: "{count} thành viên của workspace dbdocs sẽ được thay thế bởi thành viên của workspace này."
+      linkPersonalMembers: Tất cả thành viên khác của workspace dbdocs sẽ bị xóa.
+      linkName: Workspace dbdocs sẽ sử dụng tên của workspace này.
+      linkPersonalName: Workspace dbdocs sẽ sử dụng tên của bạn.
+      linkManaged: Thành viên sẽ được quản lý trong cài đặt workspace.
       cannotBeUndone: Thao tác này không thể hoàn tác.
       confirm: Tiếp tục
       back: Quay lại
