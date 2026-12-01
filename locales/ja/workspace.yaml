@@ -176,6 +176,8 @@ workspace:
     showSidebar: サイドバーを表示
     hideSidebar: サイドバーを非表示
     switchWorkspace: ワークスペースを切り替え
+    setUpDbdocs: dbdocs を設定
+    alreadySetUp: このワークスペースはすでに dbdocs で設定されています。
   noPermission: ダイアグラムを作成する権限がありません
   diagramLimitReached: ダイアグラムの上限に達しました
   emptyDiagrams:
@@ -240,6 +242,24 @@ workspace:
       upgradeRequired: トークンの作成と API へのアクセスには、プランをアップグレードしてください
       ownerOnly: 新しいトークンを生成できるのはワークスペースのオーナーのみです
 
+  appBilledBillingTab:
+    currentPlan: 現在のプラン
+    monthly: 月額
+    annual: 年額
+    billedOnDbdiagram: このプランは dbdiagram で請求されます。プラン、支払い方法、請求書の変更はそちらで行ってください。
+    manageFromDbdiagram: dbdiagram で管理
+    nextPayment: "次回のお支払いは {amount} で、{date} に請求されます。"
+    cancelledOn: "プランは {date} にキャンセルされました。"
+    paymentMethod: お支払い方法
+    noPaymentMethod: お支払い方法なし
+    invoicing: 請求
+    lastPayment: "最終支払い：{date}"
+    noPaymentMade: まだお支払いはありません
+    loadFailed: dbdiagram から請求情報を読み込めませんでした。
+  appBilledPeopleTab:
+    members: メンバー
+    membersTooltip: ロールに関係なく、すべてのメンバーと保留中の招待がここにカウントされます。追加するには、dbdiagram でプランを変更してください。
+    personalNoMembers: 個人ワークスペースにはメンバーがいません。代わりにダイアグラムを個別に共有してください。
   settingsTab:
     generalTitle: 一般
     displayNameLabel: 表示名

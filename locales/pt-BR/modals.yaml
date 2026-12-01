@@ -185,6 +185,7 @@ modals:
     linkedDocumentDescription: "Revise suas alterações para criar uma nova versão deste documento:"
     reviewChangesButton: "Revisar alterações"
     emptyDiagramCannotPublish: "Este diagrama está vazio. Adicione conteúdo antes de publicar."
+    orgWorkspaceNotLinkable: "Um workspace de Organização do dbdiagram ainda não pode ser configurado com o dbdocs."
     askOwnerToSetUpDbdocs: Apenas o proprietário deste diagrama pode configurar o dbdocs. Peça ao proprietário para publicá-lo primeiro.
     getOnPortal:
       paidTag: Pago

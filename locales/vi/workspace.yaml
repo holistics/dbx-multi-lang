@@ -173,6 +173,8 @@ workspace:
     showSidebar: Hiện thanh bên
     hideSidebar: Ẩn thanh bên
     switchWorkspace: Chuyển workspace
+    setUpDbdocs: Thiết lập dbdocs
+    alreadySetUp: Workspace này đã được thiết lập với dbdocs.
   noPermission: Bạn không có quyền tạo diagram
   diagramLimitReached: Đã đạt giới hạn diagram
 
@@ -242,6 +244,24 @@ workspace:
       upgradeRequired: Vui lòng nâng cấp gói của bạn để tạo token và truy cập API
       ownerOnly: Chỉ chủ sở hữu workspace mới có thể tạo token mới
 
+  appBilledBillingTab:
+    currentPlan: Gói hiện tại
+    monthly: Hàng tháng
+    annual: Hàng năm
+    billedOnDbdiagram: Gói này được thanh toán trên dbdiagram. Thay đổi gói, phương thức thanh toán hoặc hóa đơn ở đó.
+    manageFromDbdiagram: Quản lý từ dbdiagram
+    nextPayment: "Khoản thanh toán tiếp theo là {amount}, được tính vào {date}."
+    cancelledOn: "Gói đã bị hủy vào {date}."
+    paymentMethod: Phương thức thanh toán
+    noPaymentMethod: Chưa có phương thức thanh toán
+    invoicing: Hóa đơn
+    lastPayment: "Thanh toán gần nhất: {date}"
+    noPaymentMade: Chưa có thanh toán nào
+    loadFailed: Không thể tải thông tin thanh toán từ dbdiagram.
+  appBilledPeopleTab:
+    members: Thành viên
+    membersTooltip: Mỗi thành viên và lời mời đang chờ đều được tính ở đây, bất kể vai trò. Để thêm người, hãy thay đổi gói trên dbdiagram.
+    personalNoMembers: Workspace cá nhân không có thành viên. Hãy chia sẻ sơ đồ riêng lẻ.
   settingsTab:
     generalTitle: Chung
     displayNameLabel: Tên hiển thị
