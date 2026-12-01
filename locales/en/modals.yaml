@@ -205,11 +205,6 @@ modals:
       linkManaged: Members are then managed in your workspace settings. This cannot be undone.
       confirm: Continue # Confirm button
       back: Back # Back to the picker
-      notLinkable: # Why a dbdocs workspace is greyed out in the picker: a space links only with one of its kind
-        teamOrgForPersonalSpace: A team dbdocs workspace can only link with a dbdiagram team workspace.
-        personalOrgForTeamWorkspace: A personal dbdocs workspace can only link with your personal space.
-        paidOrgForTeamWorkspace: A dbdiagram team workspace can only link with a free team dbdocs workspace.
-        paidOrgForPaidSpace: Your personal space already has a paid plan, so it can only link with a free dbdocs workspace.
 
   # ========================================
   # Import modal - Import diagram
