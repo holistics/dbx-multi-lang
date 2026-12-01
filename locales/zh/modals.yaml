@@ -172,7 +172,7 @@ modals:
       appBilledTitle: 与 dbdocs 关联？
       materializeWorkspace: 您的图表将移入与 dbdocs 关联的新工作区。
       linkWorkspace: 此工作区将与 dbdocs 关联。
-      orgJoins: "您的 dbdocs 工作区"{name}"将被关联并保留其 URL。"
+      orgJoins: '您的 dbdocs 工作区"{name}"将被关联并保留其 URL。'
       newOrg: 将创建一个新的 dbdocs 工作区。
       newTeamOrg: 将创建一个新的团队 dbdocs 工作区。
       appBilledBilling: 您当前的账单不会更改。
