@@ -186,6 +186,24 @@ modals:
     reviewChangesButton: "Revisar alterações"
     emptyDiagramCannotPublish: "Este diagrama está vazio. Adicione conteúdo antes de publicar."
     askOwnerToSetUpDbdocs: Apenas o proprietário deste diagrama pode configurar o dbdocs. Peça ao proprietário para publicá-lo primeiro.
+    getOnPortal:
+      paidTag: Pago
+      materializeTitle: Mover seus diagramas para um novo workspace?
+      linkTitle: Configurar este workspace nos novos planos?
+      appBilledTitle: Vincular com dbdocs?
+      materializeWorkspace: Um novo workspace gratuito é criado e todos os seus diagramas fora de um workspace são movidos para ele.
+      linkWorkspace: Este workspace mantém seus diagramas, membros e convites, e muda para o plano gratuito. Os membros poderão usá-lo novamente quando você escolher um plano Team.
+      orgJoins: "{name} entra e mantém sua URL."
+      newOrg: Um novo workspace dbdocs gratuito é criado para ele.
+      newTeamOrg: Um novo workspace de equipe dbdocs gratuito é criado para que ele possa manter seus membros.
+      appBilledBilling: O faturamento não muda. Cada plano permanece em seu próprio aplicativo.
+      linkMembers: "Os membros do workspace dbdocs são substituídos pelos deste workspace. {count} membro(s) apenas no dbdocs perdem o acesso e seus projetos são transferidos para você."
+      linkPersonalMembers: Todos os membros do workspace dbdocs exceto você são removidos e nenhum membro pode ser adicionado depois. Seus projetos são transferidos para você.
+      linkName: O workspace dbdocs assume o nome deste workspace e mantém sua URL.
+      linkPersonalName: O workspace dbdocs assume seu nome e mantém sua URL.
+      linkManaged: Os membros são então gerenciados nas configurações do seu workspace. Isso não pode ser desfeito.
+      confirm: Continuar
+      back: Voltar
 
   # ========================================
   # Import modal - Import diagram
