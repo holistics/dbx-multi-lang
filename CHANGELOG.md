@@ -1,6 +1,14 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## v1.5.17 (Dec 2, 2026)
+### Misc
+* Add copywriting for publishing a diagram to dbdocs, including the publish-first modal and the publish-in-progress text
+* Say that a new dbdocs project is private by default, and that the workspace is still being set up
+* Add copywriting for linking a legacy dbdiagram workspace or personal space with a dbdocs workspace, and why a link is not possible
+* Add copywriting for the Portal People and Billing tabs of a workspace billed on dbdiagram
+* Allow @ and . in the document name error message
+
 ## v1.5.16 (Nov 23, 2026)
 ### Misc
 * Add copywriting for SCIM provisioning, including the role attribute guide and the Deactivated member badge
