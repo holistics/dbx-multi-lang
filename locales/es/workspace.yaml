@@ -279,6 +279,24 @@ workspace:
   # ========================================
   # Settings Tab - Portal workspace Settings page (rename + url-name + delete)
   # ========================================
+  appBilledBillingTab:
+    currentPlan: Plan actual
+    monthly: Mensual
+    annual: Anual
+    billedOnDbdiagram: Este plan se factura en dbdiagram. Cambia el plan, el método de pago o las facturas allí.
+    manageFromDbdiagram: Gestionar desde dbdiagram
+    nextPayment: "Tu próximo pago es {amount}, cobrado el {date}."
+    cancelledOn: "El plan fue cancelado el {date}."
+    paymentMethod: Método de pago
+    noPaymentMethod: Sin método de pago
+    invoicing: Facturación
+    lastPayment: "Último pago: {date}"
+    noPaymentMade: Aún no se ha realizado ningún pago
+    loadFailed: No se pudieron cargar los detalles de facturación desde dbdiagram.
+  appBilledPeopleTab:
+    members: Miembros
+    membersTooltip: Cada miembro e invitación pendiente cuenta aquí, independientemente del rol. Para añadir más, cambia el plan en dbdiagram.
+    personalNoMembers: Un espacio de trabajo personal no tiene miembros. Comparte los diagramas individualmente.
   settingsTab:
     generalTitle: General # "General" section heading
     displayNameLabel: Nombre para mostrar # Display name field label

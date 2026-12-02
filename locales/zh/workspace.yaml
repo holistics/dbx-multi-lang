@@ -240,6 +240,24 @@ workspace:
       upgradeRequired: 请升级你的方案以创建令牌并访问我们的 API
       ownerOnly: 只有工作区所有者才能生成新令牌
 
+  appBilledBillingTab:
+    currentPlan: 当前方案
+    monthly: 月付
+    annual: 年付
+    billedOnDbdiagram: 此方案在 dbdiagram 上计费。请在那里更改方案、付款方式或发票。
+    manageFromDbdiagram: 从 dbdiagram 管理
+    nextPayment: "下次付款为 {amount}，将于 {date} 扣款。"
+    cancelledOn: "方案已于 {date} 取消。"
+    paymentMethod: 付款方式
+    noPaymentMethod: 无付款方式
+    invoicing: 账单
+    lastPayment: "上次付款：{date}"
+    noPaymentMade: 尚未付款
+    loadFailed: 无法从 dbdiagram 加载账单详情。
+  appBilledPeopleTab:
+    members: 成员
+    membersTooltip: 无论角色如何，每位成员和待处理的邀请都会计入此处。如需添加更多成员，请在 dbdiagram 上更改方案。
+    personalNoMembers: 个人工作区没有成员。请逐个共享图表。
   settingsTab:
     generalTitle: 通用
     displayNameLabel: 显示名称

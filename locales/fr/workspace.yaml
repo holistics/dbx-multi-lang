@@ -275,6 +275,24 @@ workspace:
       upgradeRequired: Veuillez passer à un plan supérieur pour utiliser les API
       ownerOnly: Seul le propriétaire peut générer des jetons
 
+  appBilledBillingTab:
+    currentPlan: Plan actuel
+    monthly: Mensuel
+    annual: Annuel
+    billedOnDbdiagram: Ce plan est facturé sur dbdiagram. Modifiez le plan, le moyen de paiement ou les factures là-bas.
+    manageFromDbdiagram: Gérer depuis dbdiagram
+    nextPayment: "Votre prochain paiement est de {amount}, débité le {date}."
+    cancelledOn: "Le plan a été annulé le {date}."
+    paymentMethod: Moyen de paiement
+    noPaymentMethod: Aucun moyen de paiement
+    invoicing: Facturation
+    lastPayment: "Dernier paiement : {date}"
+    noPaymentMade: Aucun paiement effectué
+    loadFailed: Impossible de charger les détails de facturation depuis dbdiagram.
+  appBilledPeopleTab:
+    members: Membres
+    membersTooltip: Chaque membre et invitation en attente est compté ici, quel que soit le rôle. Pour en ajouter, modifiez le plan sur dbdiagram.
+    personalNoMembers: "Un espace de travail personnel n'a pas de membres. Partagez les diagrammes individuellement."
   settingsTab:
     generalTitle: Général
     displayNameLabel: Nom d'affichage
