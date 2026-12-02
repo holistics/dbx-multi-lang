@@ -285,6 +285,8 @@ workspace:
     annual: Yillik
     billedOnDbdiagram: "Bu reja dbdiagram orqali to'lanadi. Reja, to'lov usuli yoki hisob-fakturalarni o'sha yerda o'zgartiring."
     manageFromDbdiagram: dbdiagram orqali boshqarish
+    billedOnDbdocs: "Bu reja dbdocs orqali to'lanadi. Rejani, to'lov usulini yoki hisob-fakturalarni o'sha yerda o'zgartiring."
+    manageFromDbdocs: dbdocs orqali boshqarish
     nextPayment: "Keyingi to'lovingiz {amount}, {date} da yechiladi."
     cancelledOn: "Reja {date} da bekor qilindi."
     paymentMethod: "To'lov usuli"

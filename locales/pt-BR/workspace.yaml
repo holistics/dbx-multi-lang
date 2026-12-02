@@ -282,6 +282,8 @@ workspace:
     annual: Anual
     billedOnDbdiagram: Este plano é cobrado no dbdiagram. Altere o plano, método de pagamento ou faturas por lá.
     manageFromDbdiagram: Gerenciar pelo dbdiagram
+    billedOnDbdocs: Este plano é cobrado no dbdocs. Altere o plano, a forma de pagamento ou as faturas lá.
+    manageFromDbdocs: Gerenciar pelo dbdocs
     nextPayment: "Seu próximo pagamento é de {amount}, cobrado em {date}."
     cancelledOn: "O plano foi cancelado em {date}."
     paymentMethod: Método de pagamento

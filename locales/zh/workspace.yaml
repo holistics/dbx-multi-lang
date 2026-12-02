@@ -246,6 +246,8 @@ workspace:
     annual: 年付
     billedOnDbdiagram: 此方案在 dbdiagram 上计费。请在那里更改方案、付款方式或发票。
     manageFromDbdiagram: 从 dbdiagram 管理
+    billedOnDbdocs: 此方案在 dbdocs 计费。请在 dbdocs 更改方案、付款方式或发票。
+    manageFromDbdocs: 从 dbdocs 管理
     nextPayment: "下次付款为 {amount}，将于 {date} 扣款。"
     cancelledOn: "方案已于 {date} 取消。"
     paymentMethod: 付款方式

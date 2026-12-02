@@ -285,6 +285,8 @@ workspace:
     annual: Yıllık
     billedOnDbdiagram: Bu plan dbdiagram üzerinden faturalandırılmaktadır. Plan, ödeme yöntemi veya faturaları oradan değiştirin.
     manageFromDbdiagram: dbdiagram'dan yönet
+    billedOnDbdocs: Bu plan dbdocs üzerinden faturalandırılır. Planı, ödeme yöntemini veya faturaları orada değiştirin.
+    manageFromDbdocs: "dbdocs'tan yönet"
     nextPayment: "Bir sonraki ödemeniz {amount} olup {date} tarihinde tahsil edilecektir."
     cancelledOn: "Plan {date} tarihinde iptal edildi."
     paymentMethod: Ödeme yöntemi
