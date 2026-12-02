@@ -191,8 +191,6 @@ workspace:
     showSidebar: Kenar çubuğunu göster
     hideSidebar: Kenar çubuğunu gizle
     switchWorkspace: Çalışma alanını değiştir
-    setUpDbdocs: dbdocs kur
-    alreadySetUp: Bu çalışma alanı zaten dbdocs ile kurulmuş.
   noPermission: Diyagram oluşturma izniniz yok
   diagramLimitReached: Diyagram sınırına ulaşıldı
 

@@ -191,8 +191,6 @@ workspace:
     showSidebar: Показати бічну панель
     hideSidebar: Сховати бічну панель
     switchWorkspace: Змінити робочий простір
-    setUpDbdocs: Налаштувати dbdocs
-    alreadySetUp: Цей робочий простір вже налаштовано з dbdocs.
   noPermission: У вас немає дозволу створювати діаграми
   diagramLimitReached: Досягнуто ліміт діаграм
 

@@ -173,8 +173,6 @@ workspace:
     showSidebar: Hiện thanh bên
     hideSidebar: Ẩn thanh bên
     switchWorkspace: Chuyển workspace
-    setUpDbdocs: Thiết lập dbdocs
-    alreadySetUp: Workspace này đã được thiết lập với dbdocs.
   noPermission: Bạn không có quyền tạo diagram
   diagramLimitReached: Đã đạt giới hạn diagram
 

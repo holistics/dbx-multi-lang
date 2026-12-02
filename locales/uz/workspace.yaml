@@ -191,8 +191,6 @@ workspace:
     showSidebar: Yon panelni ko'rsatish
     hideSidebar: Yon panelni yashirish
     switchWorkspace: Ish maydonini almashtirish
-    setUpDbdocs: dbdocs sozlash
-    alreadySetUp: Bu ish maydoni allaqachon dbdocs bilan sozlangan.
   noPermission: Diagramma yaratish uchun ruxsatingiz yo'q
   diagramLimitReached: Diagramma limitiga yetildi
 

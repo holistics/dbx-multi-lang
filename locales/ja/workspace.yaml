@@ -176,8 +176,6 @@ workspace:
     showSidebar: サイドバーを表示
     hideSidebar: サイドバーを非表示
     switchWorkspace: ワークスペースを切り替え
-    setUpDbdocs: dbdocs を設定
-    alreadySetUp: このワークスペースはすでに dbdocs で設定されています。
   noPermission: ダイアグラムを作成する権限がありません
   diagramLimitReached: ダイアグラムの上限に達しました
   emptyDiagrams:

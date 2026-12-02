@@ -191,8 +191,6 @@ workspace:
     showSidebar: Mostrar barra lateral
     hideSidebar: Ocultar barra lateral
     switchWorkspace: Alternar workspace
-    setUpDbdocs: Configurar dbdocs
-    alreadySetUp: Este workspace já está configurado com o dbdocs.
   noPermission: Você não tem permissão para criar diagramas
   diagramLimitReached: Limite de diagramas atingido
 

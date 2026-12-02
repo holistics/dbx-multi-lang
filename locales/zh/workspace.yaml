@@ -176,8 +176,6 @@ workspace:
     showSidebar: 显示侧边栏
     hideSidebar: 隐藏侧边栏
     switchWorkspace: 切换工作区
-    setUpDbdocs: 设置 dbdocs
-    alreadySetUp: 此工作区已设置 dbdocs。
   noPermission: 您没有创建图表的权限
   diagramLimitReached: 已达到图表数量限制
   emptyDiagrams:

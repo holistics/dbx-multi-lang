@@ -192,8 +192,6 @@ workspace:
     showSidebar: 사이드바 표시
     hideSidebar: 사이드바 숨기기
     switchWorkspace: 워크스페이스 전환
-    setUpDbdocs: dbdocs 설정
-    alreadySetUp: 이 워크스페이스는 이미 dbdocs로 설정되어 있습니다.
   noPermission: 다이어그램을 만들 권한이 없습니다
   diagramLimitReached: 다이어그램 한도에 도달했습니다
 
