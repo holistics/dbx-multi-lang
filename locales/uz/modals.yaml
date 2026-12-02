@@ -178,7 +178,7 @@ modals:
     viewExistingDocuments: "Mavjud hujjatlarni ko'rish"
     documentUrlPreview: "Hujjatingiz manzili: {url}"
     documentNameEmpty: "Hujjat nomi bo'sh bo'lishi mumkin emas"
-    documentNameInvalid: "Hujjat nomida faqat harflar, raqamlar, bo'shliqlar, \"-\" yoki \"_\" bo'lishi mumkin"
+    documentNameInvalid: "Hujjat nomida faqat harflar, raqamlar, bo'shliqlar, \"-\", \"_\", \"@\" yoki \".\" bo'lishi mumkin"
     documentNameNoLetterOrDigit: "Hujjat nomida kamida bitta harf yoki raqam bo'lishi kerak"
     documentNameExists: "Bu ish maydonida shu nomli hujjat allaqachon mavjud."
     askOwnerToPublishDocument: "Bu diagrammada hali nashr qilingan hujjat yo'q. Avval diagramma egasidan uni nashr qilishni so'rang, keyin yangi versiyalar qo'shishingiz mumkin."

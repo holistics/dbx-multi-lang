@@ -156,7 +156,7 @@ modals:
     viewExistingDocuments: Xem các tài liệu đã có
     documentUrlPreview: "Tài liệu của bạn sẽ ở {url}"
     documentNameEmpty: Tên tài liệu không được để trống
-    documentNameInvalid: 'Tên tài liệu chỉ được chứa chữ cái, chữ số, khoảng trắng, "-" hoặc "_"'
+    documentNameInvalid: 'Tên tài liệu chỉ được chứa chữ cái, chữ số, khoảng trắng, "-", "_", "@" hoặc "."'
     documentNameNoLetterOrDigit: Tên tài liệu phải có ít nhất một chữ cái hoặc chữ số
     documentNameExists: Đã có tài liệu trùng tên trong workspace này.
     askOwnerToPublishDocument: Sơ đồ này chưa có tài liệu nào được xuất bản. Hãy nhờ chủ sơ đồ xuất bản trước, sau đó bạn có thể thêm phiên bản mới.

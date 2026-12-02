@@ -159,7 +159,7 @@ modals:
     viewExistingDocuments: 既存のドキュメントを表示
     documentUrlPreview: "ドキュメントの URL は {url} になります"
     documentNameEmpty: ドキュメント名を入力してください
-    documentNameInvalid: 'ドキュメント名には英数字、スペース、"-"、"_" のみ使用できます'
+    documentNameInvalid: 'ドキュメント名には英数字、スペース、"-"、"_"、"@"、"." のみ使用できます'
     documentNameNoLetterOrDigit: ドキュメント名には英字または数字を 1 文字以上含めてください
     documentNameExists: このワークスペースには同じ名前のドキュメントがすでにあります。
     askOwnerToPublishDocument: この図にはまだ公開されたドキュメントがありません。まず図のオーナーに公開を依頼してください。その後、新しいバージョンを追加できます。

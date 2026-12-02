@@ -178,7 +178,7 @@ modals:
     viewExistingDocuments: Ver documentos existentes
     documentUrlPreview: "Tu documento estará en {url}"
     documentNameEmpty: El nombre del documento no puede estar vacío
-    documentNameInvalid: 'El nombre del documento solo puede contener letras, números, espacios, "-" o "_"'
+    documentNameInvalid: 'El nombre del documento solo puede contener letras, números, espacios, "-", "_", "@" o "."'
     documentNameNoLetterOrDigit: El nombre del documento debe contener al menos una letra o un número
     documentNameExists: Ya existe un documento con este nombre en este espacio de trabajo.
     askOwnerToPublishDocument: Este diagrama aún no tiene un documento publicado. Pide al propietario del diagrama que lo publique primero y después podrás añadir nuevas versiones.

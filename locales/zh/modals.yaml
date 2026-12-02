@@ -159,7 +159,7 @@ modals:
     viewExistingDocuments: 查看已有文档
     documentUrlPreview: "你的文档地址将是 {url}"
     documentNameEmpty: 文档名称不能为空
-    documentNameInvalid: '文档名称只能包含字母、数字、空格、"-" 或 "_"'
+    documentNameInvalid: '文档名称只能包含字母、数字、空格、"-"、"_"、"@" 或 "."'
     documentNameNoLetterOrDigit: 文档名称必须至少包含一个字母或数字
     documentNameExists: 此工作区中已存在同名文档。
     askOwnerToPublishDocument: 此图表还没有已发布的文档。请先让图表所有者发布，之后你就可以添加新版本。

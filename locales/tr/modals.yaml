@@ -178,7 +178,7 @@ modals:
     viewExistingDocuments: Mevcut belgeleri görüntüle
     documentUrlPreview: "Belgeniz şu adreste olacak: {url}"
     documentNameEmpty: Belge adı boş olamaz
-    documentNameInvalid: 'Belge adı yalnızca harf, rakam, boşluk, "-" veya "_" içerebilir'
+    documentNameInvalid: 'Belge adı yalnızca harf, rakam, boşluk, "-", "_", "@" veya "." içerebilir'
     documentNameNoLetterOrDigit: Belge adı en az bir harf veya rakam içermelidir
     documentNameExists: Bu çalışma alanında bu ada sahip bir belge zaten var.
     askOwnerToPublishDocument: Bu diyagramın henüz yayımlanmış bir belgesi yok. Önce diyagram sahibinden yayımlamasını isteyin, ardından yeni sürümler ekleyebilirsiniz.

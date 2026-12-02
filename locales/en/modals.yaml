@@ -179,7 +179,7 @@ modals:
     viewExistingDocuments: View existing documents # Link to view existing documents popover
     documentUrlPreview: "Your document will be at {url}" # URL preview under the document name
     documentNameEmpty: Document name cannot be empty # Validation error
-    documentNameInvalid: 'Document name can only contain letters, numbers, spaces, "-" or "_"' # Validation error
+    documentNameInvalid: 'Document name can only contain letters, numbers, spaces, "-", "_", "@" or "."' # Validation error
     documentNameNoLetterOrDigit: Document name must contain at least one letter or digit # Validation error, the name gives no URL
     documentNameExists: A document with this name already exists in this workspace. # Validation error for a taken name
     askOwnerToPublishDocument: This diagram has no published document yet. Ask the diagram owner to publish it first, then you can add new versions. # Editor message when the diagram has no document
