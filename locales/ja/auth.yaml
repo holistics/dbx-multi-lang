@@ -6,7 +6,6 @@ auth:
   # Login Page - Email/password login
   # ========================================
   login:
-    email: メールアドレス # Email input label
     loginWithGithub: GitHub でログイン # Social login button (GitHub)
     loginWithMicrosoft: Microsoft でログイン # Social login button (Microsoft)
 
@@ -18,8 +17,6 @@ auth:
     processing: 処理中... # Loading state (OAuth redirect)
     justAMomentPleaseWait: 少々お待ちください... # Loading message (OAuth redirect)
     signedInAs: ログイン中のアカウント # Session label (SSO indicator)
-    failedSignInGitHub: GitHub でのログインに失敗しました # Error toast (GitHub OAuth)
-    failedSignInMicrosoft: Microsoft でのログインに失敗しました。もう一度お試しください！ # Error toast (Microsoft OAuth)
 
   # ========================================
   # Form Errors - Validation error messages
@@ -43,8 +40,6 @@ auth:
     didntReceiveOtp: OTP が届きませんか？ # Help text (resend section)
     resendOtp: OTP を再送信 # Resend button
     resendAfter: '{counter}秒後に OTP を再送信できます' # Timer label (disabled state)
-    submit: 送信 # OTP submit button
-    sendOtpFailed: OTP の送信に失敗しました。もう一度お試しください！ # Error toast
 
     # OTP error messages, picked by the API errorCode (TDD-122)
     errors:
@@ -75,11 +70,6 @@ auth:
   # Additional Errors - Extra error messages
   # ========================================
   additional:
-    unknownError: 不明なエラー # Fallback error
-    invalidOtp: 無効な OTP です。もう一度お試しください！ # OTP validation error
-    cannotValidateOtp: OTP を検証できません。もう一度お試しください！ # OTP validation failure
-    emailNotVerified: メールアドレスが確認されていません。Microsoft アカウントで確認してください。 # MS email verification
-    cannotSignInMicrosoftSSO: Microsoft SSO でサインインできません。もう一度お試しください！ # MS SSO error
     cannotSignIn: サインインできません。もう一度お試しください！ # Generic sign-in error
     failedReloadProject: ログイン後のプロジェクトの再読み込みに失敗しました。ページを更新してください。 # Reload error
     loginError: ログインエラー # Generic login error
