@@ -298,7 +298,6 @@ workspace:
   appBilledPeopleTab:
     members: Учасники
     membersTooltip: Тут враховуються всі учасники та очікувані запрошення, незалежно від ролі. Щоб додати більше, змініть план на dbdiagram.
-    personalNoMembers: Особистий робочий простір не має учасників. Натомість діліться діаграмами окремо.
   settingsTab:
     generalTitle: Загальні # "General" section heading
     displayNameLabel: Відображуване ім'я # Display name field label

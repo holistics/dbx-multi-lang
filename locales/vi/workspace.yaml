@@ -261,7 +261,6 @@ workspace:
   appBilledPeopleTab:
     members: Thành viên
     membersTooltip: Mỗi thành viên và lời mời đang chờ đều được tính ở đây, bất kể vai trò. Để thêm người, hãy thay đổi gói trên dbdiagram.
-    personalNoMembers: Workspace cá nhân không có thành viên. Hãy chia sẻ sơ đồ riêng lẻ.
   settingsTab:
     generalTitle: Chung
     displayNameLabel: Tên hiển thị

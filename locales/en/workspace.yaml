@@ -301,7 +301,6 @@ workspace:
   appBilledPeopleTab: # Portal People tab of a workspace still billed on dbdiagram: members are added to the plan there
     members: Members # Label before the "used/limit" count
     membersTooltip: Every member and pending invitation counts here, whatever the role. To add more, change the plan on dbdiagram. # Tooltip on the Members label
-    personalNoMembers: A personal workspace has no members. Share diagrams one by one instead. # Shown instead of the count for a personal space
   settingsTab:
     generalTitle: General # "General" section heading
     displayNameLabel: Display name # Display name field label

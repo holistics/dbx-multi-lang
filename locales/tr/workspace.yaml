@@ -298,7 +298,6 @@ workspace:
   appBilledPeopleTab:
     members: Üyeler
     membersTooltip: Rolden bağımsız olarak her üye ve bekleyen davet burada sayılır. Daha fazla eklemek için dbdiagram'da planı değiştirin.
-    personalNoMembers: Kişisel bir çalışma alanının üyesi yoktur. Bunun yerine diyagramları tek tek paylaşın.
   settingsTab:
     generalTitle: Genel # "General" section heading
     displayNameLabel: Görünen ad # Display name field label

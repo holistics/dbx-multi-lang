@@ -297,7 +297,6 @@ workspace:
   appBilledPeopleTab:
     members: 멤버
     membersTooltip: 역할에 관계없이 모든 멤버와 대기 중인 초대가 여기에 집계됩니다. 더 추가하려면 dbdiagram에서 플랜을 변경하세요.
-    personalNoMembers: 개인 워크스페이스에는 멤버가 없습니다. 대신 다이어그램을 개별적으로 공유하세요.
   settingsTab:
     generalTitle: 일반
     displayNameLabel: 표시 이름

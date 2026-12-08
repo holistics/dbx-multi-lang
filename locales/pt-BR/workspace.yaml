@@ -295,7 +295,6 @@ workspace:
   appBilledPeopleTab:
     members: Membros
     membersTooltip: Cada membro e convite pendente é contado aqui, independentemente do papel. Para adicionar mais, altere o plano no dbdiagram.
-    personalNoMembers: Um workspace pessoal não tem membros. Compartilhe os diagramas individualmente.
   settingsTab:
     generalTitle: Geral
     displayNameLabel: Nome de exibição

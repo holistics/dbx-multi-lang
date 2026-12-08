@@ -298,7 +298,6 @@ workspace:
   appBilledPeopleTab:
     members: "A'zolar"
     membersTooltip: "Bu yerda roldan qat'i nazar, barcha a'zolar va kutilayotgan takliflar hisobga olinadi. Ko'proq qo'shish uchun dbdiagram da rejani o'zgartiring."
-    personalNoMembers: "Shaxsiy ish maydonida a'zolar yo'q. Buning o'rniga diagrammalarni alohida ulashing."
   settingsTab:
     generalTitle: Umumiy # "General" section heading
     displayNameLabel: Ko'rinadigan nom # Display name field label

@@ -294,7 +294,6 @@ workspace:
   appBilledPeopleTab:
     members: Membres
     membersTooltip: Chaque membre et invitation en attente est compté ici, quel que soit le rôle. Pour en ajouter, modifiez le plan sur dbdiagram.
-    personalNoMembers: "Un espace de travail personnel n'a pas de membres. Partagez les diagrammes individuellement."
   settingsTab:
     generalTitle: Général
     displayNameLabel: Nom d'affichage

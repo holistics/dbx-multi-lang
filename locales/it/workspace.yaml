@@ -295,7 +295,6 @@ workspace:
   appBilledPeopleTab:
     members: Membri
     membersTooltip: Ogni membro e invito in sospeso è conteggiato qui, indipendentemente dal ruolo. Per aggiungerne altri, modifica il piano su dbdiagram.
-    personalNoMembers: Un workspace personale non ha membri. Condividi i diagrammi singolarmente.
   settingsTab:
     generalTitle: "Generale"
     displayNameLabel: "Nome visualizzato"

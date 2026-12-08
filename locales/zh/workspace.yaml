@@ -259,7 +259,6 @@ workspace:
   appBilledPeopleTab:
     members: 成员
     membersTooltip: 无论角色如何，每位成员和待处理的邀请都会计入此处。如需添加更多成员，请在 dbdiagram 上更改方案。
-    personalNoMembers: 个人工作区没有成员。请逐个共享图表。
   settingsTab:
     generalTitle: 通用
     displayNameLabel: 显示名称

@@ -259,7 +259,6 @@ workspace:
   appBilledPeopleTab:
     members: メンバー
     membersTooltip: ロールに関係なく、すべてのメンバーと保留中の招待がここにカウントされます。追加するには、dbdiagram でプランを変更してください。
-    personalNoMembers: 個人ワークスペースにはメンバーがいません。代わりにダイアグラムを個別に共有してください。
   settingsTab:
     generalTitle: 一般
     displayNameLabel: 表示名

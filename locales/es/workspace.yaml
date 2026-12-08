@@ -298,7 +298,6 @@ workspace:
   appBilledPeopleTab:
     members: Miembros
     membersTooltip: Cada miembro e invitación pendiente cuenta aquí, independientemente del rol. Para añadir más, cambia el plan en dbdiagram.
-    personalNoMembers: Un espacio de trabajo personal no tiene miembros. Comparte los diagramas individualmente.
   settingsTab:
     generalTitle: General # "General" section heading
     displayNameLabel: Nombre para mostrar # Display name field label
