@@ -281,22 +281,13 @@ workspace:
   # ========================================
   appBilledBillingTab:
     currentPlan: Поточний план
-    monthly: Щомісячно
-    annual: Щорічно
     billedOnDbdiagram: Цей план оплачується на dbdiagram. Змініть план, спосіб оплати або рахунки там.
     manageFromDbdiagram: Керувати з dbdiagram
-    nextPayment: "Наступний платіж — {amount}, буде стягнуто {date}."
-    cancelledOn: "План скасовано {date}."
-    paymentMethod: Спосіб оплати
-    noPaymentMethod: Спосіб оплати відсутній
-    invoicing: Виставлення рахунків
-    lastPayment: "Останній платіж: {date}"
-    noPaymentMade: Платежів ще не було
-    loadFailed: Не вдалося завантажити деталі оплати з dbdiagram.
+    billedOnDbdocs: Цей план оплачується в dbdocs. Змініть план, спосіб оплати або рахунки там.
+    manageFromDbdocs: Керувати з dbdocs
   appBilledPeopleTab:
     members: Учасники
     membersTooltip: Тут враховуються всі учасники та очікувані запрошення, незалежно від ролі. Щоб додати більше, змініть план на dbdiagram.
-    personalNoMembers: Особистий робочий простір не має учасників. Натомість діліться діаграмами окремо.
   settingsTab:
     generalTitle: Загальні # "General" section heading
     displayNameLabel: Відображуване ім'я # Display name field label

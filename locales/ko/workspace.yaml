@@ -280,22 +280,13 @@ workspace:
 
   appBilledBillingTab:
     currentPlan: 현재 플랜
-    monthly: 월간
-    annual: 연간
     billedOnDbdiagram: 이 플랜은 dbdiagram에서 청구됩니다. 플랜, 결제 수단 또는 청구서는 해당 페이지에서 변경하세요.
     manageFromDbdiagram: dbdiagram에서 관리
-    nextPayment: "다음 결제는 {amount}이며, {date}에 청구됩니다."
-    cancelledOn: "플랜이 {date}에 취소되었습니다."
-    paymentMethod: 결제 수단
-    noPaymentMethod: 결제 수단 없음
-    invoicing: 청구
-    lastPayment: "마지막 결제: {date}"
-    noPaymentMade: 아직 결제 내역이 없습니다
-    loadFailed: dbdiagram에서 청구 정보를 불러올 수 없습니다.
+    billedOnDbdocs: 이 플랜은 dbdocs에서 청구됩니다. 플랜, 결제 수단 또는 청구서는 해당 페이지에서 변경하세요.
+    manageFromDbdocs: dbdocs에서 관리
   appBilledPeopleTab:
     members: 멤버
     membersTooltip: 역할에 관계없이 모든 멤버와 대기 중인 초대가 여기에 집계됩니다. 더 추가하려면 dbdiagram에서 플랜을 변경하세요.
-    personalNoMembers: 개인 워크스페이스에는 멤버가 없습니다. 대신 다이어그램을 개별적으로 공유하세요.
   settingsTab:
     generalTitle: 일반
     displayNameLabel: 표시 이름

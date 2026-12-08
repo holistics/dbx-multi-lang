@@ -1,5 +1,11 @@
 # Changelog
 All notable changes to this project will be documented in this file.
+ 
+## v1.5.18 (Dec 8, 2026)
+### Misc
+* Add copywriting for the Portal Billing tab of a workspace billed on dbdocs
+* Remove copywriting for the Portal Billing tab for subscription details
+* Remove copywriting for the Portal People tab for member count section in personal workspace
 
 ## v1.5.17 (Dec 2, 2026)
 ### Misc
@@ -183,3 +189,5 @@ All notable changes to this project will be documented in this file.
 * Remove "Update an existing one" option for "Publish document (to dbdocs)" feature
 
 ...(to be updated)
+
+

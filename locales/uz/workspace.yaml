@@ -281,22 +281,13 @@ workspace:
   # ========================================
   appBilledBillingTab:
     currentPlan: Joriy reja
-    monthly: Oylik
-    annual: Yillik
     billedOnDbdiagram: "Bu reja dbdiagram orqali to'lanadi. Reja, to'lov usuli yoki hisob-fakturalarni o'sha yerda o'zgartiring."
     manageFromDbdiagram: dbdiagram orqali boshqarish
-    nextPayment: "Keyingi to'lovingiz {amount}, {date} da yechiladi."
-    cancelledOn: "Reja {date} da bekor qilindi."
-    paymentMethod: "To'lov usuli"
-    noPaymentMethod: "To'lov usuli yo'q"
-    invoicing: Hisob-faktura
-    lastPayment: "Oxirgi to'lov: {date}"
-    noPaymentMade: "Hali to'lov amalga oshirilmagan"
-    loadFailed: dbdiagram dan hisob-faktura maʼlumotlarini yuklab boʻlmadi.
+    billedOnDbdocs: "Bu reja dbdocs orqali to'lanadi. Rejani, to'lov usulini yoki hisob-fakturalarni o'sha yerda o'zgartiring."
+    manageFromDbdocs: dbdocs orqali boshqarish
   appBilledPeopleTab:
     members: "A'zolar"
     membersTooltip: "Bu yerda roldan qat'i nazar, barcha a'zolar va kutilayotgan takliflar hisobga olinadi. Ko'proq qo'shish uchun dbdiagram da rejani o'zgartiring."
-    personalNoMembers: "Shaxsiy ish maydonida a'zolar yo'q. Buning o'rniga diagrammalarni alohida ulashing."
   settingsTab:
     generalTitle: Umumiy # "General" section heading
     displayNameLabel: Ko'rinadigan nom # Display name field label

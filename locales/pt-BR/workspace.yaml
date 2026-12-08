@@ -278,22 +278,13 @@ workspace:
 
   appBilledBillingTab:
     currentPlan: Plano atual
-    monthly: Mensal
-    annual: Anual
     billedOnDbdiagram: Este plano é cobrado no dbdiagram. Altere o plano, método de pagamento ou faturas por lá.
     manageFromDbdiagram: Gerenciar pelo dbdiagram
-    nextPayment: "Seu próximo pagamento é de {amount}, cobrado em {date}."
-    cancelledOn: "O plano foi cancelado em {date}."
-    paymentMethod: Método de pagamento
-    noPaymentMethod: Nenhum método de pagamento
-    invoicing: Faturamento
-    lastPayment: "Último pagamento: {date}"
-    noPaymentMade: Nenhum pagamento realizado ainda
-    loadFailed: Não foi possível carregar os detalhes de cobrança do dbdiagram.
+    billedOnDbdocs: Este plano é cobrado no dbdocs. Altere o plano, método de pagamento ou faturas por lá.
+    manageFromDbdocs: Gerenciar pelo dbdocs
   appBilledPeopleTab:
     members: Membros
     membersTooltip: Cada membro e convite pendente é contado aqui, independentemente do papel. Para adicionar mais, altere o plano no dbdiagram.
-    personalNoMembers: Um workspace pessoal não tem membros. Compartilhe os diagramas individualmente.
   settingsTab:
     generalTitle: Geral
     displayNameLabel: Nome de exibição

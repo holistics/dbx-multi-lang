@@ -284,22 +284,13 @@ workspace:
   # ========================================
   appBilledBillingTab: # Portal Billing tab of a workspace still billed on dbdiagram: read-only, managed from dbdiagram
     currentPlan: Current plan # Section heading
-    monthly: Monthly # Billing period after the plan name, in brackets
-    annual: Annual # Billing period after the plan name, in brackets
     billedOnDbdiagram: This plan is billed on dbdiagram. Change the plan, payment method or invoices there. # Note under the plan
     manageFromDbdiagram: Manage from dbdiagram # The only button: opens the plan in dbdiagram's Billing page
-    nextPayment: "Your next payment is {amount}, charged on {date}." # {amount} is the currency code and price
-    cancelledOn: "The plan is cancelled on {date}."
-    paymentMethod: Payment method # Section heading
-    noPaymentMethod: No payment method
-    invoicing: Invoicing # Section heading
-    lastPayment: "Last payment: {date}"
-    noPaymentMade: No payment made yet
-    loadFailed: Could not load the billing details from dbdiagram. # Shown instead of the details when the read fails
+    billedOnDbdocs: This plan is billed on dbdocs. Change the plan, payment method or invoices there. # Note under the plan when only dbdocs bills the workspace
+    manageFromDbdocs: Manage from dbdocs # The only button when only dbdocs bills: opens the plan in dbdocs
   appBilledPeopleTab: # Portal People tab of a workspace still billed on dbdiagram: members are added to the plan there
     members: Members # Label before the "used/limit" count
     membersTooltip: Every member and pending invitation counts here, whatever the role. To add more, change the plan on dbdiagram. # Tooltip on the Members label
-    personalNoMembers: A personal workspace has no members. Share diagrams one by one instead. # Shown instead of the count for a personal space
   settingsTab:
     generalTitle: General # "General" section heading
     displayNameLabel: Display name # Display name field label
