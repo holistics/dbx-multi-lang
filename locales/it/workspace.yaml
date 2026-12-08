@@ -278,20 +278,10 @@ workspace:
 
   appBilledBillingTab:
     currentPlan: Piano attuale
-    monthly: Mensile
-    annual: Annuale
     billedOnDbdiagram: Questo piano è fatturato su dbdiagram. Modifica il piano, il metodo di pagamento o le fatture da lì.
     manageFromDbdiagram: Gestisci da dbdiagram
     billedOnDbdocs: Questo piano è fatturato su dbdocs. Modifica il piano, il metodo di pagamento o le fatture da lì.
     manageFromDbdocs: Gestisci da dbdocs
-    nextPayment: "Il prossimo pagamento è di {amount}, addebitato il {date}."
-    cancelledOn: "Il piano è stato annullato il {date}."
-    paymentMethod: Metodo di pagamento
-    noPaymentMethod: Nessun metodo di pagamento
-    invoicing: Fatturazione
-    lastPayment: "Ultimo pagamento: {date}"
-    noPaymentMade: Nessun pagamento effettuato
-    loadFailed: Impossibile caricare i dettagli di fatturazione da dbdiagram.
   appBilledPeopleTab:
     members: Membri
     membersTooltip: Ogni membro e invito in sospeso è conteggiato qui, indipendentemente dal ruolo. Per aggiungerne altri, modifica il piano su dbdiagram.

@@ -244,20 +244,10 @@ workspace:
 
   appBilledBillingTab:
     currentPlan: Gói hiện tại
-    monthly: Hàng tháng
-    annual: Hàng năm
     billedOnDbdiagram: Gói này được thanh toán trên dbdiagram. Thay đổi gói, phương thức thanh toán hoặc hóa đơn ở đó.
     manageFromDbdiagram: Quản lý từ dbdiagram
     billedOnDbdocs: Gói này được thanh toán trên dbdocs. Thay đổi gói, phương thức thanh toán hoặc hóa đơn ở đó.
     manageFromDbdocs: Quản lý từ dbdocs
-    nextPayment: "Khoản thanh toán tiếp theo là {amount}, được tính vào {date}."
-    cancelledOn: "Gói đã bị hủy vào {date}."
-    paymentMethod: Phương thức thanh toán
-    noPaymentMethod: Chưa có phương thức thanh toán
-    invoicing: Hóa đơn
-    lastPayment: "Thanh toán gần nhất: {date}"
-    noPaymentMade: Chưa có thanh toán nào
-    loadFailed: Không thể tải thông tin thanh toán từ dbdiagram.
   appBilledPeopleTab:
     members: Thành viên
     membersTooltip: Mỗi thành viên và lời mời đang chờ đều được tính ở đây, bất kể vai trò. Để thêm người, hãy thay đổi gói trên dbdiagram.

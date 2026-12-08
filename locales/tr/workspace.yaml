@@ -281,20 +281,10 @@ workspace:
   # ========================================
   appBilledBillingTab:
     currentPlan: Mevcut plan
-    monthly: Aylık
-    annual: Yıllık
     billedOnDbdiagram: Bu plan dbdiagram üzerinden faturalandırılmaktadır. Plan, ödeme yöntemi veya faturaları oradan değiştirin.
     manageFromDbdiagram: dbdiagram'dan yönet
     billedOnDbdocs: Bu plan dbdocs üzerinden faturalandırılmaktadır. Planı, ödeme yöntemini veya faturaları oradan değiştirin.
     manageFromDbdocs: "dbdocs'tan yönet"
-    nextPayment: "Bir sonraki ödemeniz {amount} olup {date} tarihinde tahsil edilecektir."
-    cancelledOn: "Plan {date} tarihinde iptal edildi."
-    paymentMethod: Ödeme yöntemi
-    noPaymentMethod: Ödeme yöntemi yok
-    invoicing: Faturalama
-    lastPayment: "Son ödeme: {date}"
-    noPaymentMade: Henüz ödeme yapılmadı
-    loadFailed: dbdiagram'dan fatura bilgileri yüklenemedi.
   appBilledPeopleTab:
     members: Üyeler
     membersTooltip: Rolden bağımsız olarak her üye ve bekleyen davet burada sayılır. Daha fazla eklemek için dbdiagram'da planı değiştirin.

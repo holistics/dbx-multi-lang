@@ -242,20 +242,10 @@ workspace:
 
   appBilledBillingTab:
     currentPlan: 現在のプラン
-    monthly: 月額
-    annual: 年額
     billedOnDbdiagram: このプランは dbdiagram で請求されます。プラン、支払い方法、請求書の変更はそちらで行ってください。
     manageFromDbdiagram: dbdiagram で管理
     billedOnDbdocs: このプランは dbdocs で請求されます。プラン、支払い方法、請求書の変更はそちらで行ってください。
     manageFromDbdocs: dbdocs で管理
-    nextPayment: "次回のお支払いは {amount} で、{date} に請求されます。"
-    cancelledOn: "プランは {date} にキャンセルされました。"
-    paymentMethod: お支払い方法
-    noPaymentMethod: お支払い方法なし
-    invoicing: 請求
-    lastPayment: "最終支払い：{date}"
-    noPaymentMade: まだお支払いはありません
-    loadFailed: dbdiagram から請求情報を読み込めませんでした。
   appBilledPeopleTab:
     members: メンバー
     membersTooltip: ロールに関係なく、すべてのメンバーと保留中の招待がここにカウントされます。追加するには、dbdiagram でプランを変更してください。
