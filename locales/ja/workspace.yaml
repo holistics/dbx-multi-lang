@@ -246,7 +246,7 @@ workspace:
     annual: 年額
     billedOnDbdiagram: このプランは dbdiagram で請求されます。プラン、支払い方法、請求書の変更はそちらで行ってください。
     manageFromDbdiagram: dbdiagram で管理
-    billedOnDbdocs: このプランは dbdocs で請求されます。プラン、支払い方法、請求書は dbdocs で変更してください。
+    billedOnDbdocs: このプランは dbdocs で請求されます。プラン、支払い方法、請求書の変更はそちらで行ってください。
     manageFromDbdocs: dbdocs で管理
     nextPayment: "次回のお支払いは {amount} で、{date} に請求されます。"
     cancelledOn: "プランは {date} にキャンセルされました。"

@@ -284,7 +284,7 @@ workspace:
     annual: 연간
     billedOnDbdiagram: 이 플랜은 dbdiagram에서 청구됩니다. 플랜, 결제 수단 또는 청구서는 해당 페이지에서 변경하세요.
     manageFromDbdiagram: dbdiagram에서 관리
-    billedOnDbdocs: 이 플랜은 dbdocs에서 청구됩니다. 플랜, 결제 수단 또는 청구서는 dbdocs에서 변경하세요.
+    billedOnDbdocs: 이 플랜은 dbdocs에서 청구됩니다. 플랜, 결제 수단 또는 청구서는 해당 페이지에서 변경하세요.
     manageFromDbdocs: dbdocs에서 관리
     nextPayment: "다음 결제는 {amount}이며, {date}에 청구됩니다."
     cancelledOn: "플랜이 {date}에 취소되었습니다."

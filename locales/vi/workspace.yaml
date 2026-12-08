@@ -248,7 +248,7 @@ workspace:
     annual: Hàng năm
     billedOnDbdiagram: Gói này được thanh toán trên dbdiagram. Thay đổi gói, phương thức thanh toán hoặc hóa đơn ở đó.
     manageFromDbdiagram: Quản lý từ dbdiagram
-    billedOnDbdocs: Gói này được thanh toán trên dbdocs. Hãy thay đổi gói, phương thức thanh toán hoặc hóa đơn ở đó.
+    billedOnDbdocs: Gói này được thanh toán trên dbdocs. Thay đổi gói, phương thức thanh toán hoặc hóa đơn ở đó.
     manageFromDbdocs: Quản lý từ dbdocs
     nextPayment: "Khoản thanh toán tiếp theo là {amount}, được tính vào {date}."
     cancelledOn: "Gói đã bị hủy vào {date}."
