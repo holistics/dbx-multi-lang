@@ -6,7 +6,6 @@ auth:
   # Login Page - Email/password login
   # ========================================
   login:
-    email: Електронна пошта # Email input label
     loginWithGithub: Увійти через GitHub # Social login button (GitHub)
     loginWithMicrosoft: Увійти через Microsoft # Social login button (Microsoft)
 
@@ -18,8 +17,6 @@ auth:
     processing: Обробка... # Loading state (OAuth redirect)
     justAMomentPleaseWait: Зачекайте, будь ласка... # Loading message (OAuth redirect)
     signedInAs: Ви ввійшли як # Session label (SSO indicator)
-    failedSignInGitHub: Не вдалося увійти через GitHub # Error toast (GitHub OAuth)
-    failedSignInMicrosoft: Не вдалося увійти через Microsoft # Error toast (Microsoft OAuth)
 
   # ========================================
   # Form Errors - Validation error messages
@@ -43,8 +40,6 @@ auth:
     didntReceiveOtp: Не отримали одноразовий пароль? # Help text (resend section)
     resendOtp: Надіслати одноразовий пароль повторно # Resend button
     resendAfter: Ви зможете повторно отримати одноразовий пароль через {counter} с # Timer label (disabled state)
-    submit: Надіслати # OTP submit button
-    sendOtpFailed: Не вдалося надіслати одноразовий пароль, спробуйте ще раз! # Error toast
 
     # OTP error messages, picked by the API errorCode (TDD-122)
     errors:
@@ -75,11 +70,6 @@ auth:
   # Additional Errors - Extra error messages
   # ========================================
   additional:
-    unknownError: Невідома помилка # Fallback error
-    invalidOtp: Недійсний одноразовий пароль, спробуйте ще раз! # OTP validation error
-    cannotValidateOtp: Не вдалося перевірити одноразовий пароль, спробуйте ще раз! # OTP validation failure
-    emailNotVerified: Вашу електронну пошту не підтверджено. Підтвердьте її в обліковому записі Microsoft. # MS email verification
-    cannotSignInMicrosoftSSO: Не вдалося увійти через Microsoft SSO, спробуйте ще раз! # MS SSO error
     cannotSignIn: Не вдалося увійти, спробуйте ще раз! # Generic sign-in error
     failedReloadProject: Не вдалося перезавантажити проєкт після входу. Оновіть сторінку. # Reload error
     loginError: Помилка входу # Generic login error
