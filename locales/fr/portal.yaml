@@ -43,6 +43,34 @@ portal:
         title: Erreur inattendue
         description: Une erreur est survenue. Veuillez contacter notre support à dbdiagram{'@'}holistics.io
 
+  cliCallback:
+    pageTitle: "Se connecter à la CLI"
+    title: "Terminez la connexion"
+    instruction: "Collez ce code dans l’invite de connexion du terminal où vous avez lancé la commande."
+    neverShare: "Ne partagez jamais ce code. Nous ne vous le demanderons jamais."
+    expiry: "Le code expire dans 3 minutes et ne peut être utilisé qu’une seule fois."
+    copy: "Copier"
+    copied: "Copié"
+    copyFailed: "Impossible de copier le code. Sélectionnez-le et copiez-le manuellement."
+    errors:
+      missingCode:
+        title: "Aucun code de connexion"
+        description: "Relancez la commande de connexion dans votre terminal. Si vous avez déjà copié le code, collez-le là-bas."
+      loginFailed:
+        title: "Connexion non terminée"
+        description: "Relancez la commande de connexion dans votre terminal."
+
+  pasteCodeConfirmation:
+    title: "Autoriser {clientName}"
+    description: "Vous vous connectez à {clientName} avec ce compte."
+    warningTitle: "Continuez uniquement si vous avez lancé cette connexion"
+    warningDescription: "Continuez uniquement si vous venez de lancer vous-même la commande de connexion, dans votre propre terminal. Si quelqu’un vous a envoyé ce lien ou vous a demandé un code, fermez cette page."
+    authorize: "Autoriser"
+    differentAccount: "Utiliser un autre compte"
+    cancel: "Annuler"
+    cancelledTitle: "Connexion annulée"
+    cancelledDescription: "Aucun code n’a été émis. Vous pouvez fermer cette page."
+
   # ========================================
   # Déconnexion
   # ========================================

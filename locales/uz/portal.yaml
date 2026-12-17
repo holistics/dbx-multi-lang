@@ -43,6 +43,34 @@ portal:
         title: Kutilmagan xatolik # Error title (generic)
         description: Nimadir xato ketdi. Iltimos, dbdiagram{'@'}holistics.io orqali qo'llab-quvvatlash xizmati bilan bog'laning # Error description (generic)
 
+  cliCallback:
+    pageTitle: "CLI’ga kirish"
+    title: "Kirishni yakunlang"
+    instruction: "Ushbu kodni buyruqni ishga tushirgan terminalingizdagi kirish so‘roviga joylashtiring."
+    neverShare: "Bu kodni hech kimga bermang. Biz uni sizdan hech qachon so‘ramaymiz."
+    expiry: "Kod 3 daqiqadan so‘ng eskiradi va faqat bir marta ishlatiladi."
+    copy: "Nusxalash"
+    copied: "Nusxalandi"
+    copyFailed: "Kodni nusxalab bo‘lmadi. Uni belgilang va o‘zingiz nusxalang."
+    errors:
+      missingCode:
+        title: "Kirish kodi yo‘q"
+        description: "Terminalingizda kirish buyrug‘ini qayta ishga tushiring. Agar kodni allaqachon nusxalagan bo‘lsangiz, uni o‘sha yerga joylashtiring."
+      loginFailed:
+        title: "Kirish yakunlanmadi"
+        description: "Terminalingizda kirish buyrug‘ini qayta ishga tushiring."
+
+  pasteCodeConfirmation:
+    title: "{clientName} ga ruxsat berish"
+    description: "Siz ushbu hisob bilan {clientName} ga kiryapsiz."
+    warningTitle: "Faqat bu kirishni o‘zingiz boshlagan bo‘lsangiz davom eting"
+    warningDescription: "Faqat kirish buyrug‘ini hozirgina o‘z terminalingizda o‘zingiz ishga tushirgan bo‘lsangiz davom eting. Agar kimdir sizga bu havolani yuborgan yoki sizdan kod so‘ragan bo‘lsa, bu sahifani yoping."
+    authorize: "Ruxsat berish"
+    differentAccount: "Boshqa hisobdan foydalanish"
+    cancel: "Bekor qilish"
+    cancelledTitle: "Kirish bekor qilindi"
+    cancelledDescription: "Kod berilmadi. Bu sahifani yopishingiz mumkin."
+
   # ========================================
   # Logout - Logout messages
   # ========================================

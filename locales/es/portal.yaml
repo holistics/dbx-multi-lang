@@ -43,6 +43,34 @@ portal:
         title: Error inesperado # Error title (generic)
         description: Algo salió mal. Por favor, contacta nuestro soporte en dbdiagram{'@'}holistics.io # Error description (generic)
 
+  cliCallback:
+    pageTitle: "Iniciar sesión en la CLI"
+    title: "Termina de iniciar sesión"
+    instruction: "Pega este código en la solicitud de inicio de sesión de la terminal donde ejecutaste el comando."
+    neverShare: "Nunca compartas este código. Nunca te lo pediremos."
+    expiry: "El código caduca en 3 minutos y solo se puede usar una vez."
+    copy: "Copiar"
+    copied: "Copiado"
+    copyFailed: "No se pudo copiar el código. Selecciónalo y cópialo manualmente."
+    errors:
+      missingCode:
+        title: "No hay código de inicio de sesión"
+        description: "Vuelve a ejecutar el comando de inicio de sesión en tu terminal. Si ya copiaste el código, pégalo allí."
+      loginFailed:
+        title: "No se completó el inicio de sesión"
+        description: "Vuelve a ejecutar el comando de inicio de sesión en tu terminal."
+
+  pasteCodeConfirmation:
+    title: "Autorizar {clientName}"
+    description: "Vas a iniciar sesión en {clientName} con esta cuenta."
+    warningTitle: "Continúa solo si iniciaste tú este inicio de sesión"
+    warningDescription: "Continúa solo si acabas de ejecutar el comando de inicio de sesión tú mismo, en tu propia terminal. Si alguien te envió este enlace o te pidió un código, cierra esta página."
+    authorize: "Autorizar"
+    differentAccount: "Usar otra cuenta"
+    cancel: "Cancelar"
+    cancelledTitle: "Inicio de sesión cancelado"
+    cancelledDescription: "No se emitió ningún código. Puedes cerrar esta página."
+
   # ========================================
   # Logout - Logout messages
   # ========================================
