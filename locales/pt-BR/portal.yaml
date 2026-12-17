@@ -43,6 +43,34 @@ portal:
         title: Erro inesperado
         description: Algo deu errado. Por favor, entre em contato com nosso suporte em dbdiagram{'@'}holistics.io
 
+  cliCallback:
+    pageTitle: "Entrar na CLI"
+    title: "Conclua o login"
+    instruction: "Cole este código no prompt de login do terminal onde você executou o comando."
+    neverShare: "Nunca compartilhe este código. Nunca pediremos esse código a você."
+    expiry: "O código expira em 3 minutos e só pode ser usado uma vez."
+    copy: "Copiar"
+    copied: "Copiado"
+    copyFailed: "Não foi possível copiar o código. Selecione-o e copie manualmente."
+    errors:
+      missingCode:
+        title: "Nenhum código de login"
+        description: "Execute o comando de login no seu terminal novamente. Se você já copiou o código, cole-o lá."
+      loginFailed:
+        title: "Login não concluído"
+        description: "Execute o comando de login no seu terminal novamente."
+
+  pasteCodeConfirmation:
+    title: "Autorizar {clientName}"
+    description: "Você está entrando no {clientName} com esta conta."
+    warningTitle: "Continue apenas se foi você quem iniciou este login"
+    warningDescription: "Continue apenas se você acabou de executar o comando de login, no seu próprio terminal. Se alguém enviou este link para você ou pediu um código, feche esta página."
+    authorize: "Autorizar"
+    differentAccount: "Usar outra conta"
+    cancel: "Cancelar"
+    cancelledTitle: "Login cancelado"
+    cancelledDescription: "Nenhum código foi emitido. Você pode fechar esta página."
+
   # ========================================
   # Logout - Logout messages
   # ========================================

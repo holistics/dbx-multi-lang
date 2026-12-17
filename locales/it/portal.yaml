@@ -43,6 +43,34 @@ portal:
         title: "Errore imprevisto" # Error title (generic)
         description: "Si è verificato un errore. Per favore contatta il nostro supporto all'indirizzo dbdiagram{'@'}holistics.io" # Error description (generic)
 
+  cliCallback:
+    pageTitle: "Accedi alla CLI"
+    title: "Completa l’accesso"
+    instruction: "Incolla questo codice nella richiesta di accesso del terminale in cui hai eseguito il comando."
+    neverShare: "Non condividere mai questo codice. Non te lo chiederemo mai."
+    expiry: "Il codice scade tra 3 minuti e può essere usato una sola volta."
+    copy: "Copia"
+    copied: "Copiato"
+    copyFailed: "Impossibile copiare il codice. Selezionalo e copialo manualmente."
+    errors:
+      missingCode:
+        title: "Nessun codice di accesso"
+        description: "Esegui di nuovo il comando di accesso nel terminale. Se hai già copiato il codice, incollalo lì."
+      loginFailed:
+        title: "Accesso non completato"
+        description: "Esegui di nuovo il comando di accesso nel terminale."
+
+  pasteCodeConfirmation:
+    title: "Autorizza {clientName}"
+    description: "Stai accedendo a {clientName} con questo account."
+    warningTitle: "Continua solo se hai avviato tu questo accesso"
+    warningDescription: "Continua solo se hai appena eseguito tu stesso il comando di accesso, nel tuo terminale. Se qualcuno ti ha inviato questo link o ti ha chiesto un codice, chiudi questa pagina."
+    authorize: "Autorizza"
+    differentAccount: "Usa un altro account"
+    cancel: "Annulla"
+    cancelledTitle: "Accesso annullato"
+    cancelledDescription: "Nessun codice è stato emesso. Puoi chiudere questa pagina."
+
   # ========================================
   # Logout - Logout messages
   # ========================================

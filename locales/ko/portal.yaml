@@ -43,6 +43,34 @@ portal:
         title: 예상치 못한 오류        # Error title (generic)
         description: 문제가 발생했습니다. dbdiagram{'@'}holistics.io로 지원팀에 문의하세요.                            # Error description (generic)
 
+  cliCallback:
+    pageTitle: "CLI에 로그인"
+    title: "로그인 완료하기"
+    instruction: "로그인 명령을 실행한 터미널의 로그인 프롬프트에 이 코드를 붙여 넣으세요."
+    neverShare: "이 코드를 절대 다른 사람과 공유하지 마세요. 저희는 이 코드를 절대 요청하지 않습니다."
+    expiry: "코드는 3분 후에 만료되며 한 번만 사용할 수 있습니다."
+    copy: "복사"
+    copied: "복사됨"
+    copyFailed: "코드를 복사하지 못했습니다. 코드를 선택해 직접 복사하세요."
+    errors:
+      missingCode:
+        title: "로그인 코드가 없습니다"
+        description: "터미널에서 로그인 명령을 다시 실행하세요. 이미 코드를 복사했다면 터미널에 붙여 넣으세요."
+      loginFailed:
+        title: "로그인이 완료되지 않았습니다"
+        description: "터미널에서 로그인 명령을 다시 실행하세요."
+
+  pasteCodeConfirmation:
+    title: "{clientName} 승인"
+    description: "이 계정으로 {clientName}에 로그인합니다."
+    warningTitle: "직접 시작한 로그인인 경우에만 계속하세요"
+    warningDescription: "본인의 터미널에서 방금 직접 로그인 명령을 실행한 경우에만 계속하세요. 누군가 이 링크를 보냈거나 코드를 요청했다면 이 페이지를 닫으세요."
+    authorize: "승인"
+    differentAccount: "다른 계정 사용"
+    cancel: "취소"
+    cancelledTitle: "로그인이 취소되었습니다"
+    cancelledDescription: "코드가 발급되지 않았습니다. 이 페이지를 닫아도 됩니다."
+
   # ========================================
   # Logout - Logout messages
   # ========================================

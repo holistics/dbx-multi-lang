@@ -1,6 +1,10 @@
 # Changelog
 All notable changes to this project will be documented in this file.
  
+## Unreleased
+### Misc
+* Add copywriting for the CLI paste-code login page (`/login/cli-callback`) and the confirmation shown before a paste-code login is authorized #DBX-xxxx
+
 ## v1.5.18 (Dec 8, 2026)
 ### Misc
 * Add copywriting for the Portal Billing tab of a workspace billed on dbdocs

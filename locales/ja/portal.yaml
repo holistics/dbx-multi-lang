@@ -37,6 +37,34 @@ portal:
         title: 予期しないエラー
         description: エラーが発生しました。サポート dbdiagram{'@'}holistics.io にお問い合わせください
 
+  cliCallback:
+    pageTitle: "CLI にログイン"
+    title: "ログインを完了する"
+    instruction: "ログインコマンドを実行したターミナルのログインプロンプトに、このコードを貼り付けてください。"
+    neverShare: "このコードは絶対に他人と共有しないでください。当社がこのコードを尋ねることはありません。"
+    expiry: "コードの有効期限は 3 分で、1 回だけ使用できます。"
+    copy: "コピー"
+    copied: "コピーしました"
+    copyFailed: "コードをコピーできませんでした。コードを選択して手動でコピーしてください。"
+    errors:
+      missingCode:
+        title: "ログインコードがありません"
+        description: "ターミナルでログインコマンドをもう一度実行してください。コードをすでにコピーした場合は、ターミナルに貼り付けてください。"
+      loginFailed:
+        title: "ログインが完了していません"
+        description: "ターミナルでログインコマンドをもう一度実行してください。"
+
+  pasteCodeConfirmation:
+    title: "{clientName} を承認"
+    description: "このアカウントで {clientName} にログインします。"
+    warningTitle: "このログインを自分で開始した場合のみ続行してください"
+    warningDescription: "自分のターミナルでログインコマンドを今実行した場合のみ続行してください。誰かからこのリンクが送られてきた場合や、コードを教えるよう求められた場合は、このページを閉じてください。"
+    authorize: "承認"
+    differentAccount: "別のアカウントを使用"
+    cancel: "キャンセル"
+    cancelledTitle: "ログインをキャンセルしました"
+    cancelledDescription: "コードは発行されていません。このページを閉じてかまいません。"
+
   logout:
     validating: ログアウトリクエストを検証中...
     loggingOut: ログアウト中...
