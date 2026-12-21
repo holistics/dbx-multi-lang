@@ -323,6 +323,9 @@ workspace:
       body: このフォルダーを削除してもよいですか？{diagramCount} 個の図と {subfolderCount} 個のサブフォルダーも削除されます。この操作は元に戻せません。
       blockedTitle: '"{name}" を削除できません'
       blockedBody: "{count} 個の図が他のユーザーのものです。移動するか、所有者に削除を依頼してください。"
+      ok: OK
+      cancel: キャンセル
+      confirm: 削除
     share:
       title: '"{name}" を共有'
       emailPlaceholder: "メールアドレス（カンマまたはスペース区切り）"

@@ -362,6 +362,9 @@ workspace:
       body: ¿Estás seguro de que quieres eliminar esta carpeta? Sus {diagramCount} diagrama(s) y {subfolderCount} subcarpeta(s) también serán eliminados. Esta acción no se puede deshacer.
       blockedTitle: "No se puede eliminar \"{name}\""
       blockedBody: "{count} diagrama(s) pertenecen a otras personas. Muévelos fuera o pide a sus propietarios que los eliminen primero."
+      ok: OK
+      cancel: Cancelar
+      confirm: Eliminar
     share:
       title: 'Compartir "{name}"'
       emailPlaceholder: "Correo electrónico, separados por coma o espacio"

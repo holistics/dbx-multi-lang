@@ -323,6 +323,9 @@ workspace:
       body: 确定要删除此文件夹吗？其中的 {diagramCount} 个图表和 {subfolderCount} 个子文件夹也将被删除。此操作无法撤销。
       blockedTitle: "无法删除\"{name}\""
       blockedBody: "{count} 个图表属于其他人。请将其移出或请其所有者先删除。"
+      ok: OK
+      cancel: 取消
+      confirm: 删除
     share:
       title: '共享"{name}"'
       emailPlaceholder: "电子邮件，用逗号或空格分隔"

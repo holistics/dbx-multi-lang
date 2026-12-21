@@ -362,6 +362,9 @@ workspace:
       body: "Ushbu papkani o'chirishni xohlaysizmi? Uning {diagramCount} ta diagrammasi va {subfolderCount} ta quyi papkasi ham o'chiriladi. Bu amalni bekor qilib bo'lmaydi."
       blockedTitle: "\"{name}\" o'chirib bo'lmaydi"
       blockedBody: "{count} ta diagramma boshqa odamlarga tegishli. Ularni ko'chiring yoki egalaridan avval o'chirishlarini so'rang."
+      ok: OK
+      cancel: Bekor qilish
+      confirm: O'chirish
     share:
       title: "\"{name}\" ni ulashish"
       emailPlaceholder: "Elektron pochta, vergul yoki bo'sh joy bilan ajratilgan"

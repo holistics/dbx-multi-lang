@@ -359,6 +359,9 @@ workspace:
       body: Sei sicuro di voler eliminare questa cartella? I suoi {diagramCount} diagramma/i e {subfolderCount} sottocartella/e verranno eliminati. Questa azione non può essere annullata.
       blockedTitle: "Impossibile eliminare \"{name}\""
       blockedBody: "{count} diagramma/i appartengono ad altre persone. Spostali o chiedi ai loro proprietari di eliminarli prima."
+      ok: OK
+      cancel: Annulla
+      confirm: Elimina
     share:
       title: 'Condividi "{name}"'
       emailPlaceholder: "E-mail, separati da virgola o spazio"

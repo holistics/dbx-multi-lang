@@ -359,6 +359,9 @@ workspace:
       body: Tem certeza que deseja excluir esta pasta? Seus {diagramCount} diagrama(s) e {subfolderCount} subpasta(s) também serão excluídos. Esta ação não pode ser desfeita.
       blockedTitle: "Não é possível excluir \"{name}\""
       blockedBody: "{count} diagrama(s) pertencem a outras pessoas. Mova-os ou peça aos seus proprietários que os excluam primeiro."
+      ok: OK
+      cancel: Cancelar
+      confirm: Excluir
     share:
       title: 'Compartilhar "{name}"'
       emailPlaceholder: "E-mail, separados por vírgula ou espaço"

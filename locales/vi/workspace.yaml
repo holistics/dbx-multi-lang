@@ -326,6 +326,9 @@ workspace:
       body: Bạn có chắc chắn muốn xóa thư mục này? {diagramCount} sơ đồ và {subfolderCount} thư mục con sẽ bị xóa. Thao tác này không thể hoàn tác.
       blockedTitle: "Không thể xóa \"{name}\""
       blockedBody: "{count} sơ đồ thuộc về người khác. Hãy di chuyển chúng ra ngoài hoặc yêu cầu chủ sở hữu xóa."
+      ok: OK
+      cancel: Hủy
+      confirm: Xóa
     share:
       title: 'Chia sẻ "{name}"'
       emailPlaceholder: "Email, phân cách bằng dấu phẩy hoặc khoảng trắng"

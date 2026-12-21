@@ -362,6 +362,9 @@ workspace:
       body: Bu klasörü silmek istediğinizden emin misiniz? {diagramCount} diyagram ve {subfolderCount} alt klasör de silinecek. Bu işlem geri alınamaz.
       blockedTitle: '"{name}" silinemiyor'
       blockedBody: "{count} diyagram başkalarına ait. Onları taşıyın veya sahiplerinden önce silmelerini isteyin."
+      ok: OK
+      cancel: İptal
+      confirm: Sil
     share:
       title: '"{name}" paylaş'
       emailPlaceholder: "E-posta, virgül veya boşlukla ayrılmış"

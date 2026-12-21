@@ -358,6 +358,9 @@ workspace:
       body: Êtes-vous sûr de vouloir supprimer ce dossier ? Ses {diagramCount} diagramme(s) et {subfolderCount} sous-dossier(s) seront également supprimés. Cette action est irréversible.
       blockedTitle: "Impossible de supprimer \"{name}\""
       blockedBody: "{count} diagramme(s) appartiennent à d'autres personnes. Déplacez-les ou demandez à leurs propriétaires de les supprimer d'abord."
+      ok: OK
+      cancel: Annuler
+      confirm: Supprimer
     share:
       title: 'Partager "{name}"'
       emailPlaceholder: "E-mail, séparés par une virgule ou un espace"
