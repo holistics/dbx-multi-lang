@@ -11,6 +11,7 @@ workspace:
   basic: ベーシック ERD
   advanced: アドバンスド ERD
   lineage: データリネージ
+  architecture: アーキテクチャ
   myDiagrams: マイダイアグラム
   sharedWithMe: 共有されたダイアグラム
   guestWorkspace: ゲストワークスペース
