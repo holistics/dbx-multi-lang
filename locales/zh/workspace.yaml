@@ -11,6 +11,7 @@ workspace:
   basic: 基础 ERD
   advanced: 高级 ERD
   lineage: 数据血缘
+  architecture: 架构
   myDiagrams: 我的图表
   sharedWithMe: 与我分享
   guestWorkspace: 访客工作区

@@ -8,6 +8,7 @@ workspace:
   basic: ERD Cơ Bản
   advanced: ERD Nâng Cao
   lineage: Dòng dữ liệu
+  architecture: Kiến trúc
   myDiagrams: Sơ đồ của tôi
   sharedWithMe: Đã chia sẻ với tôi
   guestWorkspace: Không gian làm việc khách
