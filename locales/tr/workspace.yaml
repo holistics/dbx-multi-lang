@@ -322,3 +322,55 @@ workspace:
       locked: Son kodunuz çok fazla hatalı deneme nedeniyle kilitlendi. Geri sayım bittiğinde yeni bir kod isteyin.
       generic: Bir şeyler yanlış gitti. Lütfen tekrar deneyin.
     deletionStarted: Çalışma alanı silme işlemi başlatıldı. # Success toast after confirming deletion
+
+  folders:
+    tabs:
+      folders: Klasörler
+      recent: Son
+      authors: Yazarlar
+    newDiagram: Yeni diyagram
+    newFolder: Yeni klasör
+    newDiagramHere: Buraya yeni diyagram
+    newSubfolder: Yeni alt klasör
+    rename: Yeniden adlandır
+    copyFolderPath: Klasör yolunu kopyala
+    shareAndPermissions: Paylaş ve izinler
+    deleteFolder: Klasörü sil
+    empty: Boş
+    noFolders: Henüz klasör yok
+    filter: Filtrele...
+    youAre: "{folder} klasörünün {role} rolündesiniz"
+    roles:
+      owner: Sahip
+      admin: Yönetici
+      editor: Düzenleyici
+      viewer: Görüntüleyici
+    requiresEditor: Düzenleyici rolü gerektirir
+    requiresAdmin: Yönetici rolü gerektirir
+    requiresOwner: Sahip rolü gerektirir
+    validation:
+      empty: Ad boş olamaz
+      tooLong: Ad çok uzun
+      invalidChars: "\\ / : * ? \" < > | içeremez"
+      controlChars: Geçersiz karakterler içeriyor
+      reservedName: Ayrılmış ad
+      trailingDotOrSpace: "Nokta veya boşlukla bitemez"
+      mustEndDbml: .dbml ile bitmelidir
+      nameExists: Bu adda bir dosya zaten mevcut
+    delete:
+      title: '"{name}" silinsin mi?'
+      body: Bu klasörü silmek istediğinizden emin misiniz? {diagramCount} diyagram ve {subfolderCount} alt klasör de silinecek. Bu işlem geri alınamaz.
+      blockedTitle: '"{name}" silinemiyor'
+      blockedBody: "{count} diyagram başkalarına ait. Onları taşıyın veya sahiplerinden önce silmelerini isteyin."
+    share:
+      title: '"{name}" paylaş'
+      emailPlaceholder: "E-posta, virgül veya boşlukla ayrılmış"
+      invite: Davet et
+      noCollaborators: Henüz ortak çalışan yok
+      canView: Görüntüleyebilir
+      canEdit: Düzenleyebilir
+      admin: Yönetici
+      remove: Kaldır
+    filePath:
+      copyPath: Dosya yolunu kopyala
+      clickToEdit: Dosya adını düzenlemek için tıklayın

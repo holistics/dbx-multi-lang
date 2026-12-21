@@ -319,3 +319,55 @@ workspace:
       locked: Il tuo ultimo codice è stato bloccato dopo troppi tentativi errati. Richiedine uno nuovo al termine del conto alla rovescia.
       generic: "Si è verificato un errore. Riprova."
     deletionStarted: "Eliminazione dello spazio di lavoro avviata."
+
+  folders:
+    tabs:
+      folders: Cartelle
+      recent: Recenti
+      authors: Autori
+    newDiagram: Nuovo diagramma
+    newFolder: Nuova cartella
+    newDiagramHere: Nuovo diagramma qui
+    newSubfolder: Nuova sottocartella
+    rename: Rinomina
+    copyFolderPath: Copia percorso cartella
+    shareAndPermissions: Condividi e permessi
+    deleteFolder: Elimina cartella
+    empty: Vuoto
+    noFolders: Nessuna cartella ancora
+    filter: Filtra...
+    youAre: "Sei {role} di {folder}"
+    roles:
+      owner: Proprietario
+      admin: Amministratore
+      editor: Editor
+      viewer: Visualizzatore
+    requiresEditor: Richiede il ruolo Editor
+    requiresAdmin: Richiede il ruolo Amministratore
+    requiresOwner: Richiede il ruolo Proprietario
+    validation:
+      empty: Il nome non può essere vuoto
+      tooLong: Il nome è troppo lungo
+      invalidChars: "Non può contenere \\ / : * ? \" < > |"
+      controlChars: Contiene caratteri non validi
+      reservedName: Nome riservato
+      trailingDotOrSpace: "Non può terminare con un punto o uno spazio"
+      mustEndDbml: Deve terminare con .dbml
+      nameExists: Esiste già un file con questo nome
+    delete:
+      title: 'Eliminare "{name}"?'
+      body: Sei sicuro di voler eliminare questa cartella? I suoi {diagramCount} diagramma/i e {subfolderCount} sottocartella/e verranno eliminati. Questa azione non può essere annullata.
+      blockedTitle: "Impossibile eliminare \"{name}\""
+      blockedBody: "{count} diagramma/i appartengono ad altre persone. Spostali o chiedi ai loro proprietari di eliminarli prima."
+    share:
+      title: 'Condividi "{name}"'
+      emailPlaceholder: "E-mail, separati da virgola o spazio"
+      invite: Invita
+      noCollaborators: Nessun collaboratore ancora
+      canView: Può visualizzare
+      canEdit: Può modificare
+      admin: Amministratore
+      remove: Rimuovi
+    filePath:
+      copyPath: Copia percorso file
+      clickToEdit: Clicca per modificare il nome del file

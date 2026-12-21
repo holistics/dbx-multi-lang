@@ -286,3 +286,55 @@ workspace:
       generic: Đã xảy ra lỗi. Vui lòng thử lại.
     deletionStarted: Đã bắt đầu xóa không gian làm việc.
 
+
+  folders:
+    tabs:
+      folders: Thư mục
+      recent: Gần đây
+      authors: Tác giả
+    newDiagram: Sơ đồ mới
+    newFolder: Thư mục mới
+    newDiagramHere: Tạo sơ đồ tại đây
+    newSubfolder: Tạo thư mục con
+    rename: Đổi tên
+    copyFolderPath: Sao chép đường dẫn
+    shareAndPermissions: Chia sẻ & quyền hạn
+    deleteFolder: Xóa thư mục
+    empty: Trống
+    noFolders: Chưa có thư mục
+    filter: Lọc...
+    youAre: "Bạn là {role} của {folder}"
+    roles:
+      owner: Chủ sở hữu
+      admin: Quản trị viên
+      editor: Biên tập viên
+      viewer: Người xem
+    requiresEditor: Yêu cầu quyền Biên tập viên
+    requiresAdmin: Yêu cầu quyền Quản trị viên
+    requiresOwner: Yêu cầu quyền Chủ sở hữu
+    validation:
+      empty: Tên không được để trống
+      tooLong: Tên quá dài
+      invalidChars: "Không được chứa \\ / : * ? \" < > |"
+      controlChars: Chứa ký tự không hợp lệ
+      reservedName: Tên dành riêng
+      trailingDotOrSpace: "Không được kết thúc bằng dấu chấm hoặc khoảng trắng"
+      mustEndDbml: Phải kết thúc bằng .dbml
+      nameExists: Đã tồn tại tệp có tên này
+    delete:
+      title: 'Xóa "{name}"?'
+      body: Bạn có chắc chắn muốn xóa thư mục này? {diagramCount} sơ đồ và {subfolderCount} thư mục con sẽ bị xóa. Thao tác này không thể hoàn tác.
+      blockedTitle: "Không thể xóa \"{name}\""
+      blockedBody: "{count} sơ đồ thuộc về người khác. Hãy di chuyển chúng ra ngoài hoặc yêu cầu chủ sở hữu xóa."
+    share:
+      title: 'Chia sẻ "{name}"'
+      emailPlaceholder: "Email, phân cách bằng dấu phẩy hoặc khoảng trắng"
+      invite: Mời
+      noCollaborators: Chưa có cộng tác viên
+      canView: Có thể xem
+      canEdit: Có thể chỉnh sửa
+      admin: Quản trị viên
+      remove: Xóa
+    filePath:
+      copyPath: Sao chép đường dẫn tệp
+      clickToEdit: Nhấn để sửa tên tệp

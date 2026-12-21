@@ -322,3 +322,55 @@ workspace:
       locked: Ваш останній код заблоковано через забагато невдалих спроб. Надішліть запит на новий код, коли завершиться зворотний відлік.
       generic: Щось пішло не так. Спробуйте ще раз.
     deletionStarted: Видалення робочого простору розпочато. # Success toast after confirming deletion
+
+  folders:
+    tabs:
+      folders: Папки
+      recent: Останні
+      authors: Автори
+    newDiagram: Нова діаграма
+    newFolder: Нова папка
+    newDiagramHere: Нова діаграма тут
+    newSubfolder: Нова підпапка
+    rename: Перейменувати
+    copyFolderPath: Копіювати шлях папки
+    shareAndPermissions: Поділитися та дозволи
+    deleteFolder: Видалити папку
+    empty: Порожньо
+    noFolders: Папок ще немає
+    filter: Фільтр...
+    youAre: "Ви є {role} папки {folder}"
+    roles:
+      owner: Власник
+      admin: Адміністратор
+      editor: Редактор
+      viewer: Переглядач
+    requiresEditor: Потрібна роль Редактора
+    requiresAdmin: Потрібна роль Адміністратора
+    requiresOwner: Потрібна роль Власника
+    validation:
+      empty: Ім'я не може бути порожнім
+      tooLong: Ім'я надто довге
+      invalidChars: "Не може містити \\ / : * ? \" < > |"
+      controlChars: Містить неприпустимі символи
+      reservedName: Зарезервована назва
+      trailingDotOrSpace: "Не може закінчуватися крапкою або пробілом"
+      mustEndDbml: Повинно закінчуватися на .dbml
+      nameExists: Файл із такою назвою вже існує
+    delete:
+      title: 'Видалити "{name}"?'
+      body: Ви впевнені, що хочете видалити цю папку? Її {diagramCount} діаграма(и) та {subfolderCount} підпапка(и) також будуть видалені. Цю дію не можна скасувати.
+      blockedTitle: "Неможливо видалити \"{name}\""
+      blockedBody: "{count} діаграма(и) належать іншим людям. Перемістіть їх або попросіть власників спочатку видалити їх."
+    share:
+      title: 'Поділитися "{name}"'
+      emailPlaceholder: "Електронна пошта, через кому або пробіл"
+      invite: Запросити
+      noCollaborators: Співавторів ще немає
+      canView: Може переглядати
+      canEdit: Може редагувати
+      admin: Адміністратор
+      remove: Видалити
+    filePath:
+      copyPath: Копіювати шлях файлу
+      clickToEdit: Натисніть, щоб змінити ім'я файлу

@@ -318,3 +318,55 @@ workspace:
       locked: Votre dernier code a été bloqué après trop de tentatives incorrectes. Demandez-en un nouveau à la fin du compte à rebours.
       generic: Une erreur est survenue. Veuillez réessayer.
     deletionStarted: La suppression de l'espace de travail a commencé.
+
+  folders:
+    tabs:
+      folders: Dossiers
+      recent: Récents
+      authors: Auteurs
+    newDiagram: Nouveau diagramme
+    newFolder: Nouveau dossier
+    newDiagramHere: Nouveau diagramme ici
+    newSubfolder: Nouveau sous-dossier
+    rename: Renommer
+    copyFolderPath: Copier le chemin du dossier
+    shareAndPermissions: Partager et permissions
+    deleteFolder: Supprimer le dossier
+    empty: Vide
+    noFolders: Aucun dossier pour l'instant
+    filter: Filtrer...
+    youAre: "Vous êtes {role} de {folder}"
+    roles:
+      owner: Propriétaire
+      admin: Administrateur
+      editor: Éditeur
+      viewer: Lecteur
+    requiresEditor: Rôle Éditeur requis
+    requiresAdmin: Rôle Administrateur requis
+    requiresOwner: Rôle Propriétaire requis
+    validation:
+      empty: Le nom ne peut pas être vide
+      tooLong: Le nom est trop long
+      invalidChars: "Ne peut pas contenir \\ / : * ? \" < > |"
+      controlChars: Contient des caractères non valides
+      reservedName: Nom réservé
+      trailingDotOrSpace: "Ne peut pas se terminer par un point ou un espace"
+      mustEndDbml: Doit se terminer par .dbml
+      nameExists: Un fichier avec ce nom existe déjà
+    delete:
+      title: 'Supprimer "{name}" ?'
+      body: Êtes-vous sûr de vouloir supprimer ce dossier ? Ses {diagramCount} diagramme(s) et {subfolderCount} sous-dossier(s) seront également supprimés. Cette action est irréversible.
+      blockedTitle: "Impossible de supprimer \"{name}\""
+      blockedBody: "{count} diagramme(s) appartiennent à d'autres personnes. Déplacez-les ou demandez à leurs propriétaires de les supprimer d'abord."
+    share:
+      title: 'Partager "{name}"'
+      emailPlaceholder: "E-mail, séparés par une virgule ou un espace"
+      invite: Inviter
+      noCollaborators: Aucun collaborateur pour l'instant
+      canView: Peut voir
+      canEdit: Peut modifier
+      admin: Administrateur
+      remove: Supprimer
+    filePath:
+      copyPath: Copier le chemin du fichier
+      clickToEdit: Cliquer pour modifier le nom du fichier

@@ -283,3 +283,55 @@ workspace:
       locked: 您的上一个验证码因错误次数过多已被锁定。倒计时结束后请重新获取。
       generic: 出现错误，请重试。
     deletionStarted: 工作区删除已开始。
+
+  folders:
+    tabs:
+      folders: 文件夹
+      recent: 最近
+      authors: 作者
+    newDiagram: 新建图表
+    newFolder: 新建文件夹
+    newDiagramHere: 在此新建图表
+    newSubfolder: 新建子文件夹
+    rename: 重命名
+    copyFolderPath: 复制文件夹路径
+    shareAndPermissions: 共享和权限
+    deleteFolder: 删除文件夹
+    empty: 空
+    noFolders: 暂无文件夹
+    filter: 筛选...
+    youAre: "您是 {folder} 的 {role}"
+    roles:
+      owner: 所有者
+      admin: 管理员
+      editor: 编辑者
+      viewer: 查看者
+    requiresEditor: 需要编辑者角色
+    requiresAdmin: 需要管理员角色
+    requiresOwner: 需要所有者角色
+    validation:
+      empty: 名称不能为空
+      tooLong: 名称太长
+      invalidChars: "不能包含 \\ / : * ? \" < > |"
+      controlChars: 包含无效字符
+      reservedName: 保留名称
+      trailingDotOrSpace: "不能以点或空格结尾"
+      mustEndDbml: 必须以 .dbml 结尾
+      nameExists: 已存在同名文件
+    delete:
+      title: '删除"{name}"？'
+      body: 确定要删除此文件夹吗？其中的 {diagramCount} 个图表和 {subfolderCount} 个子文件夹也将被删除。此操作无法撤销。
+      blockedTitle: "无法删除\"{name}\""
+      blockedBody: "{count} 个图表属于其他人。请将其移出或请其所有者先删除。"
+    share:
+      title: '共享"{name}"'
+      emailPlaceholder: "电子邮件，用逗号或空格分隔"
+      invite: 邀请
+      noCollaborators: 暂无协作者
+      canView: 可查看
+      canEdit: 可编辑
+      admin: 管理员
+      remove: 移除
+    filePath:
+      copyPath: 复制文件路径
+      clickToEdit: 点击编辑文件名

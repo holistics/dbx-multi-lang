@@ -321,3 +321,55 @@ workspace:
       locked: 마지막 코드가 잘못된 시도가 너무 많아 잠겼습니다. 카운트다운이 끝나면 새 코드를 요청하세요.
       generic: 문제가 발생했습니다. 다시 시도해 주세요.
     deletionStarted: 워크스페이스 삭제가 시작되었습니다.
+
+  folders:
+    tabs:
+      folders: 폴더
+      recent: 최근
+      authors: 작성자
+    newDiagram: 새 다이어그램
+    newFolder: 새 폴더
+    newDiagramHere: 여기에 새 다이어그램
+    newSubfolder: 새 하위 폴더
+    rename: 이름 바꾸기
+    copyFolderPath: 폴더 경로 복사
+    shareAndPermissions: 공유 및 권한
+    deleteFolder: 폴더 삭제
+    empty: 비어 있음
+    noFolders: 아직 폴더가 없습니다
+    filter: 필터...
+    youAre: "당신은 {folder}의 {role}입니다"
+    roles:
+      owner: 소유자
+      admin: 관리자
+      editor: 편집자
+      viewer: 뷰어
+    requiresEditor: 편집자 역할이 필요합니다
+    requiresAdmin: 관리자 역할이 필요합니다
+    requiresOwner: 소유자 역할이 필요합니다
+    validation:
+      empty: 이름은 비워둘 수 없습니다
+      tooLong: 이름이 너무 깁니다
+      invalidChars: "\\ / : * ? \" < > | 를 포함할 수 없습니다"
+      controlChars: 잘못된 문자가 포함되어 있습니다
+      reservedName: 예약된 이름입니다
+      trailingDotOrSpace: "점이나 공백으로 끝날 수 없습니다"
+      mustEndDbml: .dbml로 끝나야 합니다
+      nameExists: 이 이름의 파일이 이미 존재합니다
+    delete:
+      title: '"{name}"을(를) 삭제하시겠습니까?'
+      body: 이 폴더를 삭제하시겠습니까? {diagramCount}개의 다이어그램과 {subfolderCount}개의 하위 폴더도 삭제됩니다. 이 작업은 되돌릴 수 없습니다.
+      blockedTitle: '"{name}"을(를) 삭제할 수 없습니다'
+      blockedBody: "{count}개의 다이어그램이 다른 사람의 것입니다. 이동하거나 소유자에게 먼저 삭제를 요청하세요."
+    share:
+      title: '"{name}" 공유'
+      emailPlaceholder: "이메일, 쉼표 또는 공백으로 구분"
+      invite: 초대
+      noCollaborators: 아직 협업자가 없습니다
+      canView: 볼 수 있음
+      canEdit: 편집할 수 있음
+      admin: 관리자
+      remove: 제거
+    filePath:
+      copyPath: 파일 경로 복사
+      clickToEdit: 클릭하여 파일 이름 편집

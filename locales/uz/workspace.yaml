@@ -322,3 +322,55 @@ workspace:
       locked: Oxirgi kodingiz juda ko'p noto'g'ri urinish tufayli bloklandi. Teskari sanoq tugagach, yangi kod so'rang.
       generic: Nimadir xato ketdi. Iltimos, qayta urinib ko'ring.
     deletionStarted: Ish maydonini o'chirish boshlandi. # Success toast after confirming deletion
+
+  folders:
+    tabs:
+      folders: Papkalar
+      recent: So'nggi
+      authors: Mualliflar
+    newDiagram: Yangi diagramma
+    newFolder: Yangi papka
+    newDiagramHere: Bu yerda yangi diagramma
+    newSubfolder: Yangi quyi papka
+    rename: Nomini o'zgartirish
+    copyFolderPath: Papka yo'lini nusxalash
+    shareAndPermissions: Ulashish va ruxsatlar
+    deleteFolder: Papkani o'chirish
+    empty: Bo'sh
+    noFolders: Hali papkalar yo'q
+    filter: Filtrlash...
+    youAre: "Siz {folder} ning {role} sisiz"
+    roles:
+      owner: Egasi
+      admin: Administrator
+      editor: Muharrir
+      viewer: Tomoshabin
+    requiresEditor: Muharrir roli talab qilinadi
+    requiresAdmin: Administrator roli talab qilinadi
+    requiresOwner: Egasi roli talab qilinadi
+    validation:
+      empty: Nom bo'sh bo'lishi mumkin emas
+      tooLong: Nom juda uzun
+      invalidChars: "\\ / : * ? \" < > | bo'lishi mumkin emas"
+      controlChars: Noto'g'ri belgilar mavjud
+      reservedName: Zahiralangan nom
+      trailingDotOrSpace: "Nuqta yoki bo'sh joy bilan tugashi mumkin emas"
+      mustEndDbml: .dbml bilan tugashi kerak
+      nameExists: Bu nomdagi fayl allaqachon mavjud
+    delete:
+      title: "\"{name}\" o'chirilsinmi?"
+      body: "Ushbu papkani o'chirishni xohlaysizmi? Uning {diagramCount} ta diagrammasi va {subfolderCount} ta quyi papkasi ham o'chiriladi. Bu amalni bekor qilib bo'lmaydi."
+      blockedTitle: "\"{name}\" o'chirib bo'lmaydi"
+      blockedBody: "{count} ta diagramma boshqa odamlarga tegishli. Ularni ko'chiring yoki egalaridan avval o'chirishlarini so'rang."
+    share:
+      title: "\"{name}\" ni ulashish"
+      emailPlaceholder: "Elektron pochta, vergul yoki bo'sh joy bilan ajratilgan"
+      invite: Taklif qilish
+      noCollaborators: Hali hamkorlar yo'q
+      canView: Ko'rishi mumkin
+      canEdit: Tahrirlashi mumkin
+      admin: Administrator
+      remove: O'chirish
+    filePath:
+      copyPath: Fayl yo'lini nusxalash
+      clickToEdit: Fayl nomini tahrirlash uchun bosing

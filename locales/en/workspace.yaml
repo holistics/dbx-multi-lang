@@ -325,3 +325,65 @@ workspace:
       locked: Your last code was locked after too many incorrect attempts. Request a new one when the countdown ends.
       generic: Something went wrong. Please try again.
     deletionStarted: Workspace deletion started. # Success toast after confirming deletion
+
+  # ========================================
+  # Folders - Cloud filesystem
+  # ========================================
+  folders:
+    tabs:
+      folders: Folders
+      recent: Recent
+      authors: Authors
+    newDiagram: New diagram
+    newFolder: New folder
+    newDiagramHere: New diagram here
+    newSubfolder: New subfolder
+    rename: Rename
+    copyFolderPath: Copy folder path
+    shareAndPermissions: Share & permissions
+    deleteFolder: Delete folder
+    empty: Empty
+    noFolders: No folders yet
+    filter: Filter...
+    # Context menu role display
+    youAre: "You are {role} of {folder}"
+    # Role names
+    roles:
+      owner: Owner
+      admin: Admin
+      editor: Editor
+      viewer: Viewer
+    # Role required tooltips
+    requiresEditor: Requires Editor role
+    requiresAdmin: Requires Admin role
+    requiresOwner: Requires Owner role
+    # Validation errors
+    validation:
+      empty: Name cannot be empty
+      tooLong: Name is too long
+      invalidChars: "Can't contain \\ / : * ? \" < > |"
+      controlChars: Contains invalid characters
+      reservedName: Reserved name
+      trailingDotOrSpace: "Can't end with a dot or space"
+      mustEndDbml: Must end with .dbml
+      nameExists: A file with this name already exists
+    # Delete folder dialog
+    delete:
+      title: 'Delete "{name}"?'
+      body: Are you sure you want to delete this folder? Its {diagramCount} diagram(s) and {subfolderCount} subfolder(s) will be deleted too. This action cannot be undone.
+      blockedTitle: "Can't delete \"{name}\""
+      blockedBody: "{count} diagram(s) belong to other people. Move them out or ask their owners to delete them first."
+    # Share modal
+    share:
+      title: 'Share "{name}"'
+      emailPlaceholder: "Email, comma or space separated"
+      invite: Invite
+      noCollaborators: No collaborators yet
+      canView: Can view
+      canEdit: Can edit
+      admin: Admin
+      remove: Remove
+    # File path chip
+    filePath:
+      copyPath: Copy file path
+      clickToEdit: Click to edit filename

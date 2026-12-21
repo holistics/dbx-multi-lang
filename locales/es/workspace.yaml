@@ -322,3 +322,55 @@ workspace:
       locked: Tu último código se bloqueó tras demasiados intentos incorrectos. Solicita uno nuevo cuando termine la cuenta atrás.
       generic: Algo salió mal. Por favor, inténtalo de nuevo.
     deletionStarted: Se inició la eliminación del espacio de trabajo. # Success toast after confirming deletion
+
+  folders:
+    tabs:
+      folders: Carpetas
+      recent: Recientes
+      authors: Autores
+    newDiagram: Nuevo diagrama
+    newFolder: Nueva carpeta
+    newDiagramHere: Nuevo diagrama aquí
+    newSubfolder: Nueva subcarpeta
+    rename: Renombrar
+    copyFolderPath: Copiar ruta de carpeta
+    shareAndPermissions: Compartir y permisos
+    deleteFolder: Eliminar carpeta
+    empty: Vacío
+    noFolders: Aún no hay carpetas
+    filter: Filtrar...
+    youAre: "Eres {role} de {folder}"
+    roles:
+      owner: Propietario
+      admin: Administrador
+      editor: Editor
+      viewer: Visor
+    requiresEditor: Requiere rol de Editor
+    requiresAdmin: Requiere rol de Administrador
+    requiresOwner: Requiere rol de Propietario
+    validation:
+      empty: El nombre no puede estar vacío
+      tooLong: El nombre es demasiado largo
+      invalidChars: "No puede contener \\ / : * ? \" < > |"
+      controlChars: Contiene caracteres no válidos
+      reservedName: Nombre reservado
+      trailingDotOrSpace: "No puede terminar con un punto o espacio"
+      mustEndDbml: Debe terminar con .dbml
+      nameExists: Ya existe un archivo con este nombre
+    delete:
+      title: '¿Eliminar "{name}"?'
+      body: ¿Estás seguro de que quieres eliminar esta carpeta? Sus {diagramCount} diagrama(s) y {subfolderCount} subcarpeta(s) también serán eliminados. Esta acción no se puede deshacer.
+      blockedTitle: "No se puede eliminar \"{name}\""
+      blockedBody: "{count} diagrama(s) pertenecen a otras personas. Muévelos fuera o pide a sus propietarios que los eliminen primero."
+    share:
+      title: 'Compartir "{name}"'
+      emailPlaceholder: "Correo electrónico, separados por coma o espacio"
+      invite: Invitar
+      noCollaborators: Aún no hay colaboradores
+      canView: Puede ver
+      canEdit: Puede editar
+      admin: Administrador
+      remove: Eliminar
+    filePath:
+      copyPath: Copiar ruta de archivo
+      clickToEdit: Haz clic para editar el nombre del archivo

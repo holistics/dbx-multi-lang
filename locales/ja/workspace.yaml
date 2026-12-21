@@ -283,3 +283,55 @@ workspace:
       locked: 直前のコードは誤入力が多すぎたためロックされました。カウントダウンの終了後に新しいコードをリクエストしてください。
       generic: エラーが発生しました。もう一度お試しください。
     deletionStarted: ワークスペースの削除を開始しました。
+
+  folders:
+    tabs:
+      folders: フォルダー
+      recent: 最近
+      authors: 作成者
+    newDiagram: 新しい図
+    newFolder: 新しいフォルダー
+    newDiagramHere: ここに新しい図
+    newSubfolder: 新しいサブフォルダー
+    rename: 名前を変更
+    copyFolderPath: フォルダーパスをコピー
+    shareAndPermissions: 共有と権限
+    deleteFolder: フォルダーを削除
+    empty: 空
+    noFolders: フォルダーがまだありません
+    filter: フィルター...
+    youAre: "あなたは {folder} の {role} です"
+    roles:
+      owner: オーナー
+      admin: 管理者
+      editor: 編集者
+      viewer: 閲覧者
+    requiresEditor: 編集者ロールが必要です
+    requiresAdmin: 管理者ロールが必要です
+    requiresOwner: オーナーロールが必要です
+    validation:
+      empty: 名前を空にすることはできません
+      tooLong: 名前が長すぎます
+      invalidChars: "\\ / : * ? \" < > | を含めることはできません"
+      controlChars: 無効な文字が含まれています
+      reservedName: 予約済みの名前です
+      trailingDotOrSpace: "ドットまたはスペースで終わることはできません"
+      mustEndDbml: .dbml で終わる必要があります
+      nameExists: この名前のファイルはすでに存在します
+    delete:
+      title: '"{name}" を削除しますか？'
+      body: このフォルダーを削除してもよいですか？{diagramCount} 個の図と {subfolderCount} 個のサブフォルダーも削除されます。この操作は元に戻せません。
+      blockedTitle: '"{name}" を削除できません'
+      blockedBody: "{count} 個の図が他のユーザーのものです。移動するか、所有者に削除を依頼してください。"
+    share:
+      title: '"{name}" を共有'
+      emailPlaceholder: "メールアドレス（カンマまたはスペース区切り）"
+      invite: 招待
+      noCollaborators: コラボレーターはまだいません
+      canView: 閲覧可能
+      canEdit: 編集可能
+      admin: 管理者
+      remove: 削除
+    filePath:
+      copyPath: ファイルパスをコピー
+      clickToEdit: クリックしてファイル名を編集

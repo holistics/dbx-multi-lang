@@ -319,3 +319,55 @@ workspace:
       locked: Seu último código foi bloqueado após muitas tentativas incorretas. Solicite um novo quando a contagem regressiva terminar.
       generic: Algo deu errado. Por favor, tente novamente.
     deletionStarted: Exclusão do workspace iniciada.
+
+  folders:
+    tabs:
+      folders: Pastas
+      recent: Recentes
+      authors: Autores
+    newDiagram: Novo diagrama
+    newFolder: Nova pasta
+    newDiagramHere: Novo diagrama aqui
+    newSubfolder: Nova subpasta
+    rename: Renomear
+    copyFolderPath: Copiar caminho da pasta
+    shareAndPermissions: Compartilhar e permissões
+    deleteFolder: Excluir pasta
+    empty: Vazio
+    noFolders: Nenhuma pasta ainda
+    filter: Filtrar...
+    youAre: "Você é {role} de {folder}"
+    roles:
+      owner: Proprietário
+      admin: Administrador
+      editor: Editor
+      viewer: Visualizador
+    requiresEditor: Requer função de Editor
+    requiresAdmin: Requer função de Administrador
+    requiresOwner: Requer função de Proprietário
+    validation:
+      empty: O nome não pode estar vazio
+      tooLong: O nome é muito longo
+      invalidChars: "Não pode conter \\ / : * ? \" < > |"
+      controlChars: Contém caracteres inválidos
+      reservedName: Nome reservado
+      trailingDotOrSpace: "Não pode terminar com ponto ou espaço"
+      mustEndDbml: Deve terminar com .dbml
+      nameExists: Já existe um arquivo com esse nome
+    delete:
+      title: 'Excluir "{name}"?'
+      body: Tem certeza que deseja excluir esta pasta? Seus {diagramCount} diagrama(s) e {subfolderCount} subpasta(s) também serão excluídos. Esta ação não pode ser desfeita.
+      blockedTitle: "Não é possível excluir \"{name}\""
+      blockedBody: "{count} diagrama(s) pertencem a outras pessoas. Mova-os ou peça aos seus proprietários que os excluam primeiro."
+    share:
+      title: 'Compartilhar "{name}"'
+      emailPlaceholder: "E-mail, separados por vírgula ou espaço"
+      invite: Convidar
+      noCollaborators: Nenhum colaborador ainda
+      canView: Pode visualizar
+      canEdit: Pode editar
+      admin: Administrador
+      remove: Remover
+    filePath:
+      copyPath: Copiar caminho do arquivo
+      clickToEdit: Clique para editar o nome do arquivo
