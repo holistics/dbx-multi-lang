@@ -1,6 +1,10 @@
 # Changelog
 All notable changes to this project will be documented in this file.
  
+## v1.5.19 (Dec 21, 2026)
+### Misc
+* Add copywriting for the Architecture sample diagram label
+
 ## v1.5.18 (Dec 8, 2026)
 ### Misc
 * Add copywriting for the Portal Billing tab of a workspace billed on dbdocs
