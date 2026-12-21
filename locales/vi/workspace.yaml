@@ -338,6 +338,14 @@ workspace:
       canEdit: Có thể chỉnh sửa
       admin: Quản trị viên
       remove: Xóa
+    recent:
+      today: Hôm nay
+      yesterday: Hôm qua
+      thisWeek: Tuần này
+      lastWeek: Tuần trước
+      thisMonth: Tháng này
+      older: Cũ hơn
+    unassigned: Chưa gán
     filePath:
       copyPath: Sao chép đường dẫn tệp
       clickToEdit: Nhấn để sửa tên tệp

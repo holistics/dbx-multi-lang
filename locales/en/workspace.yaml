@@ -379,13 +379,32 @@ workspace:
     # Share modal
     share:
       title: 'Share "{name}"'
+      sharingTab: Sharing
       emailPlaceholder: "Email, comma or space separated"
       invite: Invite
+      onlyInvitedPeople: Only invited people
+      canAccess: can access
+      everyoneIn: "Everyone in {workspace}"
+      noAccess: no access
       noCollaborators: No collaborators yet
-      canView: Can view
-      canEdit: Can edit
-      admin: Admin
+      canView: can view
+      canViewDesc: Browse the folder
+      canEdit: can edit
+      canEditDesc: Create, move and manage own diagrams
+      admin: admin
+      adminDesc: "Also manage others' diagrams and access"
+      makeOwner: Make owner
       remove: Remove
+    # Recent view date groups
+    recent:
+      today: Today
+      yesterday: Yesterday
+      thisWeek: This week
+      lastWeek: Last week
+      thisMonth: This month
+      older: Older
+    # Authors view
+    unassigned: Unassigned
     # File path chip
     filePath:
       copyPath: Copy file path
