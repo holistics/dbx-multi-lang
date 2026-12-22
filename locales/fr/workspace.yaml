@@ -182,6 +182,7 @@ workspace:
       dateCreated: Date de création
       dateModified: Date de modification
       owner: Propriétaire
+      fileName: Nom du fichier
 
   # ========================================
   # Barre latérale
@@ -334,6 +335,7 @@ workspace:
     deleteFolder: Supprimer le dossier
     empty: Vide
     noFolders: Aucun dossier pour l'instant
+    subfolders: sous-dossier(s)
     filter: Filtrer...
     youAre: "Vous êtes {role} de {folder}"
     roles:

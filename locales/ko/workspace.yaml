@@ -183,6 +183,7 @@ workspace:
       dateCreated: 생성된 날짜       # Table column header
       dateModified: 수정된 날짜        # Table column header
       owner: 소유자   # Table column header
+      fileName: 파일 이름
 
   # ========================================
   # Sidebar - Sidebar sections
@@ -337,6 +338,7 @@ workspace:
     deleteFolder: 폴더 삭제
     empty: 비어 있음
     noFolders: 아직 폴더가 없습니다
+    subfolders: 하위 폴더
     filter: 필터...
     youAre: "당신은 {folder}의 {role}입니다"
     roles:

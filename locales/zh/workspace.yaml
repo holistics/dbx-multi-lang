@@ -171,6 +171,7 @@ workspace:
       dateCreated: 创建日期
       dateModified: 修改日期
       owner: 所有者
+      fileName: 文件名
   sidebar:
     apiTokens: API 令牌
     billing: 计费
@@ -299,6 +300,7 @@ workspace:
     deleteFolder: 删除文件夹
     empty: 空
     noFolders: 暂无文件夹
+    subfolders: 子文件夹
     filter: 筛选...
     youAre: "您是 {folder} 的 {role}"
     roles:

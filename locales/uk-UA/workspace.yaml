@@ -182,6 +182,7 @@ workspace:
       dateCreated: Дата створення # Table column header
       dateModified: Дата зміни # Table column header
       owner: Власник # Table column header
+      fileName: Ім'я файлу
 
   # ========================================
   # Sidebar - Sidebar sections
@@ -338,6 +339,7 @@ workspace:
     deleteFolder: Видалити папку
     empty: Порожньо
     noFolders: Папок ще немає
+    subfolders: підпапка
     filter: Фільтр...
     youAre: "Ви є {role} папки {folder}"
     roles:

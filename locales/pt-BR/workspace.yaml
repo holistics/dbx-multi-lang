@@ -182,6 +182,7 @@ workspace:
       dateCreated: Data de Criação
       dateModified: Data de Modificação
       owner: Proprietário
+      fileName: Nome do arquivo
 
   # ========================================
   # Sidebar - Sidebar sections
@@ -335,6 +336,7 @@ workspace:
     deleteFolder: Excluir pasta
     empty: Vazio
     noFolders: Nenhuma pasta ainda
+    subfolders: subpasta(s)
     filter: Filtrar...
     youAre: "Você é {role} de {folder}"
     roles:

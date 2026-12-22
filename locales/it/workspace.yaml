@@ -182,6 +182,7 @@ workspace:
       dateCreated: "Data di creazione" # Table column header
       dateModified: "Data di modifica" # Table column header
       owner: "Proprietario" # Table column header
+      fileName: Nome del file
 
   # ========================================
   # Sidebar - Sidebar sections
@@ -335,6 +336,7 @@ workspace:
     deleteFolder: Elimina cartella
     empty: Vuoto
     noFolders: Nessuna cartella ancora
+    subfolders: sottocartella/e
     filter: Filtra...
     youAre: "Sei {role} di {folder}"
     roles:

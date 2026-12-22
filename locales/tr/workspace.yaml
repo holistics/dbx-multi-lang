@@ -182,6 +182,7 @@ workspace:
       dateCreated: Oluşturulma Tarihi # Table column header
       dateModified: Değiştirilme Tarihi # Table column header
       owner: Sahip # Table column header
+      fileName: Dosya adı
 
   # ========================================
   # Sidebar - Sidebar sections
@@ -338,6 +339,7 @@ workspace:
     deleteFolder: Klasörü sil
     empty: Boş
     noFolders: Henüz klasör yok
+    subfolders: alt klasör
     filter: Filtrele...
     youAre: "{folder} klasörünün {role} rolündesiniz"
     roles:

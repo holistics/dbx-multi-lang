@@ -182,6 +182,7 @@ workspace:
       dateCreated: Yaratilgan sana # Table column header
       dateModified: O'zgartirilgan sana # Table column header
       owner: Egasi # Table column header
+      fileName: Fayl nomi
 
   # ========================================
   # Sidebar - Sidebar sections
@@ -338,6 +339,7 @@ workspace:
     deleteFolder: Papkani o'chirish
     empty: Bo'sh
     noFolders: Hali papkalar yo'q
+    subfolders: pastki papka
     filter: Filtrlash...
     youAre: "Siz {folder} ning {role} sisiz"
     roles:

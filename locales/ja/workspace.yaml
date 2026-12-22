@@ -171,6 +171,7 @@ workspace:
       dateCreated: 作成日
       dateModified: 更新日
       owner: オーナー
+      fileName: ファイル名
   sidebar:
     apiTokens: API トークン
     billing: 請求
@@ -299,6 +300,7 @@ workspace:
     deleteFolder: フォルダーを削除
     empty: 空
     noFolders: フォルダーがまだありません
+    subfolders: サブフォルダ
     filter: フィルター...
     youAre: "あなたは {folder} の {role} です"
     roles:
