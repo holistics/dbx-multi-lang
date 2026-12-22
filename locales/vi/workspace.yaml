@@ -167,6 +167,7 @@ workspace:
       dateCreated: Ngày tạo
       dateModified: Ngày chỉnh sửa
       owner: Chủ sở hữu
+      fileName: Tên tệp
 
   sidebar:
     apiTokens: API Token
@@ -302,6 +303,7 @@ workspace:
     deleteFolder: Xóa thư mục
     empty: Chưa có sơ đồ hoặc thư mục con
     noFolders: Chưa có thư mục
+    subfolders: thư mục con
     filter: Lọc...
     youAre: "Bạn là {role} của {folder}"
     roles:

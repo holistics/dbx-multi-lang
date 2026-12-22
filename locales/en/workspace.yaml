@@ -185,6 +185,7 @@ workspace:
       dateCreated: Date Created # Table column header
       dateModified: Date Modified # Table column header
       owner: Owner # Table column header
+      fileName: File name # Table column header
 
   # ========================================
   # Sidebar - Sidebar sections
@@ -344,6 +345,7 @@ workspace:
     deleteFolder: Delete folder
     empty: No diagrams or subfolders
     noFolders: No folders yet
+    subfolders: subfolder(s)
     filter: Filter...
     # Context menu role display
     youAre: "You are {role} of {folder}"
