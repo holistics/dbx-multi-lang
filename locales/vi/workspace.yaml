@@ -300,7 +300,7 @@ workspace:
     copyFolderPath: Sao chép đường dẫn
     shareAndPermissions: Chia sẻ & quyền hạn
     deleteFolder: Xóa thư mục
-    empty: Trống
+    empty: Chưa có sơ đồ hoặc thư mục con
     noFolders: Chưa có thư mục
     filter: Lọc...
     youAre: "Bạn là {role} của {folder}"

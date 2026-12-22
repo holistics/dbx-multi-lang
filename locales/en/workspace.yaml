@@ -342,7 +342,7 @@ workspace:
     copyFolderPath: Copy folder path
     shareAndPermissions: Share & permissions
     deleteFolder: Delete folder
-    empty: Empty
+    empty: No diagrams or subfolders
     noFolders: No folders yet
     filter: Filter...
     # Context menu role display
