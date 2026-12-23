@@ -337,6 +337,8 @@ workspace:
       canEdit: 編集可能
       admin: 管理者
       remove: 削除
+      shareFolder: フォルダーを共有
+      shareDiagram: ダイアグラムを共有
     filePath:
       copyPath: ファイルパスをコピー
       clickToEdit: クリックしてファイル名を編集

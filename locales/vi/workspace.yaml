@@ -340,6 +340,8 @@ workspace:
       canEdit: Có thể chỉnh sửa
       admin: Quản trị viên
       remove: Xóa
+      shareFolder: Chia Sẻ Thư Mục
+      shareDiagram: Chia Sẻ Sơ Đồ
     recent:
       today: Hôm nay
       yesterday: Hôm qua

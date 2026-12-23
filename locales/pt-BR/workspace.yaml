@@ -171,7 +171,7 @@ workspace:
     plan: plano
     diagramCount: "Diagramas: {count}/{limit}"
     duplicate: Duplicar
-    transferOwnership: Transferir propriedade
+    transferOwnership: Transferir Propriedade
     delete: Excluir
     untitledDiagram: Diagrama sem título
     diagramActions: Ações do diagrama # aria-label for the row actions menu
@@ -326,14 +326,14 @@ workspace:
       folders: Pastas
       recent: Recentes
       authors: Autores
-    newDiagram: Novo diagrama
-    newFolder: Nova pasta
-    newDiagramHere: Novo diagrama aqui
-    newSubfolder: Nova subpasta
+    newDiagram: Novo Diagrama
+    newFolder: Nova Pasta
+    newDiagramHere: Novo Diagrama Aqui
+    newSubfolder: Nova Subpasta
     rename: Renomear
-    copyFolderPath: Copiar caminho da pasta
-    shareAndPermissions: Compartilhar e permissões
-    deleteFolder: Excluir pasta
+    copyFolderPath: Copiar Caminho Da Pasta
+    shareAndPermissions: Compartilhar E Permissões
+    deleteFolder: Excluir Pasta
     empty: Vazio
     noFolders: Nenhuma pasta ainda
     subfolders: subpasta(s)
@@ -373,6 +373,8 @@ workspace:
       canEdit: Pode editar
       admin: Administrador
       remove: Remover
+      shareFolder: Compartilhar Pasta
+      shareDiagram: Compartilhar Diagrama
     filePath:
-      copyPath: Copiar caminho do arquivo
+      copyPath: Copiar Caminho Do Arquivo
       clickToEdit: Clique para editar o nome do arquivo

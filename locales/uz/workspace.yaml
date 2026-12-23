@@ -376,6 +376,8 @@ workspace:
       canEdit: Tahrirlashi mumkin
       admin: Administrator
       remove: O'chirish
+      shareFolder: Papkani Ulashish
+      shareDiagram: Diagrammani Ulashish
     filePath:
       copyPath: Fayl yo'lini nusxalash
       clickToEdit: Fayl nomini tahrirlash uchun bosing

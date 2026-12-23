@@ -375,6 +375,8 @@ workspace:
       canEdit: 편집할 수 있음
       admin: 관리자
       remove: 제거
+      shareFolder: 폴더 공유
+      shareDiagram: 다이어그램 공유
     filePath:
       copyPath: 파일 경로 복사
       clickToEdit: 클릭하여 파일 이름 편집

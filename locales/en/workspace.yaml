@@ -174,7 +174,7 @@ workspace:
     plan: plan # Plan suffix label
     diagramCount: "Diagrams: {count}/{limit}" # Diagram count indicator
     duplicate: Duplicate # Duplicate button
-    transferOwnership: Transfer ownership # Transfer ownership button
+    transferOwnership: Transfer Ownership # Transfer ownership button
     delete: Delete # Delete button
     untitledDiagram: Untitled Diagram # Default name for unnamed diagrams
     diagramActions: Diagram actions # aria-label for the row actions menu
@@ -335,14 +335,14 @@ workspace:
       folders: Folders
       recent: Recent
       authors: Authors
-    newDiagram: New diagram
-    newFolder: New folder
-    newDiagramHere: New diagram here
-    newSubfolder: New subfolder
+    newDiagram: New Diagram
+    newFolder: New Folder
+    newDiagramHere: New Diagram Here
+    newSubfolder: New Subfolder
     rename: Rename
-    copyFolderPath: Copy folder path
-    shareAndPermissions: Share & permissions
-    deleteFolder: Delete folder
+    copyFolderPath: Copy Folder Path
+    shareAndPermissions: Share & Permissions
+    deleteFolder: Delete Folder
     empty: No diagrams or subfolders
     noFolders: No folders yet
     subfolders: subfolder(s)
@@ -397,6 +397,8 @@ workspace:
       adminDesc: "Also manage others' diagrams and access"
       makeOwner: Make owner
       remove: Remove
+      shareFolder: Share Folder
+      shareDiagram: Share Diagram
     # Recent view date groups
     recent:
       today: Today
@@ -409,5 +411,5 @@ workspace:
     unassigned: Unassigned
     # File path chip
     filePath:
-      copyPath: Copy file path
+      copyPath: Copy File Path
       clickToEdit: Click to edit filename

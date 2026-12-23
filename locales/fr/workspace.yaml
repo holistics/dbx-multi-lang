@@ -171,7 +171,7 @@ workspace:
     plan: plan
     diagramCount: "Diagrammes : {count}/{limit}"
     duplicate: Dupliquer
-    transferOwnership: Transférer la propriété
+    transferOwnership: Transférer La Propriété
     delete: Supprimer
     untitledDiagram: Diagramme sans titre
     diagramActions: Actions du diagramme # aria-label for the row actions menu
@@ -325,14 +325,14 @@ workspace:
       folders: Dossiers
       recent: Récents
       authors: Auteurs
-    newDiagram: Nouveau diagramme
-    newFolder: Nouveau dossier
-    newDiagramHere: Nouveau diagramme ici
-    newSubfolder: Nouveau sous-dossier
+    newDiagram: Nouveau Diagramme
+    newFolder: Nouveau Dossier
+    newDiagramHere: Nouveau Diagramme Ici
+    newSubfolder: Nouveau Sous-Dossier
     rename: Renommer
-    copyFolderPath: Copier le chemin du dossier
-    shareAndPermissions: Partager et permissions
-    deleteFolder: Supprimer le dossier
+    copyFolderPath: Copier Le Chemin Du Dossier
+    shareAndPermissions: Partager Et Permissions
+    deleteFolder: Supprimer Le Dossier
     empty: Vide
     noFolders: Aucun dossier pour l'instant
     subfolders: sous-dossier(s)
@@ -372,6 +372,8 @@ workspace:
       canEdit: Peut modifier
       admin: Administrateur
       remove: Supprimer
+      shareFolder: Partager le Dossier
+      shareDiagram: Partager le Diagramme
     filePath:
-      copyPath: Copier le chemin du fichier
+      copyPath: Copier Le Chemin Du Fichier
       clickToEdit: Cliquer pour modifier le nom du fichier

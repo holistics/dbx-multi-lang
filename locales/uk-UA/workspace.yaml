@@ -376,6 +376,8 @@ workspace:
       canEdit: Може редагувати
       admin: Адміністратор
       remove: Видалити
+      shareFolder: Поділитися Папкою
+      shareDiagram: Поділитися Діаграмою
     filePath:
       copyPath: Копіювати шлях файлу
       clickToEdit: Натисніть, щоб змінити ім'я файлу

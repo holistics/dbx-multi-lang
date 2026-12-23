@@ -171,7 +171,7 @@ workspace:
     plan: "piano" # Plan suffix label
     diagramCount: "Diagrammi: {count}/{limit}" # Diagram count indicator
     duplicate: "Duplica" # Duplicate button
-    transferOwnership: "Trasferisci proprietà" # Transfer ownership button
+    transferOwnership: "Trasferisci Proprietà" # Transfer ownership button
     delete: "Elimina" # Delete button
     untitledDiagram: "Diagramma senza titolo" # Default name for unnamed diagrams
     diagramActions: Azioni diagramma # aria-label for the row actions menu
@@ -326,14 +326,14 @@ workspace:
       folders: Cartelle
       recent: Recenti
       authors: Autori
-    newDiagram: Nuovo diagramma
-    newFolder: Nuova cartella
-    newDiagramHere: Nuovo diagramma qui
-    newSubfolder: Nuova sottocartella
+    newDiagram: Nuovo Diagramma
+    newFolder: Nuova Cartella
+    newDiagramHere: Nuovo Diagramma Qui
+    newSubfolder: Nuova Sottocartella
     rename: Rinomina
-    copyFolderPath: Copia percorso cartella
-    shareAndPermissions: Condividi e permessi
-    deleteFolder: Elimina cartella
+    copyFolderPath: Copia Percorso Cartella
+    shareAndPermissions: Condividi E Permessi
+    deleteFolder: Elimina Cartella
     empty: Vuoto
     noFolders: Nessuna cartella ancora
     subfolders: sottocartella/e
@@ -373,6 +373,8 @@ workspace:
       canEdit: Può modificare
       admin: Amministratore
       remove: Rimuovi
+      shareFolder: Condividi Cartella
+      shareDiagram: Condividi Diagramma
     filePath:
-      copyPath: Copia percorso file
+      copyPath: Copia Percorso File
       clickToEdit: Clicca per modificare il nome del file

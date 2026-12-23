@@ -171,7 +171,7 @@ workspace:
     plan: plan # Plan suffix label
     diagramCount: "Diagramas: {count}/{limit}" # Diagram count indicator
     duplicate: Duplicar # Duplicate button
-    transferOwnership: Transferir propiedad # Transfer ownership button
+    transferOwnership: Transferir Propiedad # Transfer ownership button
     delete: Eliminar # Delete button
     untitledDiagram: Diagrama sin título # Default name for unnamed diagrams
     diagramActions: Acciones del diagrama # aria-label for the row actions menu
@@ -329,14 +329,14 @@ workspace:
       folders: Carpetas
       recent: Recientes
       authors: Autores
-    newDiagram: Nuevo diagrama
-    newFolder: Nueva carpeta
-    newDiagramHere: Nuevo diagrama aquí
-    newSubfolder: Nueva subcarpeta
+    newDiagram: Nuevo Diagrama
+    newFolder: Nueva Carpeta
+    newDiagramHere: Nuevo Diagrama Aquí
+    newSubfolder: Nueva Subcarpeta
     rename: Renombrar
-    copyFolderPath: Copiar ruta de carpeta
-    shareAndPermissions: Compartir y permisos
-    deleteFolder: Eliminar carpeta
+    copyFolderPath: Copiar Ruta De Carpeta
+    shareAndPermissions: Compartir Y Permisos
+    deleteFolder: Eliminar Carpeta
     empty: Vacío
     noFolders: Aún no hay carpetas
     subfolders: subcarpeta(s)
@@ -376,6 +376,8 @@ workspace:
       canEdit: Puede editar
       admin: Administrador
       remove: Eliminar
+      shareFolder: Compartir Carpeta
+      shareDiagram: Compartir Diagrama
     filePath:
-      copyPath: Copiar ruta de archivo
+      copyPath: Copiar Ruta De Archivo
       clickToEdit: Haz clic para editar el nombre del archivo

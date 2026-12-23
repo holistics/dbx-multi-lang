@@ -337,6 +337,8 @@ workspace:
       canEdit: 可编辑
       admin: 管理员
       remove: 移除
+      shareFolder: 共享文件夹
+      shareDiagram: 共享图表
     filePath:
       copyPath: 复制文件路径
       clickToEdit: 点击编辑文件名
