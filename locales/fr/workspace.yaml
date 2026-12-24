@@ -254,6 +254,7 @@ workspace:
       lastUsed: Dernière utilisation
       owner: Propriétaire
     empty: Aucun jeton créé
+    noAccess: Vous n'avez pas accès à ce dossier
     actions:
       revoke: Révoquer
     modal:
@@ -334,6 +335,7 @@ workspace:
     shareAndPermissions: Partager Et Permissions
     deleteFolder: Supprimer Le Dossier
     empty: Vide
+    noAccess: Vous n'avez pas accès à ce dossier
     noFolders: Aucun dossier pour l'instant
     subfolders: sous-dossier(s)
     filter: Filtrer...
@@ -348,6 +350,7 @@ workspace:
     requiresOwner: Rôle Propriétaire requis
     validation:
       empty: Le nom ne peut pas être vide
+    noAccess: Vous n'avez pas accès à ce dossier
       tooLong: Le nom est trop long
       invalidChars: "Ne peut pas contenir \\ / : * ? \" < > |"
       controlChars: Contient des caractères non valides

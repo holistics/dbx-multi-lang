@@ -255,6 +255,7 @@ workspace:
       lastUsed: Oxirgi marta ishlatilgan # Last used column header
       owner: Egasi # Owner column header
     empty: Yaratilgan tokenlar yo'q # Empty state message
+    noAccess: Bu papkaga kirishga ruxsatingiz yo'q
     actions:
       revoke: Bekor qilish (Revoke) # Revoke token action
     modal:
@@ -338,6 +339,7 @@ workspace:
     shareAndPermissions: Ulashish va ruxsatlar
     deleteFolder: Papkani o'chirish
     empty: Bo'sh
+    noAccess: Bu papkaga kirishga ruxsatingiz yo'q
     noFolders: Hali papkalar yo'q
     subfolders: pastki papka
     filter: Filtrlash...
@@ -352,6 +354,7 @@ workspace:
     requiresOwner: Egasi roli talab qilinadi
     validation:
       empty: Nom bo'sh bo'lishi mumkin emas
+    noAccess: Bu papkaga kirishga ruxsatingiz yo'q
       tooLong: Nom juda uzun
       invalidChars: "\\ / : * ? \" < > | bo'lishi mumkin emas"
       controlChars: Noto'g'ri belgilar mavjud

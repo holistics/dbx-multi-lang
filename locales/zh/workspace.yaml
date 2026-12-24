@@ -219,6 +219,7 @@ workspace:
       lastUsed: 最后使用
       owner: 所有者
     empty: 没有已创建的令牌
+    noAccess: 您没有权限访问此文件夹
     actions:
       revoke: 撤销
     modal:
@@ -299,6 +300,7 @@ workspace:
     shareAndPermissions: 共享和权限
     deleteFolder: 删除文件夹
     empty: 空
+    noAccess: 您没有权限访问此文件夹
     noFolders: 暂无文件夹
     subfolders: 子文件夹
     filter: 筛选...
@@ -313,6 +315,7 @@ workspace:
     requiresOwner: 需要所有者角色
     validation:
       empty: 名称不能为空
+    noAccess: 您没有权限访问此文件夹
       tooLong: 名称太长
       invalidChars: "不能包含 \\ / : * ? \" < > |"
       controlChars: 包含无效字符

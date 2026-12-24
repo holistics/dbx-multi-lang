@@ -221,6 +221,7 @@ workspace:
       lastUsed: Lần sử dụng cuối
       owner: Chủ sở hữu
     empty: Chưa có token nào được tạo
+    noAccess: Bạn không có quyền truy cập thư mục này
     actions:
       revoke: Thu hồi
     modal:
@@ -302,6 +303,7 @@ workspace:
     shareAndPermissions: Chia sẻ & quyền hạn
     deleteFolder: Xóa thư mục
     empty: Chưa có sơ đồ hoặc thư mục con
+    noAccess: Bạn không có quyền truy cập thư mục này
     noFolders: Chưa có thư mục
     subfolders: thư mục con
     filter: Lọc...
@@ -316,6 +318,7 @@ workspace:
     requiresOwner: Yêu cầu quyền Chủ sở hữu
     validation:
       empty: Tên không được để trống
+    noAccess: Bạn không có quyền truy cập thư mục này
       tooLong: Tên quá dài
       invalidChars: "Không được chứa \\ / : * ? \" < > |"
       controlChars: Chứa ký tự không hợp lệ

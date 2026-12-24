@@ -255,6 +255,7 @@ workspace:
       lastUsed: Son Kullanım # Last used column header
       owner: Sahip # Owner column header
     empty: Oluşturulmuş token yok # Empty state message
+    noAccess: Bu klasöre erişim izniniz yok
     actions:
       revoke: İptal Et (Revoke) # Revoke token action
     modal:
@@ -338,6 +339,7 @@ workspace:
     shareAndPermissions: Paylaş Ve İzinler
     deleteFolder: Klasörü Sil
     empty: Boş
+    noAccess: Bu klasöre erişim izniniz yok
     noFolders: Henüz klasör yok
     subfolders: alt klasör
     filter: Filtrele...
@@ -352,6 +354,7 @@ workspace:
     requiresOwner: Sahip rolü gerektirir
     validation:
       empty: Ad boş olamaz
+    noAccess: Bu klasöre erişim izniniz yok
       tooLong: Ad çok uzun
       invalidChars: "\\ / : * ? \" < > | içeremez"
       controlChars: Geçersiz karakterler içeriyor

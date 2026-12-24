@@ -255,6 +255,7 @@ workspace:
       lastUsed: Último uso # Last used column header
       owner: Propietario # Owner column header
     empty: No hay tokens creados # Empty state message
+    noAccess: No tienes acceso a esta carpeta
     actions:
       revoke: Revocar # Revoke token action
     modal:
@@ -338,6 +339,7 @@ workspace:
     shareAndPermissions: Compartir Y Permisos
     deleteFolder: Eliminar Carpeta
     empty: Vacío
+    noAccess: No tienes acceso a esta carpeta
     noFolders: Aún no hay carpetas
     subfolders: subcarpeta(s)
     filter: Filtrar...
@@ -352,6 +354,7 @@ workspace:
     requiresOwner: Requiere rol de Propietario
     validation:
       empty: El nombre no puede estar vacío
+    noAccess: No tienes acceso a esta carpeta
       tooLong: El nombre es demasiado largo
       invalidChars: "No puede contener \\ / : * ? \" < > |"
       controlChars: Contiene caracteres no válidos

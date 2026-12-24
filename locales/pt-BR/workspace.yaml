@@ -255,6 +255,7 @@ workspace:
       lastUsed: Último Uso
       owner: Proprietário
     empty: Nenhum token criado
+    noAccess: Você não tem acesso a esta pasta
     actions:
       revoke: Revogar
     modal:
@@ -335,6 +336,7 @@ workspace:
     shareAndPermissions: Compartilhar E Permissões
     deleteFolder: Excluir Pasta
     empty: Vazio
+    noAccess: Você não tem acesso a esta pasta
     noFolders: Nenhuma pasta ainda
     subfolders: subpasta(s)
     filter: Filtrar...
@@ -349,6 +351,7 @@ workspace:
     requiresOwner: Requer função de Proprietário
     validation:
       empty: O nome não pode estar vazio
+    noAccess: Você não tem acesso a esta pasta
       tooLong: O nome é muito longo
       invalidChars: "Não pode conter \\ / : * ? \" < > |"
       controlChars: Contém caracteres inválidos

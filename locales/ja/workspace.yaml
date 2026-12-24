@@ -219,6 +219,7 @@ workspace:
       lastUsed: 最終使用日
       owner: オーナー
     empty: 作成されたトークンはありません
+    noAccess: このフォルダへのアクセス権がありません
     actions:
       revoke: 取り消し
     modal:
@@ -299,6 +300,7 @@ workspace:
     shareAndPermissions: 共有と権限
     deleteFolder: フォルダーを削除
     empty: 空
+    noAccess: このフォルダへのアクセス権がありません
     noFolders: フォルダーがまだありません
     subfolders: サブフォルダ
     filter: フィルター...
@@ -313,6 +315,7 @@ workspace:
     requiresOwner: オーナーロールが必要です
     validation:
       empty: 名前を空にすることはできません
+    noAccess: このフォルダへのアクセス権がありません
       tooLong: 名前が長すぎます
       invalidChars: "\\ / : * ? \" < > | を含めることはできません"
       controlChars: 無効な文字が含まれています
