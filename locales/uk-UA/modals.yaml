@@ -176,7 +176,7 @@ modals:
     documentName: Назва документа
     enterDocumentName: "напр. База даних Acme"
     viewExistingDocuments: Переглянути наявні документи
-    documentUrlPreview: "Ваш документ буде за адресою {url}"
+    documentUrlPreview: "Ваш документ буде розміщено за адресою {url}"
     documentNameEmpty: Назва документа не може бути порожньою
     documentNameInvalid: 'Назва документа може містити лише літери, цифри, пробіли, "-", "_", "@" або "."'
     documentNameNoLetterOrDigit: Назва документа має містити принаймні одну літеру або цифру
@@ -190,17 +190,17 @@ modals:
     getOnPortal:
       paidTag: Платний
       appBilledTitle: Пов'язати з dbdocs?
-      materializeWorkspace: Ваші діаграми буде переміщено до нового workspace, пов'язаного з dbdocs.
-      linkWorkspace: Цей workspace буде пов'язано з dbdocs.
-      orgJoins: "Ваш workspace dbdocs \"{name}\" буде пов'язано та збереже свій URL."
-      newOrg: Буде створено новий workspace dbdocs.
-      newTeamOrg: Буде створено новий командний workspace dbdocs.
+      materializeWorkspace: Ваші діаграми буде переміщено до нового робочого простору, пов'язаного з dbdocs.
+      linkWorkspace: Цей робочий простір буде пов'язано з dbdocs.
+      orgJoins: "Ваш робочий простір dbdocs \"{name}\" буде пов'язано та збереже свій URL."
+      newOrg: Буде створено новий робочий простір dbdocs.
+      newTeamOrg: Буде створено новий командний робочий простір dbdocs.
       appBilledBilling: Ваша поточна оплата не зміниться.
-      linkMembers: "{count} учасник(ів) workspace dbdocs буде замінено учасниками цього workspace."
-      linkPersonalMembers: Усіх інших учасників workspace dbdocs буде видалено.
-      linkName: Workspace dbdocs використовуватиме назву цього workspace.
-      linkPersonalName: Workspace dbdocs використовуватиме ваше ім'я.
-      linkManaged: Учасниками керуватимуть у налаштуваннях workspace.
+      linkMembers: "{count} учасник(ів) робочого простору dbdocs буде замінено учасниками цього робочого простору."
+      linkPersonalMembers: Усіх інших учасників робочого простору dbdocs буде видалено.
+      linkName: Робочий простір dbdocs використовуватиме назву цього робочого простору.
+      linkPersonalName: Робочий простір dbdocs використовуватиме ваше ім'я.
+      linkManaged: Учасниками керуватимуть у налаштуваннях робочого простору.
       cannotBeUndone: Це не можна скасувати.
       confirm: Продовжити
       back: Назад
