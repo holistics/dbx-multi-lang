@@ -257,7 +257,6 @@ workspace:
       lastUsed: 마지막으로 사용됨 # Last used column header
       owner: 소유자   # Owner column header
     empty: 아직 생성된 토큰이 없습니다.     # Empty state message
-    noAccess: 이 폴더에 대한 접근 권한이 없습니다
     actions:
       revoke: 폐기     # Revoke token action
     modal:
@@ -334,6 +333,9 @@ workspace:
     newDiagramHere: 여기에 새 다이어그램
     newSubfolder: 새 하위 폴더
     rename: 이름 바꾸기
+    moveTo: 이동...
+    move: 이동
+    root: 루트
     copyFolderPath: 폴더 경로 복사
     shareAndPermissions: 공유 및 권한
     deleteFolder: 폴더 삭제
@@ -353,7 +355,6 @@ workspace:
     requiresOwner: 소유자 역할이 필요합니다
     validation:
       empty: 이름은 비워둘 수 없습니다
-    noAccess: 이 폴더에 대한 접근 권한이 없습니다
       tooLong: 이름이 너무 깁니다
       invalidChars: "\\ / : * ? \" < > | 를 포함할 수 없습니다"
       controlChars: 잘못된 문자가 포함되어 있습니다
@@ -371,12 +372,23 @@ workspace:
       confirm: 삭제
     share:
       title: '"{name}" 공유'
+      sharingTab: 공유
       emailPlaceholder: "이메일, 쉼표 또는 공백으로 구분"
       invite: 초대
+      onlyInvitedPeople: 초대된 사람만
+      sharedToWorkspace: 워크스페이스에 공유됨
+      restricted: 제한됨
+      canAccess: 접근 가능
+      everyoneIn: "{workspace}의 모든 사람"
+      noAccess: 접근 불가
       noCollaborators: 아직 협업자가 없습니다
       canView: 볼 수 있음
+      canViewDesc: 폴더 탐색
       canEdit: 편집할 수 있음
+      canEditDesc: 자신의 다이어그램 생성, 이동 및 관리
       admin: 관리자
+      adminDesc: "다른 사람의 다이어그램 및 접근도 관리"
+      makeOwner: 소유자로 지정
       remove: 제거
       shareFolder: 폴더 공유
       shareDiagram: 다이어그램 공유

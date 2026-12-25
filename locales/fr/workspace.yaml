@@ -254,7 +254,6 @@ workspace:
       lastUsed: Dernière utilisation
       owner: Propriétaire
     empty: Aucun jeton créé
-    noAccess: Vous n'avez pas accès à ce dossier
     actions:
       revoke: Révoquer
     modal:
@@ -331,6 +330,9 @@ workspace:
     newDiagramHere: Nouveau Diagramme Ici
     newSubfolder: Nouveau Sous-Dossier
     rename: Renommer
+    moveTo: Déplacer
+    move: Déplacer
+    root: Racine
     copyFolderPath: Copier Le Chemin Du Dossier
     shareAndPermissions: Partager Et Permissions
     deleteFolder: Supprimer Le Dossier
@@ -350,7 +352,6 @@ workspace:
     requiresOwner: Rôle Propriétaire requis
     validation:
       empty: Le nom ne peut pas être vide
-    noAccess: Vous n'avez pas accès à ce dossier
       tooLong: Le nom est trop long
       invalidChars: "Ne peut pas contenir \\ / : * ? \" < > |"
       controlChars: Contient des caractères non valides
@@ -368,12 +369,23 @@ workspace:
       confirm: Supprimer
     share:
       title: 'Partager "{name}"'
+      sharingTab: Partage
       emailPlaceholder: "E-mail, séparés par une virgule ou un espace"
       invite: Inviter
+      onlyInvitedPeople: Personnes invitées uniquement
+      sharedToWorkspace: Partagé avec l'espace de travail
+      restricted: Restreint
+      canAccess: peut accéder
+      everyoneIn: "Tous les membres de {workspace}"
+      noAccess: aucun accès
       noCollaborators: Aucun collaborateur pour l'instant
       canView: Peut voir
+      canViewDesc: Parcourir le dossier
       canEdit: Peut modifier
+      canEditDesc: Créer, déplacer et gérer ses propres diagrammes
       admin: Administrateur
+      adminDesc: "Gérer également les diagrammes et les accès des autres"
+      makeOwner: Définir comme propriétaire
       remove: Supprimer
       shareFolder: Partager le Dossier
       shareDiagram: Partager le Diagramme

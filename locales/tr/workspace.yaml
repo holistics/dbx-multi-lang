@@ -255,7 +255,6 @@ workspace:
       lastUsed: Son Kullanım # Last used column header
       owner: Sahip # Owner column header
     empty: Oluşturulmuş token yok # Empty state message
-    noAccess: Bu klasöre erişim izniniz yok
     actions:
       revoke: İptal Et (Revoke) # Revoke token action
     modal:
@@ -335,6 +334,9 @@ workspace:
     newDiagramHere: Buraya Yeni Diyagram
     newSubfolder: Yeni Alt Klasör
     rename: Yeniden adlandır
+    moveTo: Taşı...
+    move: Taşı
+    root: Kök
     copyFolderPath: Klasör Yolunu Kopyala
     shareAndPermissions: Paylaş Ve İzinler
     deleteFolder: Klasörü Sil
@@ -354,7 +356,6 @@ workspace:
     requiresOwner: Sahip rolü gerektirir
     validation:
       empty: Ad boş olamaz
-    noAccess: Bu klasöre erişim izniniz yok
       tooLong: Ad çok uzun
       invalidChars: "\\ / : * ? \" < > | içeremez"
       controlChars: Geçersiz karakterler içeriyor
@@ -372,12 +373,23 @@ workspace:
       confirm: Sil
     share:
       title: '"{name}" paylaş'
+      sharingTab: Paylaşım
       emailPlaceholder: "E-posta, virgül veya boşlukla ayrılmış"
       invite: Davet et
+      onlyInvitedPeople: Yalnızca davet edilenler
+      sharedToWorkspace: Çalışma alanıyla paylaşıldı
+      restricted: Kısıtlı
+      canAccess: erişebilir
+      everyoneIn: "{workspace} içindeki herkes"
+      noAccess: erişim yok
       noCollaborators: Henüz ortak çalışan yok
       canView: Görüntüleyebilir
+      canViewDesc: Klasörü görüntüle
       canEdit: Düzenleyebilir
+      canEditDesc: Kendi diyagramlarını oluştur, taşı ve yönet
       admin: Yönetici
+      adminDesc: "Ayrıca diğerlerinin diyagramlarını ve erişimini yönetir"
+      makeOwner: Sahip yap
       remove: Kaldır
       shareFolder: Klasörü Paylaş
       shareDiagram: Diyagramı Paylaş

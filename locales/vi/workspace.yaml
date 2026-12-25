@@ -221,7 +221,6 @@ workspace:
       lastUsed: Lần sử dụng cuối
       owner: Chủ sở hữu
     empty: Chưa có token nào được tạo
-    noAccess: Bạn không có quyền truy cập thư mục này
     actions:
       revoke: Thu hồi
     modal:
@@ -299,6 +298,9 @@ workspace:
     newDiagramHere: Tạo sơ đồ tại đây
     newSubfolder: Tạo thư mục con
     rename: Đổi tên
+    moveTo: Di
+    move: Di
+    root: Thư
     copyFolderPath: Sao chép đường dẫn
     shareAndPermissions: Chia sẻ & quyền hạn
     deleteFolder: Xóa thư mục
@@ -318,7 +320,6 @@ workspace:
     requiresOwner: Yêu cầu quyền Chủ sở hữu
     validation:
       empty: Tên không được để trống
-    noAccess: Bạn không có quyền truy cập thư mục này
       tooLong: Tên quá dài
       invalidChars: "Không được chứa \\ / : * ? \" < > |"
       controlChars: Chứa ký tự không hợp lệ
@@ -336,12 +337,23 @@ workspace:
       confirm: Xóa
     share:
       title: 'Chia sẻ "{name}"'
+      sharingTab: Chia sẻ
       emailPlaceholder: "Email, phân cách bằng dấu phẩy hoặc khoảng trắng"
       invite: Mời
+      onlyInvitedPeople: Chỉ người được mời
+      sharedToWorkspace: Đã chia sẻ với workspace
+      restricted: Bị hạn chế
+      canAccess: có thể truy cập
+      everyoneIn: "Mọi người trong {workspace}"
+      noAccess: không có quyền truy cập
       noCollaborators: Chưa có cộng tác viên
       canView: Có thể xem
+      canViewDesc: Duyệt thư mục
       canEdit: Có thể chỉnh sửa
+      canEditDesc: Tạo, di chuyển và quản lý sơ đồ của mình
       admin: Quản trị viên
+      adminDesc: "Cũng quản lý sơ đồ và quyền truy cập của người khác"
+      makeOwner: Đặt làm chủ sở hữu
       remove: Xóa
       shareFolder: Chia Sẻ Thư Mục
       shareDiagram: Chia Sẻ Sơ Đồ

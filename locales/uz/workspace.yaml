@@ -255,7 +255,6 @@ workspace:
       lastUsed: Oxirgi marta ishlatilgan # Last used column header
       owner: Egasi # Owner column header
     empty: Yaratilgan tokenlar yo'q # Empty state message
-    noAccess: Bu papkaga kirishga ruxsatingiz yo'q
     actions:
       revoke: Bekor qilish (Revoke) # Revoke token action
     modal:
@@ -335,6 +334,9 @@ workspace:
     newDiagramHere: Bu yerda yangi diagramma
     newSubfolder: Yangi quyi papka
     rename: Nomini o'zgartirish
+    moveTo: Koʻchirish...
+    move: Koʻchirish
+    root: Ildiz
     copyFolderPath: Papka yo'lini nusxalash
     shareAndPermissions: Ulashish va ruxsatlar
     deleteFolder: Papkani o'chirish
@@ -354,7 +356,6 @@ workspace:
     requiresOwner: Egasi roli talab qilinadi
     validation:
       empty: Nom bo'sh bo'lishi mumkin emas
-    noAccess: Bu papkaga kirishga ruxsatingiz yo'q
       tooLong: Nom juda uzun
       invalidChars: "\\ / : * ? \" < > | bo'lishi mumkin emas"
       controlChars: Noto'g'ri belgilar mavjud
@@ -372,12 +373,23 @@ workspace:
       confirm: O'chirish
     share:
       title: "\"{name}\" ni ulashish"
+      sharingTab: Ulashish
       emailPlaceholder: "Elektron pochta, vergul yoki bo'sh joy bilan ajratilgan"
       invite: Taklif qilish
+      onlyInvitedPeople: Faqat taklif qilinganlar
+      sharedToWorkspace: Ish maydoni bilan ulashilgan
+      restricted: Cheklangan
+      canAccess: kirishi mumkin
+      everyoneIn: "{workspace} dagi barcha"
+      noAccess: kirish yo'q
       noCollaborators: Hali hamkorlar yo'q
       canView: Ko'rishi mumkin
+      canViewDesc: Papkani ko'rib chiqish
       canEdit: Tahrirlashi mumkin
+      canEditDesc: O'z diagrammalarini yaratish, ko'chirish va boshqarish
       admin: Administrator
+      adminDesc: "Boshqalarning diagrammalari va kirishini ham boshqaradi"
+      makeOwner: Egasi qilish
       remove: O'chirish
       shareFolder: Papkani Ulashish
       shareDiagram: Diagrammani Ulashish

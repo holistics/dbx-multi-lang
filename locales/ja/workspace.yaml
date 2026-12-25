@@ -219,7 +219,6 @@ workspace:
       lastUsed: 最終使用日
       owner: オーナー
     empty: 作成されたトークンはありません
-    noAccess: このフォルダへのアクセス権がありません
     actions:
       revoke: 取り消し
     modal:
@@ -296,6 +295,9 @@ workspace:
     newDiagramHere: ここに新しい図
     newSubfolder: 新しいサブフォルダー
     rename: 名前を変更
+    moveTo: 移動先...
+    move: 移動
+    root: ルート
     copyFolderPath: フォルダーパスをコピー
     shareAndPermissions: 共有と権限
     deleteFolder: フォルダーを削除
@@ -315,7 +317,6 @@ workspace:
     requiresOwner: オーナーロールが必要です
     validation:
       empty: 名前を空にすることはできません
-    noAccess: このフォルダへのアクセス権がありません
       tooLong: 名前が長すぎます
       invalidChars: "\\ / : * ? \" < > | を含めることはできません"
       controlChars: 無効な文字が含まれています
@@ -333,12 +334,23 @@ workspace:
       confirm: 削除
     share:
       title: '"{name}" を共有'
+      sharingTab: 共有
       emailPlaceholder: "メールアドレス（カンマまたはスペース区切り）"
       invite: 招待
+      onlyInvitedPeople: 招待されたユーザーのみ
+      sharedToWorkspace: ワークスペースに共有
+      restricted: 制限付き
+      canAccess: アクセス可能
+      everyoneIn: "{workspace} の全員"
+      noAccess: アクセスなし
       noCollaborators: コラボレーターはまだいません
       canView: 閲覧可能
+      canViewDesc: フォルダーを閲覧する
       canEdit: 編集可能
+      canEditDesc: 自分のダイアグラムを作成、移動、管理する
       admin: 管理者
+      adminDesc: "他のユーザーのダイアグラムとアクセスの管理も行う"
+      makeOwner: オーナーに設定
       remove: 削除
       shareFolder: フォルダーを共有
       shareDiagram: ダイアグラムを共有

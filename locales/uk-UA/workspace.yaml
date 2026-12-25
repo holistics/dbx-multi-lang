@@ -334,10 +334,14 @@ workspace:
     newDiagramHere: Нова діаграма тут
     newSubfolder: Нова підпапка
     rename: Перейменувати
+    moveTo: Перемістити до...
+    move: Перемістити
+    root: Корінь
     copyFolderPath: Копіювати шлях папки
     shareAndPermissions: Поділитися та дозволи
     deleteFolder: Видалити папку
     empty: Порожньо
+    noAccess: У вас немає доступу до цієї папки
     noFolders: Папок ще немає
     subfolders: підпапка
     filter: Фільтр...
@@ -369,6 +373,17 @@ workspace:
       confirm: Видалити
     share:
       title: 'Поділитися "{name}"'
+      sharingTab: Доступ
+      onlyInvitedPeople: Лише запрошені користувачі
+      sharedToWorkspace: Відкрито для робочого простору
+      restricted: Обмежений
+      canAccess: має доступ
+      everyoneIn: "Усі в {workspace}"
+      noAccess: немає доступу
+      canViewDesc: Перегляд вмісту папки
+      canEditDesc: Створення, переміщення та керування власними діаграмами
+      adminDesc: "Також керування діаграмами інших і доступом"
+      makeOwner: Призначити власником
       emailPlaceholder: "Електронна пошта, через кому або пробіл"
       invite: Запросити
       noCollaborators: Співавторів ще немає

@@ -219,7 +219,6 @@ workspace:
       lastUsed: 最后使用
       owner: 所有者
     empty: 没有已创建的令牌
-    noAccess: 您没有权限访问此文件夹
     actions:
       revoke: 撤销
     modal:
@@ -296,6 +295,9 @@ workspace:
     newDiagramHere: 在此新建图表
     newSubfolder: 新建子文件夹
     rename: 重命名
+    moveTo: 移动到...
+    move: 移动
+    root: 根目录
     copyFolderPath: 复制文件夹路径
     shareAndPermissions: 共享和权限
     deleteFolder: 删除文件夹
@@ -315,7 +317,6 @@ workspace:
     requiresOwner: 需要所有者角色
     validation:
       empty: 名称不能为空
-    noAccess: 您没有权限访问此文件夹
       tooLong: 名称太长
       invalidChars: "不能包含 \\ / : * ? \" < > |"
       controlChars: 包含无效字符
@@ -333,12 +334,23 @@ workspace:
       confirm: 删除
     share:
       title: '共享"{name}"'
+      sharingTab: 共享
       emailPlaceholder: "电子邮件，用逗号或空格分隔"
       invite: 邀请
+      onlyInvitedPeople: 仅受邀者
+      sharedToWorkspace: 已共享至工作区
+      restricted: 受限
+      canAccess: 可访问
+      everyoneIn: "{workspace} 中的所有人"
+      noAccess: 无访问权限
       noCollaborators: 暂无协作者
       canView: 可查看
+      canViewDesc: 浏览文件夹
       canEdit: 可编辑
+      canEditDesc: 创建、移动和管理自己的图表
       admin: 管理员
+      adminDesc: "同时管理他人的图表和访问权限"
+      makeOwner: 设为所有者
       remove: 移除
       shareFolder: 共享文件夹
       shareDiagram: 共享图表

@@ -331,10 +331,14 @@ workspace:
     newDiagramHere: Nuovo Diagramma Qui
     newSubfolder: Nuova Sottocartella
     rename: Rinomina
+    moveTo: Sposta in...
+    move: Sposta
+    root: Radice
     copyFolderPath: Copia Percorso Cartella
     shareAndPermissions: Condividi E Permessi
     deleteFolder: Elimina Cartella
     empty: Vuoto
+    noAccess: Non hai accesso a questa cartella
     noFolders: Nessuna cartella ancora
     subfolders: sottocartella/e
     filter: Filtra...
@@ -366,6 +370,17 @@ workspace:
       confirm: Elimina
     share:
       title: 'Condividi "{name}"'
+      sharingTab: Condivisione
+      onlyInvitedPeople: Solo le persone invitate
+      sharedToWorkspace: Condiviso con il workspace
+      restricted: Limitato
+      canAccess: può accedere
+      everyoneIn: "Tutti in {workspace}"
+      noAccess: nessun accesso
+      canViewDesc: Sfoglia la cartella
+      canEditDesc: Crea, sposta e gestisci i propri diagrammi
+      adminDesc: "Gestisci anche i diagrammi altrui e gli accessi"
+      makeOwner: Nomina proprietario
       emailPlaceholder: "E-mail, separati da virgola o spazio"
       invite: Invita
       noCollaborators: Nessun collaboratore ancora

@@ -255,7 +255,6 @@ workspace:
       lastUsed: Último uso # Last used column header
       owner: Propietario # Owner column header
     empty: No hay tokens creados # Empty state message
-    noAccess: No tienes acceso a esta carpeta
     actions:
       revoke: Revocar # Revoke token action
     modal:
@@ -335,6 +334,9 @@ workspace:
     newDiagramHere: Nuevo Diagrama Aquí
     newSubfolder: Nueva Subcarpeta
     rename: Renombrar
+    moveTo: Mover
+    move: Mover
+    root: Raíz
     copyFolderPath: Copiar Ruta De Carpeta
     shareAndPermissions: Compartir Y Permisos
     deleteFolder: Eliminar Carpeta
@@ -354,7 +356,6 @@ workspace:
     requiresOwner: Requiere rol de Propietario
     validation:
       empty: El nombre no puede estar vacío
-    noAccess: No tienes acceso a esta carpeta
       tooLong: El nombre es demasiado largo
       invalidChars: "No puede contener \\ / : * ? \" < > |"
       controlChars: Contiene caracteres no válidos
@@ -372,12 +373,23 @@ workspace:
       confirm: Eliminar
     share:
       title: 'Compartir "{name}"'
+      sharingTab: Compartir
       emailPlaceholder: "Correo electrónico, separados por coma o espacio"
       invite: Invitar
+      onlyInvitedPeople: Solo personas invitadas
+      sharedToWorkspace: Compartido con el espacio de trabajo
+      restricted: Restringido
+      canAccess: puede acceder
+      everyoneIn: "Todos en {workspace}"
+      noAccess: sin acceso
       noCollaborators: Aún no hay colaboradores
       canView: Puede ver
+      canViewDesc: Explorar la carpeta
       canEdit: Puede editar
+      canEditDesc: Crear, mover y gestionar sus propios diagramas
       admin: Administrador
+      adminDesc: "También gestiona los diagramas y el acceso de otros"
+      makeOwner: Hacer propietario
       remove: Eliminar
       shareFolder: Compartir Carpeta
       shareDiagram: Compartir Diagrama

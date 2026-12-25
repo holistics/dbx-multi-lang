@@ -255,7 +255,6 @@ workspace:
       lastUsed: Último Uso
       owner: Proprietário
     empty: Nenhum token criado
-    noAccess: Você não tem acesso a esta pasta
     actions:
       revoke: Revogar
     modal:
@@ -332,6 +331,9 @@ workspace:
     newDiagramHere: Novo Diagrama Aqui
     newSubfolder: Nova Subpasta
     rename: Renomear
+    moveTo: Mover
+    move: Mover
+    root: Raiz
     copyFolderPath: Copiar Caminho Da Pasta
     shareAndPermissions: Compartilhar E Permissões
     deleteFolder: Excluir Pasta
@@ -351,7 +353,6 @@ workspace:
     requiresOwner: Requer função de Proprietário
     validation:
       empty: O nome não pode estar vazio
-    noAccess: Você não tem acesso a esta pasta
       tooLong: O nome é muito longo
       invalidChars: "Não pode conter \\ / : * ? \" < > |"
       controlChars: Contém caracteres inválidos
@@ -369,12 +370,23 @@ workspace:
       confirm: Excluir
     share:
       title: 'Compartilhar "{name}"'
+      sharingTab: Compartilhamento
       emailPlaceholder: "E-mail, separados por vírgula ou espaço"
       invite: Convidar
+      onlyInvitedPeople: Apenas pessoas convidadas
+      sharedToWorkspace: Compartilhado com o workspace
+      restricted: Restrito
+      canAccess: pode acessar
+      everyoneIn: "Todos em {workspace}"
+      noAccess: sem acesso
       noCollaborators: Nenhum colaborador ainda
       canView: Pode visualizar
+      canViewDesc: Navegar pela pasta
       canEdit: Pode editar
+      canEditDesc: Criar, mover e gerenciar próprios diagramas
       admin: Administrador
+      adminDesc: "Também gerencia diagramas e acessos de outros"
+      makeOwner: Tornar proprietário
       remove: Remover
       shareFolder: Compartilhar Pasta
       shareDiagram: Compartilhar Diagrama

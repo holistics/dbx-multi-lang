@@ -340,6 +340,9 @@ workspace:
     newDiagramHere: New Diagram Here
     newSubfolder: New Subfolder
     rename: Rename
+    moveTo: Move to...
+    move: Move
+    root: Root
     copyFolderPath: Copy Folder Path
     shareAndPermissions: Share & Permissions
     deleteFolder: Delete Folder
@@ -386,6 +389,8 @@ workspace:
       emailPlaceholder: "Email, comma or space separated"
       invite: Invite
       onlyInvitedPeople: Only invited people
+      sharedToWorkspace: Shared to workspace
+      restricted: Restricted
       canAccess: can access
       everyoneIn: "Everyone in {workspace}"
       noAccess: no access
