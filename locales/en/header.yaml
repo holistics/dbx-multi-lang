@@ -110,7 +110,6 @@ header:
   # Account dropdown - Top-right user menu
   # ========================================
   accountDropdown:
-    loggedInWithSSO: Logged in with SSO # Label showing SSO login status (top-right menu)
     darkMode: Dark Mode # Toggle switch label for dark mode theme
     managePersonalPlan: Manage Personal Plan # Link to billing/subscription management
     manageAccount: Manage Account # Link to account settings page

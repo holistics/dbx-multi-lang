@@ -6,7 +6,6 @@ account:
   # Account page
   # ========================================
   page:
-    title: Dbx hisobingizni boshqaring
     description: "Bu yerda kiritgan har qanday o'zgarish uchta xizmatning barchasida aks etadi:"
     authenticating: Autentifikatsiya qilinmoqda...
 
@@ -14,7 +13,6 @@ account:
   # Manage Account modal - Account settings overview
   # ========================================
   manage:
-    loadingInfo: "Hisob ma'lumotlari yuklanmoqda..." # Loading spinner text
     displayName: "Ko'rsatiladigan ism" # Label for display name field
     email: Elektron pochta # Label for email field
 

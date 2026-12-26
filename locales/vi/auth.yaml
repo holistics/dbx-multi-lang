@@ -6,7 +6,6 @@ auth:
   # Login Page - Email/password login
   # ========================================
   login:
-    email: Email # Email input label
     loginWithGithub: Đăng nhập bằng GitHub # Social login button (GitHub)
     loginWithMicrosoft: Đăng nhập bằng Microsoft # Social login button (Microsoft)
 
@@ -18,8 +17,6 @@ auth:
     processing: Đang xử lý... # Loading state (OAuth redirect)
     justAMomentPleaseWait: Vui lòng đợi trong giây lát... # Loading message (OAuth redirect)
     signedInAs: Bạn đang đăng nhập với tư cách là # Session label (SSO indicator)
-    failedSignInGitHub: Đăng nhập bằng GitHub thất bại # Error toast (GitHub OAuth)
-    failedSignInMicrosoft: Đăng nhập bằng Microsoft thất bại, vui lòng thử lại! # Error toast (Microsoft OAuth)
 
   # ========================================
   # Form Errors - Validation error messages
@@ -43,8 +40,6 @@ auth:
     didntReceiveOtp: Không nhận được OTP? # Help text (resend section)
     resendOtp: Gửi lại OTP # Resend button
     resendAfter: Bạn có thể gửi lại OTP sau {counter} giây # Timer label (disabled state)
-    submit: Gửi # OTP submit button
-    sendOtpFailed: Gửi OTP thất bại, vui lòng thử lại! # Error toast
 
     # OTP error messages, picked by the API errorCode (TDD-122)
     errors:
@@ -75,11 +70,6 @@ auth:
   # Additional Errors - Extra error messages
   # ========================================
   additional:
-    unknownError: Lỗi không xác định # Fallback error
-    invalidOtp: Mã OTP không hợp lệ, vui lòng thử lại! # OTP validation error
-    cannotValidateOtp: Không thể xác thực OTP, vui lòng thử lại! # OTP validation failure
-    emailNotVerified: Email của bạn chưa được xác minh. Vui lòng xác minh trên tài khoản Microsoft. # MS email verification
-    cannotSignInMicrosoftSSO: Không thể đăng nhập bằng Microsoft SSO, vui lòng thử lại! # MS SSO error
     cannotSignIn: Không thể đăng nhập, vui lòng thử lại! # Generic sign-in error
     failedReloadProject: Tải lại dự án sau khi đăng nhập thất bại. Vui lòng làm mới trang. # Reload error
     loginError: Lỗi đăng nhập # Generic login error

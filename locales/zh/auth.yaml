@@ -6,7 +6,6 @@ auth:
   # Login Page - Email/password login
   # ========================================
   login:
-    email: 邮箱 # Email input label
     loginWithGithub: 使用 GitHub 登录 # Social login button (GitHub)
     loginWithMicrosoft: 使用 Microsoft 登录 # Social login button (Microsoft)
 
@@ -18,8 +17,6 @@ auth:
     processing: 处理中... # Loading state (OAuth redirect)
     justAMomentPleaseWait: 请稍候... # Loading message (OAuth redirect)
     signedInAs: 你已登录为 # Session label (SSO indicator)
-    failedSignInGitHub: 使用 GitHub 登录失败 # Error toast (GitHub OAuth)
-    failedSignInMicrosoft: 使用 Microsoft 登录失败，请重试！ # Error toast (Microsoft OAuth)
 
   # ========================================
   # Form Errors - Validation error messages
@@ -43,8 +40,6 @@ auth:
     didntReceiveOtp: 没有收到 OTP？ # Help text (resend section)
     resendOtp: 重新发送 OTP # Resend button
     resendAfter: 你可以在 {counter} 秒后重新发送 OTP # Timer label (disabled state)
-    submit: 提交 # OTP submit button
-    sendOtpFailed: 发送 OTP 失败，请重试！ # Error toast
 
     # OTP error messages, picked by the API errorCode (TDD-122)
     errors:
@@ -75,11 +70,6 @@ auth:
   # Additional Errors - Extra error messages
   # ========================================
   additional:
-    unknownError: 未知错误 # Fallback error
-    invalidOtp: 无效的 OTP，请重试！ # OTP validation error
-    cannotValidateOtp: 无法验证 OTP，请重试！ # OTP validation failure
-    emailNotVerified: 你的邮箱未验证。请在 Microsoft 账号中验证邮箱。 # MS email verification
-    cannotSignInMicrosoftSSO: 无法使用 Microsoft SSO 登录，请重试！ # MS SSO error
     cannotSignIn: 无法登录，请重试！ # Generic sign-in error
     failedReloadProject: 登录后重新加载项目失败。请刷新页面。 # Reload error
     loginError: 登录错误 # Generic login error

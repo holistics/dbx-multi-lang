@@ -6,7 +6,6 @@ auth:
   # Page de connexion - Connexion par e-mail/mot de passe
   # ========================================
   login:
-    email: Adresse e-mail
     loginWithGithub: Se connecter avec GitHub
     loginWithMicrosoft: Se connecter avec Microsoft
 
@@ -18,8 +17,6 @@ auth:
     processing: Traitement en cours...
     justAMomentPleaseWait: Un instant, veuillez patienter...
     signedInAs: Vous êtes connecté en tant que
-    failedSignInGitHub: Échec de la connexion avec GitHub
-    failedSignInMicrosoft: Échec de la connexion avec Microsoft. Veuillez réessayer.
 
   # ========================================
   # Erreurs de formulaire
@@ -43,8 +40,6 @@ auth:
     didntReceiveOtp: Vous n'avez pas reçu le code OTP ?
     resendOtp: Renvoyer le code OTP
     resendAfter: Vous pourrez renvoyer un code OTP dans {counter}s
-    submit: Valider
-    sendOtpFailed: Échec de l'envoi du code OTP. Veuillez réessayer.
 
     # OTP error messages, picked by the API errorCode (TDD-122)
     errors:
@@ -75,11 +70,6 @@ auth:
   # Erreurs supplémentaires
   # ========================================
   additional:
-    unknownError: Erreur inconnue
-    invalidOtp: Code OTP invalide. Veuillez réessayer.
-    cannotValidateOtp: Impossible de valider le code OTP. Veuillez réessayer.
-    emailNotVerified: Votre adresse e-mail n'est pas vérifiée. Veuillez la vérifier dans votre compte Microsoft.
-    cannotSignInMicrosoftSSO: Impossible de vous connecter avec Microsoft SSO. Veuillez réessayer.
     cannotSignIn: Impossible de vous connecter. Veuillez réessayer.
     failedReloadProject: Impossible de recharger le projet après la connexion. Veuillez actualiser la page.
     loginError: Erreur de connexion

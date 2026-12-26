@@ -63,7 +63,6 @@ header:
     showPublishFailed: 显示发布确认失败
     renameFailed: 重命名图表失败。请重试
   accountDropdown:
-    loggedInWithSSO: 已通过 SSO 登录
     darkMode: 深色模式
     managePersonalPlan: 管理个人方案
     manageAccount: 管理账号

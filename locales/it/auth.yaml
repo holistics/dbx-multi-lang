@@ -6,7 +6,6 @@ auth:
   # Login Page - Email/password login
   # ========================================
   login:
-    email: "Email" # Email input label
     loginWithGithub: "Accedi con GitHub" # Social login button (GitHub)
     loginWithMicrosoft: "Accedi con Microsoft" # Social login button (Microsoft)
 
@@ -18,8 +17,6 @@ auth:
     processing: "Elaborazione in corso..." # Loading state (OAuth redirect)
     justAMomentPleaseWait: "Un momento, attendere prego..." # Loading message (OAuth redirect)
     signedInAs: "Hai effettuato l'accesso come" # Session label (SSO indicator)
-    failedSignInGitHub: "Impossibile accedere con GitHub" # Error toast (GitHub OAuth)
-    failedSignInMicrosoft: "Impossibile accedere con Microsoft, riprova!" # Error toast (Microsoft OAuth)
 
   # ========================================
   # Form Errors - Validation error messages
@@ -43,8 +40,6 @@ auth:
     didntReceiveOtp: "Non hai ricevuto il codice OTP?" # Help text (resend section)
     resendOtp: "Reinvia OTP" # Resend button
     resendAfter: "Puoi reinviare l'OTP tra {counter}s" # Timer label (disabled state)
-    submit: "Invia" # OTP submit button
-    sendOtpFailed: "Invio dell'OTP non riuscito, riprova!" # Error toast
 
     # OTP error messages, picked by the API errorCode (TDD-122)
     errors:
@@ -75,11 +70,6 @@ auth:
   # Additional Errors - Extra error messages
   # ========================================
   additional:
-    unknownError: "Errore sconosciuto" # Fallback error
-    invalidOtp: "OTP non valido, riprova!" # OTP validation error
-    cannotValidateOtp: "Impossibile verificare l'OTP, riprova!" # OTP validation failure
-    emailNotVerified: "La tua email non è verificata. Verificala nel tuo account Microsoft." # MS email verification
-    cannotSignInMicrosoftSSO: "Impossibile accedere con Microsoft SSO, riprova!" # MS SSO error
     cannotSignIn: "Impossibile accedere, riprova!" # Generic sign-in error
     failedReloadProject: "Impossibile ricaricare il progetto dopo il login. Per favore ricarica la pagina." # Reload error
     loginError: "Errore di accesso" # Generic login error

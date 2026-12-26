@@ -6,7 +6,6 @@ auth:
   # Login Page - Email/password login
   # ========================================
   login:
-    email: 이메일   # Email input label
     loginWithGithub: GitHub로 로그인        # Social login button (GitHub)
     loginWithMicrosoft: 마이크로소프트로 로그인          # Social login button (Microsoft)
 
@@ -18,8 +17,6 @@ auth:
     processing: 처리 중...       # Loading state (OAuth redirect)
     justAMomentPleaseWait: 잠시만 기다려 주세요...                # Loading message (OAuth redirect)
     signedInAs: 다음 계정으로 로그인되어 있습니다.  # Session label (SSO indicator)
-    failedSignInGitHub: GitHub에 로그인하지 못했습니다.          # Error toast (GitHub OAuth)
-    failedSignInMicrosoft: Microsoft에 로그인하지 못했습니다. 다시 시도해 주세요!                 # Error toast (Microsoft OAuth)
 
   # ========================================
   # Form Errors - Validation error messages
@@ -43,8 +40,6 @@ auth:
     didntReceiveOtp: OTP를 받지 못하셨나요?          # Help text (resend section)
     resendOtp: OTP 재전송    # Resend button
     resendAfter: '{counter}초 후에 OTP를 다시 보낼 수 있습니다.'  # Timer label (disabled state)
-    submit: 제출   # OTP submit button
-    sendOtpFailed: OTP 전송에 실패했습니다. 다시 시도해 주세요!        # Error toast
 
     # OTP error messages, picked by the API errorCode (TDD-122)
     errors:
@@ -75,11 +70,6 @@ auth:
   # Additional Errors - Extra error messages
   # ========================================
   additional:
-    unknownError: 알 수 없는 오류     # Fallback error
-    invalidOtp: OTP가 잘못되었습니다. 다시 시도해 주세요.      # OTP validation error
-    cannotValidateOtp: OTP를 확인할 수 없습니다. 다시 시도해 주세요!            # OTP validation failure
-    emailNotVerified: 이메일이 확인되지 않았습니다. Microsoft 계정에서 확인해 주세요.                         # MS email verification
-    cannotSignInMicrosoftSSO: Microsoft SSO로 로그인할 수 없습니다. 다시 시도해 주세요!              # MS SSO error
     cannotSignIn: 로그인할 수 없습니다. 다시 시도해 주세요!          # Generic sign-in error
     failedReloadProject: 로그인 후 프로젝트를 다시 로드하지 못했습니다. 페이지를 새로고침하세요.                       # Reload error
     loginError: 로그인 오류      # Generic login error
