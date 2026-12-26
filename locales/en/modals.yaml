@@ -33,9 +33,42 @@ modals:
   # Share modal - Diagram sharing
   # ========================================
   share:
+    documentWasPublic: Your document was public. It is now private because it shares access with this diagram. # Banner after linking when the document had public access
+    makePublic: Make public # Button of the banner, makes the diagram and its document public
+    makePublicFailed: Cannot make the diagram public. Please try again. # Toast when making public fails
+    dismiss: Dismiss # Aria label of the banner close button
+    publicEditLost: Public link visitors can now only view. Invite people to let them edit. # Note under General access when the diagram had public editing and the document only views
+    alsoAppliesToDocument: Also applies to the linked document # Note in the Sharing tab, followed by the document path
     tabs:
       sharing: Sharing # Sharing tab label
+      publishing: Publishing # Publishing tab label
       embedding: Embedding # Embedding tab label
+    publishing:
+      firstTitle: Publish as web-based document # Title of the Publishing tab when the diagram has no document yet
+      firstDescription: Your document will be a read-only website where your team can browse tables, relationships and notes. # Description under the title
+      publishButton: Publish # Opens the publish modal for a first publish
+      linkTitle: Publish as web-based document # Title when the workspace is not linked with dbdocs
+      linkDescription: Turn this diagram into a read-only website where your team can browse tables, relationships and notes. To publish, first link this workspace with dbdocs. # Description when not linked
+      linkButton: Link with dbdocs… # Opens the link flow
+      copyLink: Copy link # Copies the document link
+      copied: Copied # Aria label of the copy icon right after the link is copied
+      justPublishedTitle: Your document is published. # Banner title after the first publish
+      justPublishedBody: It now shares access with this diagram. # Banner text after the first publish
+      republishedTitle: New version published. # Banner title after publishing a new version
+      republishedBody: The doc now matches the current diagram. # Banner text after publishing a new version
+      publishedJustNowBy: Published just now by # Line under the document card after a publish, followed by the avatar and name of the publisher
+      lastPublishedBy: Last published {date} by # Line under the document card, followed by the avatar and name of the publisher
+      openDocument: Open the published document in a new tab # Aria label of the open icon
+      viewSite: View site # Opens the published document
+      reviewAndPublish: Review and publish # Opens the review of changes, then publishes a new version
+      unpublish: Unpublish # Takes the document offline, owner only
+      whoCanView: "Who can view the document:" # Label before the access summary
+      accessPrivate: only invited people and everyone in the workspace. # Access summary of a private diagram
+      accessProtected: anyone with the link and password (view only). # Access summary of a password protected diagram
+      accessPublic: anyone with the link (view only). It may be seen by people outside the workspace. # Access summary of a public diagram
+      sameAccessNote: The document shares access with this diagram. # Note under the access summary
+      changeInSharing: Change in Sharing # Link back to the Sharing tab
+      loadError: Cannot load the publishing status. Please try again. # Error when the status cannot load
     generalAccess:
       passwordPlaceholder: Enter password # Password input placeholder
       createPassword: Create # Create password button
@@ -185,6 +218,11 @@ modals:
     askOwnerToPublishDocument: This diagram has no published document yet. Ask the diagram owner to publish it first, then you can add new versions. # Editor message when the diagram has no document
     linkedDocumentDescription: "Review your changes to create a new version of this document:" # Description of the linked publish modal, followed by the document
     reviewChangesButton: Review changes # Button of the linked publish modal, opens the review
+    unpublishButton: Unpublish # Button of the linked publish modal, takes the document offline
+    unpublishConfirmTitle: Unpublish this document? # Title of the unpublish confirmation
+    unpublishConfirmContent: The document goes offline and its link stops working. Its versions and sharing settings are kept, and publishing again brings it back. # Body of the unpublish confirmation
+    unpublishSuccess: The document is unpublished. # Toast after unpublishing
+    errorUnpublishing: Failed to unpublish the document. Please try again. # Toast when unpublishing fails
     emptyDiagramCannotPublish: This diagram is empty. Add some content before publishing. # Toast when publishing an empty diagram
     orgWorkspaceNotLinkable: A dbdiagram Organization workspace cannot be set up with dbdocs yet. # Toast when publishing from, or setting up, a legacy Organization workspace
     getOnPortal: # Owner picks a dbdocs workspace (or none) to set a legacy space up on the portal, then confirms what it does
