@@ -14,6 +14,7 @@ workspace:
   basic: Temel ERD # Label for basic tier/sample (templates dropdown)
   advanced: Gelişmiş ERD # Label for advanced tier/sample (templates dropdown)
   lineage: Veri Soy Ağacı # Label for data lineage sample (templates dropdown)
+  architecture: Mimari # Label for architecture sample (templates dropdown)
   myDiagrams: Diyagramlarım # Sidebar section for personal diagrams
   sharedWithMe: Benimle Paylaşılanlar # Sidebar section for shared diagrams
   guestWorkspace: Misafir Çalışma Alanı
@@ -281,22 +282,13 @@ workspace:
   # ========================================
   appBilledBillingTab:
     currentPlan: Mevcut plan
-    monthly: Aylık
-    annual: Yıllık
     billedOnDbdiagram: Bu plan dbdiagram üzerinden faturalandırılmaktadır. Plan, ödeme yöntemi veya faturaları oradan değiştirin.
     manageFromDbdiagram: dbdiagram'dan yönet
-    nextPayment: "Bir sonraki ödemeniz {amount} olup {date} tarihinde tahsil edilecektir."
-    cancelledOn: "Plan {date} tarihinde iptal edildi."
-    paymentMethod: Ödeme yöntemi
-    noPaymentMethod: Ödeme yöntemi yok
-    invoicing: Faturalama
-    lastPayment: "Son ödeme: {date}"
-    noPaymentMade: Henüz ödeme yapılmadı
-    loadFailed: dbdiagram'dan fatura bilgileri yüklenemedi.
+    billedOnDbdocs: Bu plan dbdocs üzerinden faturalandırılmaktadır. Planı, ödeme yöntemini veya faturaları oradan değiştirin.
+    manageFromDbdocs: "dbdocs'tan yönet"
   appBilledPeopleTab:
     members: Üyeler
     membersTooltip: Rolden bağımsız olarak her üye ve bekleyen davet burada sayılır. Daha fazla eklemek için dbdiagram'da planı değiştirin.
-    personalNoMembers: Kişisel bir çalışma alanının üyesi yoktur. Bunun yerine diyagramları tek tek paylaşın.
   settingsTab:
     generalTitle: Genel # "General" section heading
     displayNameLabel: Görünen ad # Display name field label
