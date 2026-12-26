@@ -111,7 +111,6 @@ header:
   # Account dropdown - Top-right user menu
   # ========================================
   accountDropdown:
-    loggedInWithSSO: SSO로 로그인됨          # Label showing SSO login status (top-right menu)
     darkMode: 다크 모드     # Toggle switch label for dark mode theme
     managePersonalPlan: 개인 플랜 관리             # Link to billing/subscription management
     manageAccount: 계정 관리          # Link to account settings page

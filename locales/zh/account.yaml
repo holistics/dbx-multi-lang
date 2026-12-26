@@ -3,7 +3,6 @@
 
 account:
   page:
-    title: 管理您的dbx账户
     description: "您在此处所做的任何更改都将反映在以下三个服务中:"
     authenticating: 正在验证...
 
@@ -11,7 +10,6 @@ account:
   # Manage Account modal - Account settings overview
   # ========================================
   manage:
-    loadingInfo: 正在加载账户信息...
     displayName: 显示名称
     email: 邮箱
 
