@@ -6,7 +6,6 @@ account:
   # Account page
   # ========================================
   page:
-    title: "Gestisci il tuo account dbx"
     description: "Tutte le modifiche apportate qui si rifletteranno in tutti e tre i servizi:"
     authenticating: "Autenticazione in corso..."
 
@@ -14,7 +13,6 @@ account:
   # Manage Account modal - Account settings overview
   # ========================================
   manage:
-    loadingInfo: "Caricamento informazioni account in corso..." # Loading spinner text
     displayName: "Nome visualizzato" # Label for display name field
     email: "Email" # Label for email field
 

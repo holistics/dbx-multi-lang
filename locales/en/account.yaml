@@ -6,7 +6,6 @@ account:
   # Account page
   # ========================================
   page:
-    title: Manage your dbx account
     description: "Any changes you make here will be reflected in all three services:"
     authenticating: Authenticating...
 
@@ -14,7 +13,6 @@ account:
   # Manage Account modal - Account settings overview
   # ========================================
   manage:
-    loadingInfo: Loading account information... # Loading spinner text
     displayName: Display Name # Label for display name field
     email: Email # Label for email field
 

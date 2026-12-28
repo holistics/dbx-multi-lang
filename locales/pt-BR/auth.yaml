@@ -6,7 +6,6 @@ auth:
   # Login Page - Email/password login
   # ========================================
   login:
-    email: E-mail
     loginWithGithub: Entrar com o GitHub
     loginWithMicrosoft: Entrar com a Microsoft
 
@@ -18,8 +17,6 @@ auth:
     processing: Processando...
     justAMomentPleaseWait: Só um momento, por favor aguarde...
     signedInAs: Você está logado como {user}
-    failedSignInGitHub: Falha ao entrar com o GitHub
-    failedSignInMicrosoft: Falha ao entrar com a Microsoft, por favor tente novamente!
 
   # ========================================
   # Form Errors - Validation error messages
@@ -43,8 +40,6 @@ auth:
     didntReceiveOtp: Não recebeu o código OTP?
     resendOtp: Reenviar código OTP
     resendAfter: Você pode reenviar o código OTP após {counter} segundos
-    submit: Enviar
-    sendOtpFailed: Falha ao enviar código OTP, por favor tente novamente!
 
     # OTP error messages, picked by the API errorCode (TDD-122)
     errors:
@@ -75,11 +70,6 @@ auth:
   # Additional Errors - Extra error messages
   # ========================================
   additional:
-    unknownError: Erro desconhecido
-    invalidOtp: Código OTP inválido, por favor tente novamente!
-    cannotValidateOtp: Não é possível validar o código OTP, por favor tente novamente!
-    emailNotVerified: Seu endereço de e-mail não está verificado. Por favor, verifique-o na conta Microsoft.
-    cannotSignInMicrosoftSSO: Não é possível entrar com o SSO da Microsoft, por favor tente novamente!
     cannotSignIn: Não é possível entrar, por favor tente novamente!
     failedReloadProject: Falha ao recarregar o projeto após o login. Por favor, atualize a página.
     loginError: Erro de login

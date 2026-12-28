@@ -3,7 +3,6 @@
 
 account:
   page:
-    title: dbxアカウントを管理する
     description: "ここで行った変更はすべての3つのサービスに反映されます:"
     authenticating: 認証中...
 
@@ -11,7 +10,6 @@ account:
   # Manage Account modal - Account settings overview
   # ========================================
   manage:
-    loadingInfo: アカウント情報を読み込み中...
     displayName: 表示名
     email: メール
 

@@ -6,7 +6,6 @@ auth:
   # Login Page - Email/password login
   # ========================================
   login:
-    email: Email # Email input label
     loginWithGithub: Sign in with GitHub # Social login button (GitHub)
     loginWithMicrosoft: Sign in with Microsoft # Social login button (Microsoft)
 
@@ -18,8 +17,6 @@ auth:
     processing: Processing... # Loading state (OAuth redirect)
     justAMomentPleaseWait: Just a moment, please wait... # Loading message (OAuth redirect)
     signedInAs: You are signed in as # Session label (SSO indicator)
-    failedSignInGitHub: Failed to sign in with GitHub # Error toast (GitHub OAuth)
-    failedSignInMicrosoft: Failed to sign in with Microsoft, please try again! # Error toast (Microsoft OAuth)
 
   # ========================================
   # Form Errors - Validation error messages
@@ -43,8 +40,6 @@ auth:
     didntReceiveOtp: Didn't receive the OTP? # Help text (resend section)
     resendOtp: Resend OTP # Resend button
     resendAfter: You can resend OTP after {counter}s # Timer label (disabled state)
-    submit: Submit # OTP submit button
-    sendOtpFailed: Send OTP failed, please try again! # Error toast
 
     # OTP error messages, picked by the API errorCode (TDD-122)
     errors:
@@ -75,11 +70,6 @@ auth:
   # Additional Errors - Extra error messages
   # ========================================
   additional:
-    unknownError: Unknown error # Fallback error
-    invalidOtp: Invalid OTP, please try again! # OTP validation error
-    cannotValidateOtp: Can not validate OTP, please try again! # OTP validation failure
-    emailNotVerified: Your email is not verified. Please verify them on Microsoft account. # MS email verification
-    cannotSignInMicrosoftSSO: Cannot sign in with Microsoft SSO, please try again! # MS SSO error
     cannotSignIn: Cannot sign in, please try again! # Generic sign-in error
     failedReloadProject: Failed to reload project after login. Please refresh the page. # Reload error
     loginError: Login error # Generic login error

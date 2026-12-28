@@ -3,7 +3,6 @@ account:
   # Page du compte
   # ========================================
   page:
-    title: Gérez votre compte dbx
     description: "Toutes les modifications effectuées ici seront répercutées sur les trois services :"
     authenticating: Authentification en cours...
 
@@ -11,7 +10,6 @@ account:
   # Fenêtre Gérer le compte - Aperçu des paramètres du compte
   # ========================================
   manage:
-    loadingInfo: Chargement des informations du compte...
     displayName: Nom d'affichage
     email: Adresse e-mail
 

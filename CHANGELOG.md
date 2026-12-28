@@ -1,6 +1,11 @@
 # Changelog
 All notable changes to this project will be documented in this file.
- 
+
+## v1.5.20 (Dec 28, 2026)
+### Misc
+* Remove copywriting for the legacy Google, GitHub, Microsoft and email OTP login
+* Remove unused copywriting for the SSO label in the account dropdown, the account page title and the account loading text
+
 ## v1.5.19 (Dec 21, 2026)
 ### Misc
 * Add copywriting for the Architecture sample diagram label
@@ -193,5 +198,3 @@ All notable changes to this project will be documented in this file.
 * Remove "Update an existing one" option for "Publish document (to dbdocs)" feature
 
 ...(to be updated)
-
-
