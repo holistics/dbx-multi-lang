@@ -40,7 +40,6 @@ modals:
     publicEditLost: Public link visitors can now only view. Invite people to let them edit. # Note under General access when the diagram had public editing and the document only views
     accessControlLabel: access control # Link text to the access control docs, inside a sentence
     accessControlLabelStart: Access control # Link text to the access control docs, at the start of a sentence
-    alsoAppliesToDocument: Also applies to the linked document # Note in the Sharing tab, followed by the document path
     tabs:
       sharing: Sharing # Sharing tab label
       publishing: Publishing # Publishing tab label
@@ -211,7 +210,7 @@ modals:
     projectDeletedRestart: The linked project was deleted. Please publish as a new project. # Error when linked project no longer exists (404)
     askOwnerToSetUpDbdocs: Only the owner of this diagram can set up dbdocs for it. Ask the owner to publish it first. # Non-owner message when the diagram's personal workspace is not on dbdocs yet
     documentTitle: Publish as web-based document # Title of the publish modals (portal workspace)
-    documentDescription: Your document will be a read-only website where your team can browse tables, relationships and notes. It is private to your workspace by default. # Description of the publish modals
+    documentDescription: Your document will be a read-only website where your team can browse tables, relationships and notes. Who can open it follows the access control of this diagram. # Description of the publish modals
     learnAccessControl: Learn about access control # Link to the access control docs, under the description
     documentName: Document name # Document name field label
     enterDocumentName: "e.g. Acme database" # Document name placeholder
