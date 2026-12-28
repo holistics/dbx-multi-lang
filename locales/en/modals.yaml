@@ -57,6 +57,10 @@ modals:
       justPublishedTitle: Your document is published. # Banner title after the first publish
       republishedTitle: New version published. # Banner title after publishing a new version
       republishedBody: The doc now matches the current diagram. # Banner text after publishing a new version
+      previewTitle: Preview # Heading above the preview of the document to be published, and the label shown when hovering it
+      previewClose: Close preview # Aria label of the close button of the preview modal
+      previewLoading: Loading preview… # Shown while the preview loads
+      previewUnavailable: The preview is not available right now. # Shown when the preview cannot load
       publishedJustNowBy: Published just now by # Line under the document card after a publish, followed by the avatar and name of the publisher
       lastPublishedBy: Last published {date} by # Line under the document card, followed by the avatar and name of the publisher
       openDocument: Open the published document in a new tab # Aria label of the open icon
