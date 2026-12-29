@@ -326,7 +326,7 @@ workspace:
       reservedName: Tên dành riêng
       trailingDotOrSpace: "Không được kết thúc bằng dấu chấm hoặc khoảng trắng"
       mustEndDbml: Phải kết thúc bằng .dbml
-      nameExists: Đã tồn tại tệp có tên này
+      nameExists: "Đã tồn tại tệp hoặc thư mục có tên này (không phân biệt hoa thường)"
     delete:
       title: 'Xóa "{name}"?'
       body: Bạn có chắc chắn muốn xóa thư mục này? {diagramCount} sơ đồ và {subfolderCount} thư mục con sẽ bị xóa. Thao tác này không thể hoàn tác.

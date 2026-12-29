@@ -372,7 +372,7 @@ workspace:
       reservedName: Reserved name
       trailingDotOrSpace: "Can't end with a dot or space"
       mustEndDbml: Must end with .dbml
-      nameExists: A file with this name already exists
+      nameExists: "A file or folder with this name already exists (names are case-insensitive)"
     # Delete folder dialog
     delete:
       title: 'Delete "{name}"?'

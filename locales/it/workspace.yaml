@@ -359,7 +359,7 @@ workspace:
       reservedName: Nome riservato
       trailingDotOrSpace: "Non può terminare con un punto o uno spazio"
       mustEndDbml: Deve terminare con .dbml
-      nameExists: Esiste già un file con questo nome
+      nameExists: "Esiste già un file o cartella con questo nome (senza distinzione tra maiuscole)"
     delete:
       title: 'Eliminare "{name}"?'
       body: Sei sicuro di voler eliminare questa cartella? I suoi {diagramCount} diagramma/i e {subfolderCount} sottocartella/e verranno eliminati. Questa azione non può essere annullata.

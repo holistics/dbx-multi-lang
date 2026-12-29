@@ -359,7 +359,7 @@ workspace:
       reservedName: Nome reservado
       trailingDotOrSpace: "Não pode terminar com ponto ou espaço"
       mustEndDbml: Deve terminar com .dbml
-      nameExists: Já existe um arquivo com esse nome
+      nameExists: "Já existe um arquivo ou pasta com esse nome (não diferencia maiúsculas)"
     delete:
       title: 'Excluir "{name}"?'
       body: Tem certeza que deseja excluir esta pasta? Seus {diagramCount} diagrama(s) e {subfolderCount} subpasta(s) também serão excluídos. Esta ação não pode ser desfeita.

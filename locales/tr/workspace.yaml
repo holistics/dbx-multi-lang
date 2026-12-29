@@ -362,7 +362,7 @@ workspace:
       reservedName: Ayrılmış ad
       trailingDotOrSpace: "Nokta veya boşlukla bitemez"
       mustEndDbml: .dbml ile bitmelidir
-      nameExists: Bu adda bir dosya zaten mevcut
+      nameExists: "Bu adda bir dosya veya klasör zaten mevcut (büyük/küçük harf duyarsız)"
     delete:
       title: '"{name}" silinsin mi?'
       body: Bu klasörü silmek istediğinizden emin misiniz? {diagramCount} diyagram ve {subfolderCount} alt klasör de silinecek. Bu işlem geri alınamaz.

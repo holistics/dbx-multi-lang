@@ -362,7 +362,7 @@ workspace:
       reservedName: Zahiralangan nom
       trailingDotOrSpace: "Nuqta yoki bo'sh joy bilan tugashi mumkin emas"
       mustEndDbml: .dbml bilan tugashi kerak
-      nameExists: Bu nomdagi fayl allaqachon mavjud
+      nameExists: "Bu nomdagi fayl yoki papka allaqachon mavjud (katta-kichik harfga sezgir emas)"
     delete:
       title: "\"{name}\" o'chirilsinmi?"
       body: "Ushbu papkani o'chirishni xohlaysizmi? Uning {diagramCount} ta diagrammasi va {subfolderCount} ta quyi papkasi ham o'chiriladi. Bu amalni bekor qilib bo'lmaydi."

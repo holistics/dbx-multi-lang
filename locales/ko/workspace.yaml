@@ -361,7 +361,7 @@ workspace:
       reservedName: 예약된 이름입니다
       trailingDotOrSpace: "점이나 공백으로 끝날 수 없습니다"
       mustEndDbml: .dbml로 끝나야 합니다
-      nameExists: 이 이름의 파일이 이미 존재합니다
+      nameExists: "이 이름의 파일 또는 폴더가 이미 존재합니다 (대소문자 구분 안 함)"
     delete:
       title: '"{name}"을(를) 삭제하시겠습니까?'
       body: 이 폴더를 삭제하시겠습니까? {diagramCount}개의 다이어그램과 {subfolderCount}개의 하위 폴더도 삭제됩니다. 이 작업은 되돌릴 수 없습니다.

@@ -323,7 +323,7 @@ workspace:
       reservedName: 予約済みの名前です
       trailingDotOrSpace: "ドットまたはスペースで終わることはできません"
       mustEndDbml: .dbml で終わる必要があります
-      nameExists: この名前のファイルはすでに存在します
+      nameExists: "この名前のファイルまたはフォルダはすでに存在します（大文字と小文字は区別されません）"
     delete:
       title: '"{name}" を削除しますか？'
       body: このフォルダーを削除してもよいですか？{diagramCount} 個の図と {subfolderCount} 個のサブフォルダーも削除されます。この操作は元に戻せません。

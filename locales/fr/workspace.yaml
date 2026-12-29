@@ -358,7 +358,7 @@ workspace:
       reservedName: Nom réservé
       trailingDotOrSpace: "Ne peut pas se terminer par un point ou un espace"
       mustEndDbml: Doit se terminer par .dbml
-      nameExists: Un fichier avec ce nom existe déjà
+      nameExists: "Un fichier ou dossier avec ce nom existe déjà (insensible à la casse)"
     delete:
       title: 'Supprimer "{name}" ?'
       body: Êtes-vous sûr de vouloir supprimer ce dossier ? Ses {diagramCount} diagramme(s) et {subfolderCount} sous-dossier(s) seront également supprimés. Cette action est irréversible.

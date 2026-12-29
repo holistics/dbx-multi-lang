@@ -323,7 +323,7 @@ workspace:
       reservedName: 保留名称
       trailingDotOrSpace: "不能以点或空格结尾"
       mustEndDbml: 必须以 .dbml 结尾
-      nameExists: 已存在同名文件
+      nameExists: "已存在同名文件或文件夹（名称不区分大小写）"
     delete:
       title: '删除"{name}"？'
       body: 确定要删除此文件夹吗？其中的 {diagramCount} 个图表和 {subfolderCount} 个子文件夹也将被删除。此操作无法撤销。
