@@ -153,7 +153,7 @@ workspace:
       removeMessage: <b>{email}</b> をワークスペースから削除しようとしています。操作を確認してください！
     notifications:
       removeSuccess: '{email} をワークスペースから正常に削除しました！'
-      removeError: '{email} をワークスペースから削除できません！'
+      removeError: '"{name}" を移動できません。{target} の編集権限が必要です。'
   diagramList:
     searchPlaceholder: ダイアグラムを検索
     freePlan: Free
@@ -301,14 +301,14 @@ workspace:
     copyFolderPath: フォルダーパスをコピー
     shareAndPermissions: 共有と権限
     deleteFolder: フォルダーを削除
-    cannotMoveHere: Cannot move here
-    alreadyHere: Already in this folder
-    cannotMoveIntoSelf: Cannot move into itself
-    cannotMoveIntoDescendant: Cannot move into own subfolder
-    nameConflict: A file or folder with this name already exists here
-    movedDiagram: 'Successfully moved "{name}" to {target}'
-    movedFolder: 'Successfully moved "{name}" to {target}'
-    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
+    cannotMoveHere: ここには移動できません
+    alreadyHere: すでにこのフォルダにあります
+    cannotMoveIntoSelf: 自身の中に移動できません
+    cannotMoveIntoDescendant: 自身のサブフォルダに移動できません
+    nameConflict: この名前のファイルまたはフォルダがすでに存在します
+    movedDiagram: '"{name}" を {target} に移動しました'
+    movedFolder: '"{name}" を {target} に移動しました'
+    moveError: '"{name}" を移動できません。{target} の編集権限が必要です。'
     empty: 空
     noAccess: このフォルダへのアクセス権がありません
     noFolders: フォルダーがまだありません
@@ -351,6 +351,7 @@ workspace:
       canAccess: アクセス可能
       everyoneIn: "{workspace} の全員"
       noAccess: アクセスなし
+      noAccessDesc: 招待された人のみアクセスできます
       noCollaborators: コラボレーターはまだいません
       canView: 閲覧可能
       canViewDesc: フォルダーを閲覧する

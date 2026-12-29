@@ -148,7 +148,7 @@ workspace:
       removeMessage: Bạn sắp xóa <b>{email}</b> khỏi không gian làm việc, vui lòng xác nhận!
     notifications:
       removeSuccess: Đã xóa {email} khỏi không gian làm việc thành công!
-      removeError: Không thể xóa {email} khỏi không gian làm việc!
+      removeError: 'Không thể di chuyển "{name}". Bạn cần quyền Biên tập trên {target}.'
 
   diagramList:
     searchPlaceholder: Tìm kiếm sơ đồ
@@ -304,14 +304,14 @@ workspace:
     copyFolderPath: Sao chép đường dẫn
     shareAndPermissions: Chia sẻ & quyền hạn
     deleteFolder: Xóa thư mục
-    cannotMoveHere: Cannot move here
-    alreadyHere: Already in this folder
-    cannotMoveIntoSelf: Cannot move into itself
-    cannotMoveIntoDescendant: Cannot move into own subfolder
-    nameConflict: A file or folder with this name already exists here
-    movedDiagram: 'Successfully moved "{name}" to {target}'
-    movedFolder: 'Successfully moved "{name}" to {target}'
-    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
+    cannotMoveHere: Không thể di chuyển đến đây
+    alreadyHere: Đã ở trong thư mục này
+    cannotMoveIntoSelf: Không thể di chuyển vào chính nó
+    cannotMoveIntoDescendant: Không thể di chuyển vào thư mục con
+    nameConflict: Đã tồn tại tệp hoặc thư mục có tên này
+    movedDiagram: 'Đã di chuyển "{name}" đến {target}'
+    movedFolder: 'Đã di chuyển "{name}" đến {target}'
+    moveError: 'Không thể di chuyển "{name}". Bạn cần quyền Biên tập trên {target}.'
     empty: Chưa có sơ đồ hoặc thư mục con
     noAccess: Bạn không có quyền truy cập thư mục này
     noFolders: Chưa có thư mục
@@ -354,6 +354,7 @@ workspace:
       canAccess: có thể truy cập
       everyoneIn: "Mọi người trong {workspace}"
       noAccess: không có quyền truy cập
+      noAccessDesc: Chỉ những người được mời mới có thể truy cập
       noCollaborators: Chưa có cộng tác viên
       canView: Có thể xem
       canViewDesc: Duyệt thư mục

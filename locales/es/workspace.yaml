@@ -160,7 +160,7 @@ workspace:
       removeMessage: Estás a punto de eliminar a <b>{email}</b> de tu espacio de trabajo, ¡por favor confirma tu acción! # Remove dialog message
     notifications:
       removeSuccess: ¡{email} eliminado correctamente del espacio de trabajo! # Success toast
-      removeError: ¡No se puede eliminar a {email} del espacio de trabajo! # Error toast
+      removeError: 'No se pudo mover "{name}". Necesitas permiso de Editor en {target}.'
 
   # ========================================
   # Diagram List - Diagram list view
@@ -340,14 +340,14 @@ workspace:
     copyFolderPath: Copiar Ruta De Carpeta
     shareAndPermissions: Compartir Y Permisos
     deleteFolder: Eliminar Carpeta
-    cannotMoveHere: Cannot move here
-    alreadyHere: Already in this folder
-    cannotMoveIntoSelf: Cannot move into itself
-    cannotMoveIntoDescendant: Cannot move into own subfolder
-    nameConflict: A file or folder with this name already exists here
-    movedDiagram: 'Successfully moved "{name}" to {target}'
-    movedFolder: 'Successfully moved "{name}" to {target}'
-    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
+    cannotMoveHere: No se puede mover aquí
+    alreadyHere: Ya está en esta carpeta
+    cannotMoveIntoSelf: No se puede mover dentro de sí mismo
+    cannotMoveIntoDescendant: No se puede mover a una subcarpeta propia
+    nameConflict: Ya existe un archivo o carpeta con este nombre aquí
+    movedDiagram: 'Se movió "{name}" a {target}'
+    movedFolder: 'Se movió "{name}" a {target}'
+    moveError: 'No se pudo mover "{name}". Necesitas permiso de Editor en {target}.'
     empty: Vacío
     noAccess: No tienes acceso a esta carpeta
     noFolders: Aún no hay carpetas
@@ -390,6 +390,7 @@ workspace:
       canAccess: puede acceder
       everyoneIn: "Todos en {workspace}"
       noAccess: sin acceso
+      noAccessDesc: Solo las personas invitadas pueden acceder
       noCollaborators: Aún no hay colaboradores
       canView: Puede ver
       canViewDesc: Explorar la carpeta

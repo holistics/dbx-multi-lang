@@ -160,7 +160,7 @@ workspace:
       removeMessage: <b>{email}</b> adlı kullanıcıyı çalışma alanınızdan çıkarmak üzeresiniz, lütfen işleminizi onaylayın! # Remove dialog message
     notifications:
       removeSuccess: "{email} çalışma alanından başarıyla çıkarıldı!" # Success toast
-      removeError: "{email} çalışma alanından çıkarılamıyor!" # Error toast
+      removeError: '"{name}" taşınamadı. {target} için Editör erişimi gerekiyor.'
 
   # ========================================
   # Diagram List - Diagram list view
@@ -340,14 +340,14 @@ workspace:
     copyFolderPath: Klasör Yolunu Kopyala
     shareAndPermissions: Paylaş Ve İzinler
     deleteFolder: Klasörü Sil
-    cannotMoveHere: Cannot move here
-    alreadyHere: Already in this folder
-    cannotMoveIntoSelf: Cannot move into itself
-    cannotMoveIntoDescendant: Cannot move into own subfolder
-    nameConflict: A file or folder with this name already exists here
-    movedDiagram: 'Successfully moved "{name}" to {target}'
-    movedFolder: 'Successfully moved "{name}" to {target}'
-    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
+    cannotMoveHere: Buraya taşınamaz
+    alreadyHere: Zaten bu klasörde
+    cannotMoveIntoSelf: Kendisinin içine taşınamaz
+    cannotMoveIntoDescendant: Kendi alt klasörüne taşınamaz
+    nameConflict: Bu isimde bir dosya veya klasör zaten mevcut
+    movedDiagram: '"{name}" {target} konumuna taşındı'
+    movedFolder: '"{name}" {target} konumuna taşındı'
+    moveError: '"{name}" taşınamadı. {target} için Editör erişimi gerekiyor.'
     empty: Boş
     noAccess: Bu klasöre erişim izniniz yok
     noFolders: Henüz klasör yok
@@ -390,6 +390,7 @@ workspace:
       canAccess: erişebilir
       everyoneIn: "{workspace} içindeki herkes"
       noAccess: erişim yok
+      noAccessDesc: Yalnızca davet edilen kişiler erişebilir
       noCollaborators: Henüz ortak çalışan yok
       canView: Görüntüleyebilir
       canViewDesc: Klasörü görüntüle

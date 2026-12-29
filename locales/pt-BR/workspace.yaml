@@ -160,7 +160,7 @@ workspace:
       removeMessage: Você está prestes a remover <b>{email}</b> do seu Espaço de Trabalho, por favor, confirme sua ação!
     notifications:
       removeSuccess: "{email} removido do Espaço de Trabalho com sucesso!"
-      removeError: Não é possível remover {email} do Espaço de Trabalho!
+      removeError: 'Não foi possível mover "{name}". Você precisa de permissão de Editor em {target}.'
 
   # ========================================
   # Diagram List - Diagram list view
@@ -337,14 +337,14 @@ workspace:
     copyFolderPath: Copiar Caminho Da Pasta
     shareAndPermissions: Compartilhar E Permissões
     deleteFolder: Excluir Pasta
-    cannotMoveHere: Cannot move here
-    alreadyHere: Already in this folder
-    cannotMoveIntoSelf: Cannot move into itself
-    cannotMoveIntoDescendant: Cannot move into own subfolder
-    nameConflict: A file or folder with this name already exists here
-    movedDiagram: 'Successfully moved "{name}" to {target}'
-    movedFolder: 'Successfully moved "{name}" to {target}'
-    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
+    cannotMoveHere: Não é possível mover para cá
+    alreadyHere: Já está nesta pasta
+    cannotMoveIntoSelf: Não é possível mover para dentro de si mesmo
+    cannotMoveIntoDescendant: Não é possível mover para uma subpasta própria
+    nameConflict: Já existe um arquivo ou pasta com este nome aqui
+    movedDiagram: '"{name}" movido para {target}'
+    movedFolder: '"{name}" movido para {target}'
+    moveError: 'Não foi possível mover "{name}". Você precisa de permissão de Editor em {target}.'
     empty: Vazio
     noAccess: Você não tem acesso a esta pasta
     noFolders: Nenhuma pasta ainda
@@ -387,6 +387,7 @@ workspace:
       canAccess: pode acessar
       everyoneIn: "Todos em {workspace}"
       noAccess: sem acesso
+      noAccessDesc: Apenas pessoas convidadas podem acessar
       noCollaborators: Nenhum colaborador ainda
       canView: Pode visualizar
       canViewDesc: Navegar pela pasta

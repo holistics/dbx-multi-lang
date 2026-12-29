@@ -160,7 +160,7 @@ workspace:
       removeMessage: Vous êtes sur le point de retirer <b>{email}</b> de votre espace de travail, veuillez confirmer !
     notifications:
       removeSuccess: "{email} a été retiré avec succès de l’espace de travail !"
-      removeError: Impossible de retirer {email} de l’espace de travail !
+      removeError: 'Impossible de déplacer "{name}". Vous devez avoir le rôle Éditeur sur {target}.'
 
   # ========================================
   # Liste des diagrammes
@@ -336,14 +336,14 @@ workspace:
     copyFolderPath: Copier Le Chemin Du Dossier
     shareAndPermissions: Partager Et Permissions
     deleteFolder: Supprimer Le Dossier
-    cannotMoveHere: Cannot move here
-    alreadyHere: Already in this folder
-    cannotMoveIntoSelf: Cannot move into itself
-    cannotMoveIntoDescendant: Cannot move into own subfolder
-    nameConflict: A file or folder with this name already exists here
-    movedDiagram: 'Successfully moved "{name}" to {target}'
-    movedFolder: 'Successfully moved "{name}" to {target}'
-    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
+    cannotMoveHere: Impossible de déplacer ici
+    alreadyHere: Déjà dans ce dossier
+    cannotMoveIntoSelf: Impossible de déplacer dans lui-même
+    cannotMoveIntoDescendant: Impossible de déplacer dans un sous-dossier
+    nameConflict: Un fichier ou dossier avec ce nom existe déjà ici
+    movedDiagram: '"{name}" déplacé vers {target}'
+    movedFolder: '"{name}" déplacé vers {target}'
+    moveError: 'Impossible de déplacer "{name}". Vous devez avoir le rôle Éditeur sur {target}.'
     empty: Vide
     noAccess: Vous n'avez pas accès à ce dossier
     noFolders: Aucun dossier pour l'instant
@@ -386,6 +386,7 @@ workspace:
       canAccess: peut accéder
       everyoneIn: "Tous les membres de {workspace}"
       noAccess: aucun accès
+      noAccessDesc: Seules les personnes invitées peuvent accéder
       noCollaborators: Aucun collaborateur pour l'instant
       canView: Peut voir
       canViewDesc: Parcourir le dossier

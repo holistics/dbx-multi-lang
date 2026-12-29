@@ -160,7 +160,7 @@ workspace:
       removeMessage: "Ви збираєтеся вилучити <b>{email}</b> зі свого робочого простору, підтвердьте цю дію!" # Remove dialog message
     notifications:
       removeSuccess: "{email} успішно вилучено з робочого простору!"
-      removeError: Не вдалося вилучити {email} з робочого простору!
+      removeError: 'Неможливо перемістити "{name}". Потрібен доступ Редактора до {target}.'
 
   # ========================================
   # Diagram List - Diagram list view
@@ -340,14 +340,14 @@ workspace:
     copyFolderPath: Копіювати шлях папки
     shareAndPermissions: Поділитися та дозволи
     deleteFolder: Видалити папку
-    cannotMoveHere: Cannot move here
-    alreadyHere: Already in this folder
-    cannotMoveIntoSelf: Cannot move into itself
-    cannotMoveIntoDescendant: Cannot move into own subfolder
-    nameConflict: A file or folder with this name already exists here
-    movedDiagram: 'Successfully moved "{name}" to {target}'
-    movedFolder: 'Successfully moved "{name}" to {target}'
-    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
+    cannotMoveHere: Неможливо перемістити сюди
+    alreadyHere: Вже в цій папці
+    cannotMoveIntoSelf: Неможливо перемістити в себе
+    cannotMoveIntoDescendant: Неможливо перемістити у власну підпапку
+    nameConflict: Файл або папка з такою назвою вже існує тут
+    movedDiagram: '"{name}" переміщено до {target}'
+    movedFolder: '"{name}" переміщено до {target}'
+    moveError: 'Неможливо перемістити "{name}". Потрібен доступ Редактора до {target}.'
     empty: Порожньо
     noAccess: У вас немає доступу до цієї папки
     noFolders: Папок ще немає
@@ -388,6 +388,7 @@ workspace:
       canAccess: має доступ
       everyoneIn: "Усі в {workspace}"
       noAccess: немає доступу
+      noAccessDesc: Доступ мають лише запрошені люди
       canViewDesc: Перегляд вмісту папки
       canEditDesc: Створення, переміщення та керування власними діаграмами
       adminDesc: "Також керування діаграмами інших і доступом"

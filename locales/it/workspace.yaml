@@ -160,7 +160,7 @@ workspace:
       removeMessage: "Stai per rimuovere <b>{email}</b> dal tuo spazio di lavoro, conferma la tua azione!" # Remove dialog message
     notifications:
       removeSuccess: "{email} è stato rimosso dallo spazio di lavoro con successo!" # Success toast
-      removeError: "Impossibile rimuovere {email} dallo spazio di lavoro!" # Error toast
+      removeError: 'Impossibile spostare "{name}". Devi avere il ruolo Editor su {target}.'
 
   # ========================================
   # Diagram List - Diagram list view
@@ -337,14 +337,14 @@ workspace:
     copyFolderPath: Copia Percorso Cartella
     shareAndPermissions: Condividi E Permessi
     deleteFolder: Elimina Cartella
-    cannotMoveHere: Cannot move here
-    alreadyHere: Already in this folder
-    cannotMoveIntoSelf: Cannot move into itself
-    cannotMoveIntoDescendant: Cannot move into own subfolder
-    nameConflict: A file or folder with this name already exists here
-    movedDiagram: 'Successfully moved "{name}" to {target}'
-    movedFolder: 'Successfully moved "{name}" to {target}'
-    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
+    cannotMoveHere: Impossibile spostare qui
+    alreadyHere: Già in questa cartella
+    cannotMoveIntoSelf: Impossibile spostare dentro sé stesso
+    cannotMoveIntoDescendant: Impossibile spostare in una sottocartella propria
+    nameConflict: Esiste già un file o cartella con questo nome qui
+    movedDiagram: '"{name}" spostato in {target}'
+    movedFolder: '"{name}" spostato in {target}'
+    moveError: 'Impossibile spostare "{name}". Devi avere il ruolo Editor su {target}.'
     empty: Vuoto
     noAccess: Non hai accesso a questa cartella
     noFolders: Nessuna cartella ancora
@@ -385,6 +385,7 @@ workspace:
       canAccess: può accedere
       everyoneIn: "Tutti in {workspace}"
       noAccess: nessun accesso
+      noAccessDesc: Solo le persone invitate possono accedere
       canViewDesc: Sfoglia la cartella
       canEditDesc: Crea, sposta e gestisci i propri diagrammi
       adminDesc: "Gestisci anche i diagrammi altrui e gli accessi"

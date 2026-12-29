@@ -161,7 +161,7 @@ workspace:
       removeMessage: 워크스페이스에서 <b> {email} </b>을(를) 제거하려고 합니다. 작업을 확인해 주세요!                                     # Remove dialog message
     notifications:
       removeSuccess: 워크스페이스에서 {email}을(를) 제거했습니다!             # Success toast
-      removeError: 워크스페이스에서 {email}을(를) 제거할 수 없습니다!        # Error toast
+      removeError: '"{name}"을(를) 이동할 수 없습니다. {target}에 편집 권한이 필요합니다.'
 
   # ========================================
   # Diagram List - Diagram list view
@@ -339,14 +339,14 @@ workspace:
     copyFolderPath: 폴더 경로 복사
     shareAndPermissions: 공유 및 권한
     deleteFolder: 폴더 삭제
-    cannotMoveHere: Cannot move here
-    alreadyHere: Already in this folder
-    cannotMoveIntoSelf: Cannot move into itself
-    cannotMoveIntoDescendant: Cannot move into own subfolder
-    nameConflict: A file or folder with this name already exists here
-    movedDiagram: 'Successfully moved "{name}" to {target}'
-    movedFolder: 'Successfully moved "{name}" to {target}'
-    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
+    cannotMoveHere: 여기로 이동할 수 없습니다
+    alreadyHere: 이미 이 폴더에 있습니다
+    cannotMoveIntoSelf: 자기 자신으로 이동할 수 없습니다
+    cannotMoveIntoDescendant: 하위 폴더로 이동할 수 없습니다
+    nameConflict: 이 이름의 파일 또는 폴더가 이미 존재합니다
+    movedDiagram: '"{name}"을(를) {target}(으)로 이동했습니다'
+    movedFolder: '"{name}"을(를) {target}(으)로 이동했습니다'
+    moveError: '"{name}"을(를) 이동할 수 없습니다. {target}에 편집 권한이 필요합니다.'
     empty: 비어 있음
     noAccess: 이 폴더에 대한 접근 권한이 없습니다
     noFolders: 아직 폴더가 없습니다
@@ -389,6 +389,7 @@ workspace:
       canAccess: 접근 가능
       everyoneIn: "{workspace}의 모든 사람"
       noAccess: 접근 불가
+      noAccessDesc: 초대된 사람만 접근할 수 있습니다
       noCollaborators: 아직 협업자가 없습니다
       canView: 볼 수 있음
       canViewDesc: 폴더 탐색

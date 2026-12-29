@@ -153,7 +153,7 @@ workspace:
       removeMessage: 你即将从工作区中移除 <b>{email}</b>，请确认你的操作！
     notifications:
       removeSuccess: 已成功从工作区中移除 {email}！
-      removeError: 无法从工作区中移除 {email}！
+      removeError: '无法移动 "{name}"。您需要 {target} 的编辑权限。'
   diagramList:
     searchPlaceholder: 搜索图表
     freePlan: 免费
@@ -301,14 +301,14 @@ workspace:
     copyFolderPath: 复制文件夹路径
     shareAndPermissions: 共享和权限
     deleteFolder: 删除文件夹
-    cannotMoveHere: Cannot move here
-    alreadyHere: Already in this folder
-    cannotMoveIntoSelf: Cannot move into itself
-    cannotMoveIntoDescendant: Cannot move into own subfolder
-    nameConflict: A file or folder with this name already exists here
-    movedDiagram: 'Successfully moved "{name}" to {target}'
-    movedFolder: 'Successfully moved "{name}" to {target}'
-    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
+    cannotMoveHere: 无法移动到此处
+    alreadyHere: 已在此文件夹中
+    cannotMoveIntoSelf: 无法移动到自身内部
+    cannotMoveIntoDescendant: 无法移动到自己的子文件夹
+    nameConflict: 此处已存在同名文件或文件夹
+    movedDiagram: '已将 "{name}" 移动到 {target}'
+    movedFolder: '已将 "{name}" 移动到 {target}'
+    moveError: '无法移动 "{name}"。您需要 {target} 的编辑权限。'
     empty: 空
     noAccess: 您没有权限访问此文件夹
     noFolders: 暂无文件夹
@@ -351,6 +351,7 @@ workspace:
       canAccess: 可访问
       everyoneIn: "{workspace} 中的所有人"
       noAccess: 无访问权限
+      noAccessDesc: 只有被邀请的人才能访问
       noCollaborators: 暂无协作者
       canView: 可查看
       canViewDesc: 浏览文件夹

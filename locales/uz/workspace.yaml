@@ -160,7 +160,7 @@ workspace:
       removeMessage: Siz <b>{email}</b> ni ish maydoningizdan olib tashlamoqchisiz, iltimos amalingizni tasdiqlang! # Remove dialog message
     notifications:
       removeSuccess: "{email} ish maydonidan muvaffaqiyatli olib tashlandi!" # Success toast
-      removeError: "{email} ni ish maydonidan olib tashlab bo'lmadi!" # Error toast
+      removeError: "{email} ni ish maydonidan olib tashlab bo'lmadi!"
 
   # ========================================
   # Diagram List - Diagram list view
@@ -340,14 +340,14 @@ workspace:
     copyFolderPath: Papka yo'lini nusxalash
     shareAndPermissions: Ulashish va ruxsatlar
     deleteFolder: Papkani o'chirish
-    cannotMoveHere: Cannot move here
-    alreadyHere: Already in this folder
-    cannotMoveIntoSelf: Cannot move into itself
-    cannotMoveIntoDescendant: Cannot move into own subfolder
-    nameConflict: A file or folder with this name already exists here
-    movedDiagram: 'Successfully moved "{name}" to {target}'
-    movedFolder: 'Successfully moved "{name}" to {target}'
-    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
+    cannotMoveHere: Bu yerga ko'chirib bo'lmaydi
+    alreadyHere: Allaqachon bu papkada
+    cannotMoveIntoSelf: O'zining ichiga ko'chirib bo'lmaydi
+    cannotMoveIntoDescendant: O'zining papkasiga ko'chirib bo'lmaydi
+    nameConflict: Bu nomdagi fayl yoki papka allaqachon mavjud
+    movedDiagram: "\"{name}\" {target} ga ko'chirildi"
+    movedFolder: "\"{name}\" {target} ga ko'chirildi"
+    moveError: "\"{name}\" ko'chirib bo'lmadi. {target} uchun Tahrir ruxsati kerak."
     empty: Bo'sh
     noAccess: Bu papkaga kirishga ruxsatingiz yo'q
     noFolders: Hali papkalar yo'q
@@ -390,6 +390,7 @@ workspace:
       canAccess: kirishi mumkin
       everyoneIn: "{workspace} dagi barcha"
       noAccess: kirish yo'q
+      noAccessDesc: Faqat taklif qilingan odamlar kirishi mumkin
       noCollaborators: Hali hamkorlar yo'q
       canView: Ko'rishi mumkin
       canViewDesc: Papkani ko'rib chiqish
