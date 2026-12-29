@@ -342,7 +342,7 @@ workspace:
     rename: Rename
     moveTo: Move to...
     move: Move
-    root: Root
+    root: workspace root
     copyFolderPath: Copy Folder Path
     shareAndPermissions: Share & Permissions
     deleteFolder: Delete Folder
@@ -350,8 +350,9 @@ workspace:
     alreadyHere: Already in this folder
     cannotMoveIntoSelf: Cannot move into itself
     cannotMoveIntoDescendant: Cannot move into own subfolder
-    movedDiagram: 'Successfully moved diagram "{name}" to folder "{target}"'
-    movedFolder: 'Successfully moved folder "{name}" to folder "{target}"'
+    nameConflict: A file or folder with this name already exists here
+    movedDiagram: 'Successfully moved "{name}" to {target}'
+    movedFolder: 'Successfully moved "{name}" to {target}'
     moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
     empty: No diagrams or subfolders
     noAccess: You don't have access to this folder
