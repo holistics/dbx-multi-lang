@@ -402,6 +402,7 @@ workspace:
       canAccess: can access
       everyoneIn: "Everyone in {workspace}"
       noAccess: no access
+      noAccessDesc: Only explicitly invited people can access
       noCollaborators: No collaborators yet
       canView: can view
       canViewDesc: Browse the folder
