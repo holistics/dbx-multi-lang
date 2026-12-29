@@ -37,6 +37,34 @@ portal:
         title: 意外错误
         description: 出了点问题。请联系我们的支持 dbdiagram{'@'}holistics.io
 
+  cliCallback:
+    pageTitle: "登录 CLI"
+    title: "完成登录"
+    instruction: "将此代码粘贴到您运行登录命令的终端中的登录提示处。"
+    neverShare: "切勿与任何人分享此代码。我们绝不会向您索要此代码。"
+    expiry: "此代码将在 3 分钟后过期，且只能使用一次。"
+    copy: "复制"
+    copied: "已复制"
+    copyFailed: "无法复制代码。请选中代码并手动复制。"
+    errors:
+      missingCode:
+        title: "没有登录代码"
+        description: "请在终端中重新运行登录命令。如果您已复制代码，请将其粘贴到终端中。"
+      loginFailed:
+        title: "登录未完成"
+        description: "请在终端中重新运行登录命令。"
+
+  pasteCodeConfirmation:
+    title: "授权 {clientName}"
+    description: "您正在使用此账号登录 {clientName}。"
+    warningTitle: "仅当您自己发起此次登录时才继续"
+    warningDescription: "仅当您刚刚在自己的终端中亲自运行了登录命令时才继续。如果有人向您发送了此链接或向您索要代码，请关闭此页面。"
+    authorize: "授权"
+    differentAccount: "使用其他账号"
+    cancel: "取消"
+    cancelledTitle: "已取消登录"
+    cancelledDescription: "未签发任何代码。您可以关闭此页面。"
+
   logout:
     validating: 正在验证退出请求...
     loggingOut: 正在退出...

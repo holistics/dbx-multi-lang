@@ -3,7 +3,6 @@
 
 account:
   page:
-    title: Gerencie sua conta dbx
     description: "Quaisquer alterações feitas aqui serão refletidas nos três serviços:"
     authenticating: Autenticando...
 
@@ -11,7 +10,6 @@ account:
   # Manage Account modal - Account settings overview
   # ========================================
   manage:
-    loadingInfo: Carregando informações da conta...
     displayName: Nome de exibição
     email: E-mail
 

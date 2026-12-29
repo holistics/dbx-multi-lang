@@ -6,7 +6,6 @@ account:
   # Account page
   # ========================================
   page:
-    title: Керувати вашим обліковим записом dbx
     description: "Будь-які зміни, внесені сюди, будуть застосовані в усіх трьох сервісах:"
     authenticating: Автентифікація...
 
@@ -14,7 +13,6 @@ account:
   # Manage Account modal - Account settings overview
   # ========================================
   manage:
-    loadingInfo: Завантаження інформації про обліковий запис... # Loading spinner text
     displayName: Відображуване ім'я # Label for display name field
     email: Електронна пошта # Label for email field
 

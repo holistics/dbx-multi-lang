@@ -44,6 +44,40 @@ portal:
         description: Something went wrong. Please contact our support at dbdiagram{'@'}holistics.io # Error description (generic)
 
   # ========================================
+  # CLI Callback - Paste-code login for the dbdocs and dbdiagram CLIs
+  # ========================================
+  cliCallback:
+    pageTitle: "Log in to the CLI" # Page title (browser tab)
+    title: "Finish logging in" # Page heading (CLI paste-code login)
+    instruction: "Paste this code into the login prompt in the terminal where you ran the login command." # Instruction under the code
+    neverShare: "Never share this code. We will never ask you for it." # Warning under the code (never share)
+    expiry: "The code expires in 3 minutes and works only once." # Hint under the code
+    copy: "Copy" # Copy button
+    copied: "Copied" # Copy button after copying
+    copyFailed: "Could not copy the code. Select it and copy it yourself." # Error toast (clipboard copy failed)
+    errors:
+      missingCode:
+        title: "No login code" # Error title (code or state missing)
+        description: "Run the login command in your terminal again. If you already copied the code, paste it there." # Error description (code or state missing)
+      loginFailed:
+        title: "Login not completed" # Error title (authorization error in query)
+        description: "Run the login command in your terminal again." # Error description (authorization error in query)
+
+  # ========================================
+  # Paste-code confirmation - Confirm a CLI `--no-browser` login before a code is issued
+  # ========================================
+  pasteCodeConfirmation:
+    title: "Authorize {clientName}" # Page heading (CLI paste-code login confirmation)
+    description: "You are signing in to {clientName} with this account." # Text under the heading (CLI paste-code login confirmation)
+    warningTitle: "Only continue if you started this login" # Warning title (CLI paste-code login confirmation)
+    warningDescription: "Continue only if you just ran the login command yourself, in your own terminal. If someone sent you this link or asked you for a code, close this page." # Warning text (CLI paste-code login confirmation)
+    authorize: "Authorize" # Button (issue the login code)
+    differentAccount: "Use a different account" # Button (sign in with another account)
+    cancel: "Cancel" # Button (cancel the CLI login)
+    cancelledTitle: "Login cancelled" # Page heading (CLI login cancelled)
+    cancelledDescription: "No code was issued. You can close this page." # Text (CLI login cancelled)
+
+  # ========================================
   # Logout - Logout messages
   # ========================================
   logout:

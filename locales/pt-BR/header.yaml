@@ -110,7 +110,6 @@ header:
   # Account dropdown - Top-right user menu
   # ========================================
   accountDropdown:
-    loggedInWithSSO: Logado com SSO
     darkMode: Modo Escuro
     managePersonalPlan: Gerenciar Plano Pessoal
     manageAccount: Gerenciar Conta

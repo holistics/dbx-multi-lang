@@ -3,7 +3,6 @@
 
 account:
   page:
-    title: dbx hesabınızı yönetin
     description: "Burada yaptığınız değişiklikler üç hizmette de yansıtılacaktır:"
     authenticating: Kimlik doğrulanıyor...
 
@@ -11,7 +10,6 @@ account:
   # Manage Account modal - Account settings overview
   # ========================================
   manage:
-    loadingInfo: Hesap bilgileri yükleniyor... # Loading spinner text
     displayName: Görünen Ad # Label for display name field
     email: E-posta # Label for email field
 

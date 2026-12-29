@@ -63,7 +63,6 @@ header:
     showPublishFailed: 公開確認の表示に失敗しました
     renameFailed: ダイアグラムの名前変更に失敗しました。もう一度お試しください
   accountDropdown:
-    loggedInWithSSO: SSO でログイン中
     darkMode: ダークモード
     managePersonalPlan: パーソナルプランを管理
     manageAccount: アカウントを管理
