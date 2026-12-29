@@ -32,6 +32,32 @@ portal:
       unknown:
         title: Lỗi không mong muốn
         description: Đã xảy ra lỗi. Vui lòng liên hệ hỗ trợ của chúng tôi tại dbdiagram{'@'}holistics.io
+  cliCallback:
+    pageTitle: "Đăng nhập vào CLI"
+    title: "Hoàn tất đăng nhập"
+    instruction: "Dán mã này vào lời nhắc đăng nhập trong terminal nơi bạn đã chạy lệnh đăng nhập."
+    neverShare: "Không bao giờ chia sẻ mã này. Chúng tôi sẽ không bao giờ hỏi bạn mã này."
+    expiry: "Mã hết hạn sau 3 phút và chỉ dùng được một lần."
+    copy: "Sao chép"
+    copied: "Đã sao chép"
+    copyFailed: "Không sao chép được mã. Hãy chọn mã và tự sao chép."
+    errors:
+      missingCode:
+        title: "Không có mã đăng nhập"
+        description: "Hãy chạy lại lệnh đăng nhập trong terminal. Nếu bạn đã sao chép mã, hãy dán mã vào đó."
+      loginFailed:
+        title: "Đăng nhập chưa hoàn tất"
+        description: "Hãy chạy lại lệnh đăng nhập trong terminal."
+  pasteCodeConfirmation:
+    title: "Cấp quyền cho {clientName}"
+    description: "Bạn đang đăng nhập vào {clientName} bằng tài khoản này."
+    warningTitle: "Chỉ tiếp tục nếu chính bạn bắt đầu đăng nhập này"
+    warningDescription: "Chỉ tiếp tục nếu bạn vừa tự chạy lệnh đăng nhập trong terminal của chính mình. Nếu ai đó gửi cho bạn liên kết này hoặc hỏi bạn mã, hãy đóng trang này."
+    authorize: "Cấp quyền"
+    differentAccount: "Dùng tài khoản khác"
+    cancel: "Hủy"
+    cancelledTitle: "Đã hủy đăng nhập"
+    cancelledDescription: "Không có mã nào được cấp. Bạn có thể đóng trang này."
   logout:
     validating: Đang xác thực yêu cầu đăng xuất...
     loggingOut: Đang đăng xuất...

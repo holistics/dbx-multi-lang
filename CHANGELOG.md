@@ -1,6 +1,10 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## v1.5.22 (Dec 29, 2026)
+### Misc
+* Add copywriting for the CLI paste-code login page (`/login/cli-callback`) and the confirmation shown before a paste-code login is authorized
+
 ## v1.5.21 (Dec 29, 2026)
 ### Fixed
 * Escape the @ character in the document name error message so it shows correctly
