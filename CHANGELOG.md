@@ -1,6 +1,10 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## v1.5.21 (Dec 29, 2026)
+### Fixed
+* Escape the @ character in the document name error message so it shows correctly
+
 ## v1.5.20 (Dec 28, 2026)
 ### Misc
 * Remove copywriting for the legacy Google, GitHub, Microsoft and email OTP login

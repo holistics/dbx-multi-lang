@@ -1,6 +1,6 @@
 {
   "name": "@holistics/dbx-multi-lang",
-  "version": "1.5.20",
+  "version": "1.5.21",
   "description": "Multi-language support package for DBDiagram",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -34,7 +34,7 @@
     "clean": "rm -rf ./dist",
     "prepublishOnly": "yarn build",
     "build:locales": "node scripts/build-locales.cjs",
-    "test": "node --test tests/**/*.cjs"
+    "test": "node --test 'tests/**/*.test.cjs'"
   },
   "keywords": [
     "i18n",
