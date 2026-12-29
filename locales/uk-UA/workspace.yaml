@@ -357,7 +357,7 @@ workspace:
     validation:
       empty: Ім'я не може бути порожнім
       tooLong: Ім'я надто довге
-      invalidChars: "Не може містити \\ / : * ? \" < > |"
+      invalidChars: "Не може містити \\ / : * ? \" < > {'|'}"
       controlChars: Містить неприпустимі символи
       reservedName: Зарезервована назва
       trailingDotOrSpace: "Не може закінчуватися крапкою або пробілом"

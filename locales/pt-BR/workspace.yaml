@@ -354,7 +354,7 @@ workspace:
     validation:
       empty: O nome não pode estar vazio
       tooLong: O nome é muito longo
-      invalidChars: "Não pode conter \\ / : * ? \" < > |"
+      invalidChars: "Não pode conter \\ / : * ? \" < > {'|'}"
       controlChars: Contém caracteres inválidos
       reservedName: Nome reservado
       trailingDotOrSpace: "Não pode terminar com ponto ou espaço"

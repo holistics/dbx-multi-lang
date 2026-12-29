@@ -356,7 +356,7 @@ workspace:
     validation:
       empty: 이름은 비워둘 수 없습니다
       tooLong: 이름이 너무 깁니다
-      invalidChars: "\\ / : * ? \" < > | 를 포함할 수 없습니다"
+      invalidChars: "\\ / : * ? \" < > {'|'} 를 포함할 수 없습니다"
       controlChars: 잘못된 문자가 포함되어 있습니다
       reservedName: 예약된 이름입니다
       trailingDotOrSpace: "점이나 공백으로 끝날 수 없습니다"
