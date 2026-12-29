@@ -336,6 +336,13 @@ workspace:
     copyFolderPath: Copier Le Chemin Du Dossier
     shareAndPermissions: Partager Et Permissions
     deleteFolder: Supprimer Le Dossier
+    cannotMoveHere: Cannot move here
+    alreadyHere: Already in this folder
+    cannotMoveIntoSelf: Cannot move into itself
+    cannotMoveIntoDescendant: Cannot move into own subfolder
+    movedDiagram: 'Successfully moved diagram "{name}" to folder "{target}"'
+    movedFolder: 'Successfully moved folder "{name}" to folder "{target}"'
+    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
     empty: Vide
     noAccess: Vous n'avez pas accès à ce dossier
     noFolders: Aucun dossier pour l'instant

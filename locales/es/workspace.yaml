@@ -340,6 +340,13 @@ workspace:
     copyFolderPath: Copiar Ruta De Carpeta
     shareAndPermissions: Compartir Y Permisos
     deleteFolder: Eliminar Carpeta
+    cannotMoveHere: Cannot move here
+    alreadyHere: Already in this folder
+    cannotMoveIntoSelf: Cannot move into itself
+    cannotMoveIntoDescendant: Cannot move into own subfolder
+    movedDiagram: 'Successfully moved diagram "{name}" to folder "{target}"'
+    movedFolder: 'Successfully moved folder "{name}" to folder "{target}"'
+    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
     empty: Vacío
     noAccess: No tienes acceso a esta carpeta
     noFolders: Aún no hay carpetas

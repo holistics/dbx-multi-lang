@@ -304,6 +304,13 @@ workspace:
     copyFolderPath: Sao chép đường dẫn
     shareAndPermissions: Chia sẻ & quyền hạn
     deleteFolder: Xóa thư mục
+    cannotMoveHere: Cannot move here
+    alreadyHere: Already in this folder
+    cannotMoveIntoSelf: Cannot move into itself
+    cannotMoveIntoDescendant: Cannot move into own subfolder
+    movedDiagram: 'Successfully moved diagram "{name}" to folder "{target}"'
+    movedFolder: 'Successfully moved folder "{name}" to folder "{target}"'
+    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
     empty: Chưa có sơ đồ hoặc thư mục con
     noAccess: Bạn không có quyền truy cập thư mục này
     noFolders: Chưa có thư mục

@@ -346,6 +346,13 @@ workspace:
     copyFolderPath: Copy Folder Path
     shareAndPermissions: Share & Permissions
     deleteFolder: Delete Folder
+    cannotMoveHere: Cannot move here
+    alreadyHere: Already in this folder
+    cannotMoveIntoSelf: Cannot move into itself
+    cannotMoveIntoDescendant: Cannot move into own subfolder
+    movedDiagram: 'Successfully moved diagram "{name}" to folder "{target}"'
+    movedFolder: 'Successfully moved folder "{name}" to folder "{target}"'
+    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
     empty: No diagrams or subfolders
     noAccess: You don't have access to this folder
     noFolders: No folders yet

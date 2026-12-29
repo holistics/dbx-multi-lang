@@ -301,6 +301,13 @@ workspace:
     copyFolderPath: 复制文件夹路径
     shareAndPermissions: 共享和权限
     deleteFolder: 删除文件夹
+    cannotMoveHere: Cannot move here
+    alreadyHere: Already in this folder
+    cannotMoveIntoSelf: Cannot move into itself
+    cannotMoveIntoDescendant: Cannot move into own subfolder
+    movedDiagram: 'Successfully moved diagram "{name}" to folder "{target}"'
+    movedFolder: 'Successfully moved folder "{name}" to folder "{target}"'
+    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
     empty: 空
     noAccess: 您没有权限访问此文件夹
     noFolders: 暂无文件夹

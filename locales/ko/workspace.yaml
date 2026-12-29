@@ -339,6 +339,13 @@ workspace:
     copyFolderPath: 폴더 경로 복사
     shareAndPermissions: 공유 및 권한
     deleteFolder: 폴더 삭제
+    cannotMoveHere: Cannot move here
+    alreadyHere: Already in this folder
+    cannotMoveIntoSelf: Cannot move into itself
+    cannotMoveIntoDescendant: Cannot move into own subfolder
+    movedDiagram: 'Successfully moved diagram "{name}" to folder "{target}"'
+    movedFolder: 'Successfully moved folder "{name}" to folder "{target}"'
+    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
     empty: 비어 있음
     noAccess: 이 폴더에 대한 접근 권한이 없습니다
     noFolders: 아직 폴더가 없습니다

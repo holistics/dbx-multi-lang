@@ -340,6 +340,13 @@ workspace:
     copyFolderPath: Копіювати шлях папки
     shareAndPermissions: Поділитися та дозволи
     deleteFolder: Видалити папку
+    cannotMoveHere: Cannot move here
+    alreadyHere: Already in this folder
+    cannotMoveIntoSelf: Cannot move into itself
+    cannotMoveIntoDescendant: Cannot move into own subfolder
+    movedDiagram: 'Successfully moved diagram "{name}" to folder "{target}"'
+    movedFolder: 'Successfully moved folder "{name}" to folder "{target}"'
+    moveError: 'Couldn''t move "{name}". You need Editor access to {target}.'
     empty: Порожньо
     noAccess: У вас немає доступу до цієї папки
     noFolders: Папок ще немає
