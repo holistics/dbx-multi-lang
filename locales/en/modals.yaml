@@ -65,13 +65,13 @@ modals:
       openDocument: Open the published document in a new tab # Aria label of the open icon
       viewSite: View site # Opens the published document
       reviewAndPublish: Review and publish # Opens the review of changes, then publishes a new version
-      unpublish: Unpublish # Takes the document offline, owner only
+      unpublish: Unpublish # Turns off access through the document URL, owner only
       whoCanView: "Who can view the document:" # Label before the access summary
       accessPrivate: only invited people and everyone in the workspace. # Access summary of a private diagram
       accessPrivateInvitedOnly: only invited people. # Access summary of a private diagram that its workspace cannot reach
       accessProtected: anyone with the link and password (view only). # Access summary of a password protected diagram
       accessPublic: anyone with the link (view only). It may be seen by people outside the workspace. # Access summary of a public diagram
-      sameAccessNote: "{link} is shared with this diagram." # Note under the access summary
+      unpublishedNote: When published, anyone with the link can view this document's content. # Info under the Publish button when the document is unpublished
       changeInSharing: Change in Sharing # Link back to the Sharing tab
       loadError: Cannot load the publishing status. Please try again. # Error when the status cannot load
     generalAccess:
@@ -210,7 +210,7 @@ modals:
     projectDeletedRestart: The linked project was deleted. Please publish as a new project. # Error when linked project no longer exists (404)
     askOwnerToSetUpDbdocs: Only the owner of this diagram can set up dbdocs for it. Ask the owner to publish it first. # Non-owner message when the diagram's personal workspace is not on dbdocs yet
     documentTitle: Publish as web-based document # Title of the publish modals (portal workspace)
-    documentDescription: Your document will be a read-only website where your team can browse tables, relationships and notes. Who can open it follows the access control of this diagram. # Description of the publish modals
+    documentDescription: Your document will be a read-only website where your team can browse tables, relationships and notes. Anyone with the URL can open it. # Description of the publish modals
     learnAccessControl: Learn about access control # Link to the access control docs, under the description
     documentName: Document name # Document name field label
     enterDocumentName: "e.g. Acme database" # Document name placeholder
@@ -223,9 +223,9 @@ modals:
     askOwnerToPublishDocument: This diagram has no published document yet. Ask the diagram owner to publish it first, then you can add new versions. # Editor message when the diagram has no document
     linkedDocumentDescription: "Review your changes to create a new version of this document:" # Description of the linked publish modal, followed by the document
     reviewChangesButton: Review changes # Button of the linked publish modal, opens the review
-    unpublishButton: Unpublish # Button of the linked publish modal, takes the document offline
+    unpublishButton: Unpublish # Button of the linked publish modal, turns off access through the document URL
     unpublishConfirmTitle: Unpublish this document? # Title of the unpublish confirmation
-    unpublishConfirmContent: The document goes offline and its link stops working. Its versions and sharing settings are kept, and publishing again brings it back. # Body of the unpublish confirmation
+    unpublishConfirmContent: Access through the document URL is turned off. Only people who are invited or have permission to view this diagram can still open it. # Body of the unpublish confirmation
     unpublishSuccess: The document is unpublished. # Toast after unpublishing
     errorUnpublishing: Failed to unpublish the document. Please try again. # Toast when unpublishing fails
     emptyDiagramCannotPublish: This diagram is empty. Add some content before publishing. # Toast when publishing an empty diagram
