@@ -110,7 +110,6 @@ header:
   # Account dropdown - Top-right user menu
   # ========================================
   accountDropdown:
-    loggedInWithSSO: SSO orqali kirilgan # Label showing SSO login status (top-right menu)
     darkMode: Tungi rejim # Toggle switch label for dark mode theme
     managePersonalPlan: Shaxsiy rejani boshqarish # Link to billing/subscription management
     manageAccount: Hisobni boshqarish # Link to account settings page

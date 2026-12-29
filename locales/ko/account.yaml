@@ -6,7 +6,6 @@ account:
   # Account page
   # ========================================
   page:
-    title: 내 dbx 계정을 관리하세요
     description: "여기서 변경한 내용은 세 가지 서비스 모두에 반영됩니다."
     authenticating: 인증 중...
 
@@ -14,7 +13,6 @@ account:
   # Manage Account modal - Account settings overview
   # ========================================
   manage:
-    loadingInfo: 계정 정보 로드 중...                  # Loading spinner text
     displayName: 표시 이름        # Label for display name field
     email: 이메일   # Label for email field
 

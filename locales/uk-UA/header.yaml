@@ -110,7 +110,6 @@ header:
   # Account dropdown - Top-right user menu
   # ========================================
   accountDropdown:
-    loggedInWithSSO: Ви ввійшли через SSO # Label showing SSO login status (top-right menu)
     darkMode: Темний режим # Toggle switch label for dark mode theme
     managePersonalPlan: Керувати тарифним планом # Link to billing/subscription management
     manageAccount: Керувати обліковим записом # Link to account settings page

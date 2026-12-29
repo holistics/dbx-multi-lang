@@ -6,7 +6,6 @@ auth:
   # Login Page - Email/password login
   # ========================================
   login:
-    email: Correo electrónico # Email input label
     loginWithGithub: Iniciar sesión con GitHub # Social login button (GitHub)
     loginWithMicrosoft: Iniciar sesión con Microsoft # Social login button (Microsoft)
 
@@ -18,8 +17,6 @@ auth:
     processing: Procesando... # Loading state (OAuth redirect)
     justAMomentPleaseWait: Un momento, por favor espera... # Loading message (OAuth redirect)
     signedInAs: Has iniciado sesión como # Session label (SSO indicator)
-    failedSignInGitHub: Error al iniciar sesión con GitHub # Error toast (GitHub OAuth)
-    failedSignInMicrosoft: Error al iniciar sesión con Microsoft, ¡por favor inténtalo de nuevo! # Error toast (Microsoft OAuth)
 
   # ========================================
   # Form Errors - Validation error messages
@@ -43,8 +40,6 @@ auth:
     didntReceiveOtp: ¿No recibiste el OTP? # Help text (resend section)
     resendOtp: Reenviar OTP # Resend button
     resendAfter: Puedes reenviar el OTP después de {counter}s # Timer label (disabled state)
-    submit: Enviar # OTP submit button
-    sendOtpFailed: Error al enviar el OTP, ¡por favor inténtalo de nuevo! # Error toast
 
     # OTP error messages, picked by the API errorCode (TDD-122)
     errors:
@@ -75,11 +70,6 @@ auth:
   # Additional Errors - Extra error messages
   # ========================================
   additional:
-    unknownError: Error desconocido # Fallback error
-    invalidOtp: OTP no válido, ¡por favor inténtalo de nuevo! # OTP validation error
-    cannotValidateOtp: No se puede validar el OTP, ¡por favor inténtalo de nuevo! # OTP validation failure
-    emailNotVerified: Tu correo electrónico no está verificado. Por favor, verifícalo en tu cuenta de Microsoft. # MS email verification
-    cannotSignInMicrosoftSSO: No se puede iniciar sesión con SSO de Microsoft, ¡por favor inténtalo de nuevo! # MS SSO error
     cannotSignIn: No se puede iniciar sesión, ¡por favor inténtalo de nuevo! # Generic sign-in error
     failedReloadProject: Error al recargar el proyecto después del inicio de sesión. Por favor, actualiza la página. # Reload error
     loginError: Error de inicio de sesión # Generic login error

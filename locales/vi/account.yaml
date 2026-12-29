@@ -3,7 +3,6 @@
 
 account:
   page:
-    title: Quản lý tài khoản dbx của bạn
     description: "Mọi thay đổi bạn thực hiện ở đây sẽ được áp dụng cho cả ba dịch vụ:"
     authenticating: Đang xác thực...
 
@@ -11,7 +10,6 @@ account:
   # Manage Account modal - Account settings overview
   # ========================================
   manage:
-    loadingInfo: Đang tải thông tin tài khoản...
     displayName: Tên hiển thị
     email: Email
 
