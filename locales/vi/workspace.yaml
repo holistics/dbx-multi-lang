@@ -329,7 +329,7 @@ workspace:
     validation:
       empty: Tên không được để trống
       tooLong: Tên quá dài
-      invalidChars: "Không được chứa \\ / : * ? \" < > {'|'}"
+      invalidChars: "Không được chứa \\ / : * ? \" {'<'} {'>'} {'|'}"
       controlChars: Chứa ký tự không hợp lệ
       reservedName: Tên dành riêng
       trailingDotOrSpace: "Không được kết thúc bằng dấu chấm hoặc khoảng trắng"

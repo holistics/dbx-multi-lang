@@ -365,7 +365,7 @@ workspace:
     validation:
       empty: Ad boş olamaz
       tooLong: Ad çok uzun
-      invalidChars: "\\ / : * ? \" < > {'|'} içeremez"
+      invalidChars: "\\ / : * ? \" {'<'} {'>'} {'|'} içeremez"
       controlChars: Geçersiz karakterler içeriyor
       reservedName: Ayrılmış ad
       trailingDotOrSpace: "Nokta veya boşlukla bitemez"

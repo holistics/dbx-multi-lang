@@ -365,7 +365,7 @@ workspace:
     validation:
       empty: Nom bo'sh bo'lishi mumkin emas
       tooLong: Nom juda uzun
-      invalidChars: "\\ / : * ? \" < > {'|'} bo'lishi mumkin emas"
+      invalidChars: "\\ / : * ? \" {'<'} {'>'} {'|'} bo'lishi mumkin emas"
       controlChars: Noto'g'ri belgilar mavjud
       reservedName: Zahiralangan nom
       trailingDotOrSpace: "Nuqta yoki bo'sh joy bilan tugashi mumkin emas"

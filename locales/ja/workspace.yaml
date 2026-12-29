@@ -326,7 +326,7 @@ workspace:
     validation:
       empty: 名前を空にすることはできません
       tooLong: 名前が長すぎます
-      invalidChars: "\\ / : * ? \" < > {'|'} を含めることはできません"
+      invalidChars: "\\ / : * ? \" {'<'} {'>'} {'|'} を含めることはできません"
       controlChars: 無効な文字が含まれています
       reservedName: 予約済みの名前です
       trailingDotOrSpace: "ドットまたはスペースで終わることはできません"

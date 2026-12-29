@@ -326,7 +326,7 @@ workspace:
     validation:
       empty: 名称不能为空
       tooLong: 名称太长
-      invalidChars: "不能包含 \\ / : * ? \" < > {'|'}"
+      invalidChars: "不能包含 \\ / : * ? \" {'<'} {'>'} {'|'}"
       controlChars: 包含无效字符
       reservedName: 保留名称
       trailingDotOrSpace: "不能以点或空格结尾"
