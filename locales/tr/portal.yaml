@@ -43,6 +43,34 @@ portal:
         title: Beklenmeyen Hata # Error title (generic)
         description: Bir şeyler ters gitti. Lütfen dbdiagram{'@'}holistics.io adresinden destek ekibimizle iletişime geçin. # Error description (generic)
 
+  cliCallback:
+    pageTitle: "CLI’ya giriş yap"
+    title: "Girişi tamamlayın"
+    instruction: "Bu kodu, komutu çalıştırdığınız terminaldeki giriş istemine yapıştırın."
+    neverShare: "Bu kodu asla kimseyle paylaşmayın. Bu kodu sizden asla istemeyiz."
+    expiry: "Kodun süresi 3 dakika sonra dolar ve yalnızca bir kez kullanılabilir."
+    copy: "Kopyala"
+    copied: "Kopyalandı"
+    copyFailed: "Kod kopyalanamadı. Kodu seçip kendiniz kopyalayın."
+    errors:
+      missingCode:
+        title: "Giriş kodu yok"
+        description: "Giriş komutunu terminalinizde yeniden çalıştırın. Kodu zaten kopyaladıysanız oraya yapıştırın."
+      loginFailed:
+        title: "Giriş tamamlanmadı"
+        description: "Giriş komutunu terminalinizde yeniden çalıştırın."
+
+  pasteCodeConfirmation:
+    title: "{clientName} uygulamasını yetkilendir"
+    description: "{clientName} uygulamasına bu hesapla giriş yapıyorsunuz."
+    warningTitle: "Yalnızca bu girişi siz başlattıysanız devam edin"
+    warningDescription: "Yalnızca giriş komutunu az önce kendi terminalinizde kendiniz çalıştırdıysanız devam edin. Bu bağlantıyı biri size gönderdiyse veya sizden bir kod istediyse bu sayfayı kapatın."
+    authorize: "Yetkilendir"
+    differentAccount: "Başka bir hesap kullan"
+    cancel: "İptal"
+    cancelledTitle: "Giriş iptal edildi"
+    cancelledDescription: "Kod oluşturulmadı. Bu sayfayı kapatabilirsiniz."
+
   # ========================================
   # Logout - Logout messages
   # ========================================
