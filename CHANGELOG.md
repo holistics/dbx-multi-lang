@@ -3,7 +3,7 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 ### Misc
-* Add copywriting for the CLI paste-code login page (`/login/cli-callback`) and the confirmation shown before a paste-code login is authorized #DBX-xxxx
+* Add copywriting for the CLI paste-code login page (`/login/cli-callback`) and the confirmation shown before a paste-code login is authorized #DBX-7488
 
 ## v1.5.21 (Dec 29, 2026)
 ### Fixed
