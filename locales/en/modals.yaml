@@ -65,6 +65,7 @@ modals:
       openDocument: Open the published document in a new tab # Aria label of the open icon
       viewSite: View site # Opens the published document
       reviewAndPublish: Review and publish # Opens the review of changes, then publishes a new version
+      publish: Publish # Turns the document URL back on with the versions it already has, adds no version
       unpublish: Unpublish # Turns off access through the document URL, owner only
       whoCanView: "Who can view the document:" # Label before the access summary
       accessPrivate: only invited people and everyone in the workspace. # Access summary of a private diagram
@@ -228,6 +229,9 @@ modals:
     unpublishConfirmContent: Access through the document URL is turned off. Only people who are invited or have permission to view this diagram can still open it. # Body of the unpublish confirmation
     unpublishSuccess: The document is unpublished. # Toast after unpublishing
     errorUnpublishing: Failed to unpublish the document. Please try again. # Toast when unpublishing fails
+    versionSavedUnpublished: New version saved. The document stays unpublished until you publish it. # Toast after Review and publish on an unpublished document
+    republishSuccess: The document is published. # Toast after turning the document URL back on
+    errorRepublishing: Failed to publish the document. Please try again. # Toast when turning the document URL back on fails
     emptyDiagramCannotPublish: This diagram is empty. Add some content before publishing. # Toast when publishing an empty diagram
     orgWorkspaceNotLinkable: A dbdiagram Organization workspace cannot be set up with dbdocs yet. # Toast when publishing from, or setting up, a legacy Organization workspace
     getOnPortal: # Owner picks a dbdocs workspace (or none) to set a legacy space up on the portal, then confirms what it does
