@@ -363,6 +363,7 @@ workspace:
       remove: 移除
       shareFolder: 共享文件夹
       shareDiagram: 共享图表
+      sameAsParent: "与 {name} 相同"
     filePath:
       copyPath: 复制文件路径
       clickToEdit: 点击编辑文件名

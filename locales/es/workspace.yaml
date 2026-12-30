@@ -402,6 +402,7 @@ workspace:
       remove: Eliminar
       shareFolder: Compartir Carpeta
       shareDiagram: Compartir Diagrama
+      sameAsParent: "Igual que {name}"
     filePath:
       copyPath: Copiar Ruta De Archivo
       clickToEdit: Haz clic para editar el nombre del archivo

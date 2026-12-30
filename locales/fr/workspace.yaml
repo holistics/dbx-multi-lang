@@ -398,6 +398,7 @@ workspace:
       remove: Supprimer
       shareFolder: Partager le Dossier
       shareDiagram: Partager le Diagramme
+      sameAsParent: "Identique à {name}"
     filePath:
       copyPath: Copier Le Chemin Du Fichier
       clickToEdit: Cliquer pour modifier le nom du fichier

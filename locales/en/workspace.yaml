@@ -414,6 +414,7 @@ workspace:
       remove: Remove
       shareFolder: Share Folder
       shareDiagram: Share Diagram
+      sameAsParent: "Same as {name}"
     # Recent view date groups
     recent:
       today: Today

@@ -401,6 +401,7 @@ workspace:
       remove: 제거
       shareFolder: 폴더 공유
       shareDiagram: 다이어그램 공유
+      sameAsParent: "{name}와 동일"
     filePath:
       copyPath: 파일 경로 복사
       clickToEdit: 클릭하여 파일 이름 편집

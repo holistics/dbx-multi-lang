@@ -402,6 +402,7 @@ workspace:
       remove: O'chirish
       shareFolder: Papkani Ulashish
       shareDiagram: Diagrammani Ulashish
+      sameAsParent: "{name} bilan bir xil"
     filePath:
       copyPath: Fayl yo'lini nusxalash
       clickToEdit: Fayl nomini tahrirlash uchun bosing

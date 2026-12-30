@@ -402,6 +402,7 @@ workspace:
       remove: Kaldır
       shareFolder: Klasörü Paylaş
       shareDiagram: Diyagramı Paylaş
+      sameAsParent: "{name} ile aynı"
     filePath:
       copyPath: Dosya Yolunu Kopyala
       clickToEdit: Dosya adını düzenlemek için tıklayın

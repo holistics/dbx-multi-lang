@@ -363,6 +363,7 @@ workspace:
       remove: 削除
       shareFolder: フォルダーを共有
       shareDiagram: ダイアグラムを共有
+      sameAsParent: "{name} と同じ"
     filePath:
       copyPath: ファイルパスをコピー
       clickToEdit: クリックしてファイル名を編集

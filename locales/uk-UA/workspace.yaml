@@ -402,6 +402,7 @@ workspace:
       remove: Видалити
       shareFolder: Поділитися Папкою
       shareDiagram: Поділитися Діаграмою
+      sameAsParent: "Як у {name}"
     filePath:
       copyPath: Копіювати шлях файлу
       clickToEdit: Натисніть, щоб змінити ім'я файлу

@@ -399,6 +399,7 @@ workspace:
       remove: Remover
       shareFolder: Compartilhar Pasta
       shareDiagram: Compartilhar Diagrama
+      sameAsParent: "Igual a {name}"
     filePath:
       copyPath: Copiar Caminho Do Arquivo
       clickToEdit: Clique para editar o nome do arquivo

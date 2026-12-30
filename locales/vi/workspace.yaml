@@ -366,6 +366,7 @@ workspace:
       remove: Xóa
       shareFolder: Chia Sẻ Thư Mục
       shareDiagram: Chia Sẻ Sơ Đồ
+      sameAsParent: "Giống như {name}"
     recent:
       today: Hôm nay
       yesterday: Hôm qua
