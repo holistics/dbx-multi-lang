@@ -72,7 +72,7 @@ modals:
       accessPrivateInvitedOnly: only invited people. # Access summary of a private diagram that its workspace cannot reach
       accessProtected: anyone with the link and password (view only). # Access summary of a password protected diagram
       accessPublic: anyone with the link (view only). It may be seen by people outside the workspace. # Access summary of a public diagram
-      unpublishedNote: When published, anyone with the link can view this document's content. # Info under the Publish button when the document is unpublished
+      unpublishedNote: When published, this document follows the sharing settings of the diagram. # Info under the Publish button when the document is unpublished
       changeInSharing: Change in Sharing # Link back to the Sharing tab
       loadError: Cannot load the publishing status. Please try again. # Error when the status cannot load
     generalAccess:
